@@ -1,0 +1,210 @@
+{
+ "cwd_experiments/c2a/sam_preds/sam_ACC_argmax.pkl": {
+  "bytes": 309350368,
+  "sha256": "addb41c7e0543090f95f4d7fd823f771581f92d42fcc6880284f487afab1c2dd"
+ },
+ "cwd_experiments/c2a/sam_preds/sam_ACC_logness.pkl": {
+  "bytes": 312496267,
+  "sha256": "4cb4820bd76c40a01d30eacf9d10abff85b4704fed1ef4f286733cb8c6c04032"
+ },
+ "cwd_experiments/c2a/sam_preds/sam_A_argmax.pkl": {
+  "bytes": 2008143802,
+  "sha256": "d9d2f425b926c143c91d39b05eb360b6ab5b2911e7b73540d80f1b628a96354f"
+ },
+ "cwd_experiments/c2a/sam_preds/sam_A_logness.pkl": {
+  "bytes": 2011289701,
+  "sha256": "b61957b0f213e0dc674b2ff3a24fbb3f162822d0fe482095bcb393f6ec48ed26"
+ },
+ "cwd_experiments/c2a/sam_preds/sam_deadtree_all_argmax.pkl": {
+  "bytes": 489713269,
+  "sha256": "c317745599d9e0b387e5060eabcb74c2c0a9b95cec64af72374ed203aeab2e7b"
+ },
+ "cwd_experiments/c2a/sam_preds/sam_deadtree_all_logness.pkl": {
+  "bytes": 489713269,
+  "sha256": "6f7a4c49b41ff881d16084a0454b6523ffbd88bac9f9e5571c0c1057736051c1"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/A/masks_m2f_dinov3.pkl": {
+  "bytes": 152050432,
+  "sha256": "d61818ee451578719c24f19e0ac310df1f5ba18877806f8b2c213ea13c1b0fec"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/A/masks_m2f_effnet.pkl": {
+  "bytes": 89133112,
+  "sha256": "f404358436577e6abf1fc5f3bb4c3b2694137c5c36e0390359a90fbc7c3ef8f2"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/A/masks_sam.pkl": {
+  "bytes": 78646892,
+  "sha256": "eb5b7ef3be66633b686d4ec76ee6db662db67154b4048f359093b107002bc8b1"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/A/masks_yolo.pkl": {
+  "bytes": 62917562,
+  "sha256": "ebd27411aaa976686eafd1ae4073e59f3f1e38d71d78e9a897a6084ba781b65b"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/A/masks_yolov8_dw_ft.pkl": {
+  "bytes": 88084490,
+  "sha256": "312656070bcd7d45bda0254f51e1e8a198807d212ab284fc86ddf8bb1d489e27"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/A/masks_yolov8_dw_zero.pkl": {
+  "bytes": 235940192,
+  "sha256": "acf2e883ba5cc0f8d93636c83940e007362bde92cbef0f534c7cfda26cacd92e"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/A/scored_all.pkl": {
+  "bytes": 1155594353,
+  "sha256": "74d8ef6769502026e67161f04b710825c12c4bc3e4ce0f69ea82fb081936b0f0"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/ACC/masks_m2f_dinov3.pkl": {
+  "bytes": 142612822,
+  "sha256": "40f2621a185e66588d724c79f3fb726f6d57f524784d1f7258881019cad25a46"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/ACC/masks_m2f_effnet.pkl": {
+  "bytes": 99619320,
+  "sha256": "0d0c5e9200a14f39bbca1f490a83aafc2fd8621d7c99c3e44066edfd8129237f"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/ACC/masks_sam.pkl": {
+  "bytes": 36702000,
+  "sha256": "b2c990634090ec26c61adbd428705cc6da21b78072dc60fae6b6f52bd906447f"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/ACC/masks_yolo.pkl": {
+  "bytes": 49285464,
+  "sha256": "c5ea6a8cb2e138a3fb8dbc5fbed6573f0832dda41e8a3f5428343bdc92d69105"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/ACC/masks_yolov8_dw_ft.pkl": {
+  "bytes": 73403770,
+  "sha256": "d58a0941216958e02807d14f1cf469a073406f601f67fbbed1173d5f4ad5eefe"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/ACC/masks_yolov8_dw_zero.pkl": {
+  "bytes": 166731128,
+  "sha256": "4234f408b9e52437337c89befd81490fa9bb778d622ada259ada6625c94d2e8e"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/ACC/scored_all.pkl": {
+  "bytes": 1153497120,
+  "sha256": "2a7cd3c2dddedf35b199b409546b555051f900caffe095486dd40813e4224028"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/deadtree_all/masks_m2f_dinov3.pkl": {
+  "bytes": 76549590,
+  "sha256": "9c897699b02583587eb9d5a45d08a4fa7e1ae158cae27478667ef3af1a662750"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/deadtree_all/masks_m2f_effnet.pkl": {
+  "bytes": 28312978,
+  "sha256": "609702e797d73b39c79588743d213ec0bab8b03b7a29b3feb2eb32e2b73c5e62"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/deadtree_all/masks_sam.pkl": {
+  "bytes": 93327542,
+  "sha256": "0eb04ca4dc6eaeb1a9e0336612e710f03f1708bf5856f340d2f8a9e5b3fa9ed1"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/deadtree_all/masks_yolo.pkl": {
+  "bytes": 31458844,
+  "sha256": "5fd037ba565e7e5bda3eb76169b4fb0b5506c491a2a987b633c38c9ee54575cc"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/deadtree_all/masks_yolov8_dw_ft.pkl": {
+  "bytes": 54528528,
+  "sha256": "41b2a298e4ea0d155a34ba89e18231a9218783601bb69ca7e6a086815ec55ec1"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/deadtree_all/masks_yolov8_dw_zero.pkl": {
+  "bytes": 205530096,
+  "sha256": "2b0c99472386a26d193ffc6b74ce85986933448197d84432734f84e9c6e71cb2"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/deadtree_all/scored_all.pkl": {
+  "bytes": 1163983420,
+  "sha256": "f7e5e1a39b2c21b7d7ed04a78c79babe2d203c977313084ecd7cbeb0462fb69b"
+ },
+ "final_codebase/models/analysis/preds/lsknet_A.pkl": {
+  "bytes": 573949,
+  "sha256": "034ee8ffa791ff42ea106b05135d6475b7a491a9b3695ee74b7ebdc31638a936"
+ },
+ "final_codebase/models/analysis/preds/lsknet_ACC.pkl": {
+  "bytes": 140020,
+  "sha256": "f4f618bccc464e62d4632ea463659884afd7d20ea4acac10540e39ef5ffa485a"
+ },
+ "final_codebase/models/analysis/preds/o2_rtdetr_A.pkl": {
+  "bytes": 8422205,
+  "sha256": "79b768953dbd7aeeaaca2e0a9dfc00262f3e856e4322a4885f684ce06fa6e8cd"
+ },
+ "final_codebase/models/analysis/preds/o2_rtdetr_ACC.pkl": {
+  "bytes": 3059422,
+  "sha256": "911a6d5c562ca4503e28f02c06b58972f407c52c57228575779a271733b9d7d6"
+ },
+ "final_codebase/models/analysis/preds/o2_rtdetr_NC.pkl": {
+  "bytes": 157676,
+  "sha256": "d3fa20a64fed7b98b358e3462ebc66beab756d66239b70f499efc17260e8e1e7"
+ },
+ "final_codebase/models/analysis/preds/o2_rtdetr_deadtree_all.pkl": {
+  "bytes": 2364389,
+  "sha256": "8d3f8432c36395606c4cde09a6af271806e333296d1e60ffe3d4697a07af9c05"
+ },
+ "final_codebase/models/analysis/preds/oriented_rcnn_A.pkl": {
+  "bytes": 602938,
+  "sha256": "341432d411de8823d6676f2d96c49b10505a38f85867247cfa4c748ca6a28d3f"
+ },
+ "final_codebase/models/analysis/preds/oriented_rcnn_ACC.pkl": {
+  "bytes": 157029,
+  "sha256": "78a442f6557f895e112b0a1d14c38090564c12735d1e1385e9c0ef091219e095"
+ },
+ "final_codebase/models/analysis/preds/oriented_rcnn_NC.pkl": {
+  "bytes": 6878,
+  "sha256": "074ce273fe13c3b75a443f53cb6a4566b3a64c9195eef3b69c69226c5a0bd160"
+ },
+ "final_codebase/models/analysis/preds/oriented_rcnn_deadtree_all.pkl": {
+  "bytes": 133565,
+  "sha256": "9b9afcbdb28f08e181728bb0b5d2c0c8699d01d093ef27a6e934ab2e0e629f26"
+ },
+ "final_codebase/models/analysis/preds/orientedformer_A.pkl": {
+  "bytes": 8422205,
+  "sha256": "21ed50f8b8be4209e5228fa6930a56f7c81e3db5f41c132f216c194c1ad18d52"
+ },
+ "final_codebase/models/analysis/preds/orientedformer_ACC.pkl": {
+  "bytes": 3059422,
+  "sha256": "8eb3ee8694554598ef7623e89083b88002787f42ddd0fdfb9e5aaff48e3472fb"
+ },
+ "final_codebase/models/analysis/preds/orientedformer_deadtree_all.pkl": {
+  "bytes": 2364389,
+  "sha256": "22085b7cf32096c02e169a0d0b9ebee706373aaf240cec1ab37bce2061ecb03f"
+ },
+ "final_codebase/models/analysis/preds/redet_A.pkl": {
+  "bytes": 470619,
+  "sha256": "9dd21d22ff2e81239ffb14974f9959c05531a16f00570b8fea21a505121c9eb4"
+ },
+ "final_codebase/models/analysis/preds/redet_ACC.pkl": {
+  "bytes": 97472,
+  "sha256": "89e3fbd577ddd8a5896596e9399fb40043d90a90da01b2d80efbd7d22c75e6f9"
+ },
+ "final_codebase/models/analysis/preds/rtmdet_r_A.pkl": {
+  "bytes": 1630394,
+  "sha256": "504c58afa5827609fd53979798321bf6875837b034b0d42f1d1d29f055fd8fb2"
+ },
+ "final_codebase/models/analysis/preds/rtmdet_r_ACC.pkl": {
+  "bytes": 438472,
+  "sha256": "640992e228f3f177ed781343b8a168c7ababbc0a20bd72f786e7168adce9ef42"
+ },
+ "final_codebase/models/analysis/preds/strip_rcnn_A.pkl": {
+  "bytes": 588020,
+  "sha256": "239f746c435013a08d971ddc6e7682844a3a13ea1c7c2aea3e1f7109cf604032"
+ },
+ "final_codebase/models/analysis/preds/strip_rcnn_ACC.pkl": {
+  "bytes": 139918,
+  "sha256": "9397b1c2dcd7ef323c23cbb0c795d6188a988a9763b9fa754b06496f4f9c6771"
+ },
+ "final_codebase/models/analysis/preds/strip_rcnn_NC.pkl": {
+  "bytes": 2256,
+  "sha256": "600ea9f265797eef2c93d05cb10477e142c127069c0859d67cee37a316080a7f"
+ },
+ "final_codebase/models/analysis/preds/strip_rcnn_deadtree_all.pkl": {
+  "bytes": 105310,
+  "sha256": "4c3453e11a7b8e3aa396d56b1cdff7a142d162a42715408be551e610530162ea"
+ },
+ "final_codebase/models/analysis/preds/yolo11n_A.pkl": {
+  "bytes": 7944602,
+  "sha256": "07e872021da4c0e049f946bd9bb963cdcfda2781ecba0bf4612c17eb2f0fb084"
+ },
+ "final_codebase/models/analysis/preds/yolo11n_ACC.pkl": {
+  "bytes": 2848135,
+  "sha256": "95642c986af90f31fe76d4f124e3be4bb5701f73de3406a44c9df63206a887d0"
+ },
+ "final_codebase/models/analysis/preds/yolo11n_NC.pkl": {
+  "bytes": 157676,
+  "sha256": "e12b78f9febc78a07ee4c302af8ce307124f7dcff71c6b6276e17b8ba525696f"
+ },
+ "final_codebase/models/analysis/preds/yolo11n_deadtree_all.pkl": {
+  "bytes": 2150258,
+  "sha256": "bed1103880f757bc7e4cc2a227079d84d1a474a6db3dbdcfdb9b082999e27dac"
+ }
+}

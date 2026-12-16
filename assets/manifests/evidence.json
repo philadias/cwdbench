@@ -1,0 +1,3190 @@
+{
+ "CWD_WACV27.pdf": {
+  "bytes": 55099085,
+  "sha256": "2ff4b1be6b8286f44ecddf75e2ef75af4028398af902068265846dc7bd699cb0"
+ },
+ "acc_prep/acc_frame_geom.csv": {
+  "bytes": 209341,
+  "sha256": "9b0a4cf6593872b6816d648db23586a07ffadf3c2401c06ebd74bc14c0c1cce3"
+ },
+ "chm_fusion/final_cA/overlay/eval_5seed_results.txt": {
+  "bytes": 12534,
+  "sha256": "394a8767b5dcabeb1163c76b9a7f5b80d39d2047dcff1a701d9d98d01b1e636d"
+ },
+ "chm_fusion/final_cA/overlay/eval_5seed_results2.txt": {
+  "bytes": 3587,
+  "sha256": "4c713f01bd551cbe36b4467d18433ebbcfc842b562c6f715a5f46de631bc6f7f"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/tiles_index.csv": {
+  "bytes": 3240,
+  "sha256": "6e7d6001def0e3b120a7b50b02d2d5f804bcb639b2829aa115cb556394aaa272"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/tiles_index.csv": {
+  "bytes": 4103,
+  "sha256": "09533b133e13543e54944bb94d6cff43e3d3eb7eb3971738b2a7d0f0b0638942"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c02__y3072_x768.txt": {
+  "bytes": 148,
+  "sha256": "1441fbc5e3b00fcb23756080e4b0b32c275e286c0a5182ab7708cc071851b3be"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c04__y1536_x1536.txt": {
+  "bytes": 814,
+  "sha256": "153c6beae397fab7786decb821ad03bbe3ce39afe719d40357d98b45d343b79f"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c04__y1536_x2304.txt": {
+  "bytes": 74,
+  "sha256": "f208b00bc00ce2f92fc98526b9f9747a9d6f8e54ee6997cd2b0fa7e74ca21a22"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c04__y2304_x1536.txt": {
+  "bytes": 814,
+  "sha256": "d98bc08265ecd5d7f1bde56283361f6ae9c7ce25efc73c9fb3b96f87eb5eb676"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c04__y2304_x2304.txt": {
+  "bytes": 370,
+  "sha256": "d67dd183193ac96951ca9fd445400f0bfecc16621580d66d0f61fecf65b917dc"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c04__y2304_x3072.txt": {
+  "bytes": 370,
+  "sha256": "ed054f8cb06e7cb20bc74ecba9680077a393302cae9366a720cd232697a141d2"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c04__y2304_x768.txt": {
+  "bytes": 370,
+  "sha256": "319fb0f7e6b606bb49d486d88d71e78bc5e8247a79987eba0ffcb211a008810e"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c04__y3072_x1536.txt": {
+  "bytes": 740,
+  "sha256": "3d18f40366d5c0186134ba6696f974b4af0de915c1ba589962f37a976a77b7f0"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c04__y3072_x2304.txt": {
+  "bytes": 740,
+  "sha256": "c1d368bee66b80463a8398adb87b7a6014057031c2fa0681165de36bb1224b33"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c04__y3072_x3072.txt": {
+  "bytes": 222,
+  "sha256": "650241582463d4aa2f5287bf97a32271aa1ec0e82eea1dcafc3ba161ad20c2c2"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c04__y3072_x768.txt": {
+  "bytes": 296,
+  "sha256": "ea472b78e1ec515cbc9a5e92742f2bb4480121740ecf17463c2eb7a938fbbd09"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c05__y1536_x2304.txt": {
+  "bytes": 74,
+  "sha256": "e034e6bc160f9723af23fe483a986294215913b7bd559190f95565a00e369f8c"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c05__y1536_x3072.txt": {
+  "bytes": 74,
+  "sha256": "1ce45240a87c776d9639362c9fc8ce9d50c253f01aed871cada917ba4ebdca22"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c05__y1536_x768.txt": {
+  "bytes": 74,
+  "sha256": "1db67273c21863d24cb3aa115be57ab8b50df8a2f372a4f197af0883b9e4851c"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c05__y2304_x1536.txt": {
+  "bytes": 296,
+  "sha256": "5212a73ee6bbddaa4a1339f81ebe5ba4bdc19c4dae60ea7cbca72fd0bd497391"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c05__y2304_x2304.txt": {
+  "bytes": 518,
+  "sha256": "9bcfaf9c55f3c46006f92a113151a80ee8ba925ae6c757d05c34805e9997c911"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c05__y2304_x3072.txt": {
+  "bytes": 296,
+  "sha256": "362901028c0a702b4b1296f7dbdd24a2e26356cb90e5241e6f29b5229e651099"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c05__y2304_x768.txt": {
+  "bytes": 592,
+  "sha256": "a0a43fe4fd3a4912e8da36ff6ec86a33ee37c9fd460e8dab5bbb7412a7ac8269"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c05__y3072_x0.txt": {
+  "bytes": 296,
+  "sha256": "bedb889abd763da9be7e3492d3fcc31c2d7b9aa92e52d7b1c51f6ecb0b80cd1e"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c05__y3072_x1536.txt": {
+  "bytes": 814,
+  "sha256": "a1983403e1fa9a1aab3666de820ee69ca3a1ce7c5ad9c333e8a4996ef515e024"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c05__y3072_x2304.txt": {
+  "bytes": 740,
+  "sha256": "68bbe9bf163f41677fca2bc3f10896714a8967fe461bf42b47af0a9f068f8238"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c05__y3072_x3072.txt": {
+  "bytes": 296,
+  "sha256": "f8fb2769063b9531a6ae0754c829fbac661afeba0f023ec97a2577789e54e325"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c05__y3072_x768.txt": {
+  "bytes": 888,
+  "sha256": "e9134600bbfc4b30b0a2b18fa6089c4b7bf82fda3adc27237a0ddcb47e4f1e5c"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c06__y1536_x0.txt": {
+  "bytes": 148,
+  "sha256": "2c5086d5002c518b91469e9a8616588af8d1ce0dbfe9f38f46366d5270cf6069"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c06__y1536_x1536.txt": {
+  "bytes": 222,
+  "sha256": "2f1b7f010ac8dd5293e33d820b97f7b86e1fc0295f9a5d16c5d35d3cf84365ce"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c06__y1536_x768.txt": {
+  "bytes": 444,
+  "sha256": "632734a9b8c229b001b872bce1c81f1a7d3f6ce970ca63e7e7e9514f46463f5a"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c06__y2304_x0.txt": {
+  "bytes": 592,
+  "sha256": "54bc20bd0dd7dc627824b8eaec96b552030b6ce9feb8b8b1c92c52aa1db88f2d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c06__y2304_x1536.txt": {
+  "bytes": 370,
+  "sha256": "eb69ac86b7ae25826d3d2c323cc9dd580fd4b12d10af21116874940486ef8685"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c06__y2304_x768.txt": {
+  "bytes": 370,
+  "sha256": "84add27b370fae56388fa869675d5e88309f19cdc8cca4f58bf028f19ab424b4"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c06__y3072_x0.txt": {
+  "bytes": 444,
+  "sha256": "3debe47f880acbae064ad43cbc7eed9ceca83670a947c46b8fd68e9808356bef"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c06__y3072_x1536.txt": {
+  "bytes": 592,
+  "sha256": "0b6ae16d8802f1bf701fc06194e6c2e37f269d86d25603768f0079378d45cb44"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c06__y3072_x768.txt": {
+  "bytes": 814,
+  "sha256": "58b88eadec4aa23be6787df9cb5f61d94c061fa0a956c195da2528243f27d387"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c06__y768_x1536.txt": {
+  "bytes": 74,
+  "sha256": "2e49cc38bc66d7a35124dee95f6ee6f0b93e32003de56082b30f657b7aea84fd"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c07__y1536_x0.txt": {
+  "bytes": 296,
+  "sha256": "1abf9839e21276203c5e34e433abb0392997ccd8afb209f77fb6e6d60cc9ede0"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c07__y1536_x768.txt": {
+  "bytes": 518,
+  "sha256": "84091db44ef8ead2d1f52c430705db4259d9cf1f0f3a2645fcd85aac42a48d45"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c07__y2304_x0.txt": {
+  "bytes": 592,
+  "sha256": "c5a744ad6ef0ef3e2f3906ad49115ecdd7ad8268f3b9469df99d3fad58051bce"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c07__y3072_x0.txt": {
+  "bytes": 592,
+  "sha256": "024ad92b711ff8a192621dad2441239433d267cb02b899921706179a8fdd7190"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c07__y3072_x1536.txt": {
+  "bytes": 74,
+  "sha256": "899bc9df19bc17974b86f8431b312cac1cd8833ee772ae92b458a019a7da62c2"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c07__y3072_x768.txt": {
+  "bytes": 222,
+  "sha256": "946908d1d379074f87ee7656932e670a8f5c50404b7ad329d3bccc2c7e9ca665"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c07__y768_x0.txt": {
+  "bytes": 962,
+  "sha256": "9ea5e8311d95bd4e4c396ddcaed1c0c914c431b9ec0c93385af2488117d97b1c"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r00_c07__y768_x768.txt": {
+  "bytes": 74,
+  "sha256": "5ea9ff72415ce1b909544c8ec8a6589c5a2b0f6bf061fd31a12e5d6db2a4125f"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y0_x1536.txt": {
+  "bytes": 1036,
+  "sha256": "107744eca7a73ea43500d8198a509fae683a5e5fa760f50c567f09a08fc89f96"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y0_x2304.txt": {
+  "bytes": 962,
+  "sha256": "59d77ee5840aa8aadbd14cc0a244f8ffbb970bea434ba8579b3ef47f096bb76d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y0_x3072.txt": {
+  "bytes": 518,
+  "sha256": "a32bd4f0e1a154901434a6ec6c306e99ff33c8a1e1598bc253936c1072fe5b73"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y0_x768.txt": {
+  "bytes": 592,
+  "sha256": "ccb1e99896f46c589165df1ddd09b6a05f4dbb48ade166a8b43292366f56eefd"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y1536_x1536.txt": {
+  "bytes": 518,
+  "sha256": "4f1e07ab25084a63f14887db9b2bc949ee55e8ca45daeda67b5b8e80cc6e540d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y1536_x2304.txt": {
+  "bytes": 2294,
+  "sha256": "84edef3086d6e8dcc33b30d1de6b326e0cb62d6d8274d0f165c08e1d5dfe780a"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y1536_x3072.txt": {
+  "bytes": 740,
+  "sha256": "cbe0712008a517580456fba83a97b5f4fa90525cfff362f8ec15f6e9476ffea5"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y1536_x768.txt": {
+  "bytes": 444,
+  "sha256": "c74cee58a835279de0b46125187671f9059a3bbada63c2175b9c2fb3e9604d61"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y2304_x0.txt": {
+  "bytes": 296,
+  "sha256": "81a027f004150d80995644d12472d7df3f3783bbc93dde5da0863acdbc1b94f5"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y2304_x1536.txt": {
+  "bytes": 1554,
+  "sha256": "7f5c9d9fc29fb4e05257e31068c2fe11a667932e1c32b84fc4d62b06747112c0"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y2304_x2304.txt": {
+  "bytes": 2294,
+  "sha256": "7cb75c2bab1284cdc6d054b1ad89d066ba55fd143ca8f895cf2a67862d6d570c"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y2304_x3072.txt": {
+  "bytes": 1406,
+  "sha256": "1dca49257c942999bcf424607b6fa3cc255639ff34d6c634dbdcea4b4f68b1fb"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y2304_x768.txt": {
+  "bytes": 370,
+  "sha256": "d22d0bf9e759ebd83686c51b77164b902965b9717be92bc934f594c5fb249989"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y3072_x1536.txt": {
+  "bytes": 1628,
+  "sha256": "aa7d4dbbbac62533d95d5a7286000b1a13c9b0eba020f028bc016d7e6ed8f73d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y3072_x2304.txt": {
+  "bytes": 1110,
+  "sha256": "601a9110a38f46522da86650f29c1b83d88d2a31df8d047419ca16b7b8576965"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y3072_x3072.txt": {
+  "bytes": 592,
+  "sha256": "1ffb45ac9b7a7ee7eeae3d6600e37598c999baea96c314c48a38076c88f4f296"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y3072_x768.txt": {
+  "bytes": 296,
+  "sha256": "6c2cd6a1b39a1f6105ed4155339233caa6db308c500fe546f1c160bf9cce0d00"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y768_x1536.txt": {
+  "bytes": 1036,
+  "sha256": "f45671ece7fa70c06a86d6b4a39349f5834438cafb3d53f2b095cede5606ac04"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y768_x2304.txt": {
+  "bytes": 666,
+  "sha256": "092c675954f13274770bb41efb99eb7af8500071e915ab8b003f21b587b0ebd9"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y768_x3072.txt": {
+  "bytes": 444,
+  "sha256": "081fa78b019f965f8698bd05ae8604a83af36d755e82b37e2888e13e3c01c8bb"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c04__y768_x768.txt": {
+  "bytes": 518,
+  "sha256": "c93fea109ec65d0679b72d49b25829f1bc41bfbfe06837540d4651dc3088ebc5"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y0_x0.txt": {
+  "bytes": 148,
+  "sha256": "e5fbecb1a47878085a4faa5ab9da80636f1c0a3907ad85cafa2800ef4964c7b7"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y0_x1536.txt": {
+  "bytes": 666,
+  "sha256": "06f3e2aeb23a39fdba65d3275d005b5dc0c7b33963aa62a870f7f6e71db0d006"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y0_x2304.txt": {
+  "bytes": 666,
+  "sha256": "b55e8793bfe79b499f094f3e3cae4678b80e5987b8fa6fc759b37556c6e7d63b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y0_x768.txt": {
+  "bytes": 666,
+  "sha256": "c5d14bc80fff1743ee5ffb3194da2eb4adadd564ae66eea1d2884508be5af7a9"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y1536_x0.txt": {
+  "bytes": 296,
+  "sha256": "3afe84e8b5b84bc65b7cbf4476bf63f8e3cd222c4e513baae18801ee4da6b82d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y1536_x1536.txt": {
+  "bytes": 518,
+  "sha256": "861e0802d3f05314c3676af7a39d9c7f4e7cdeacea2dd8696821eec67e642edd"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y1536_x2304.txt": {
+  "bytes": 1258,
+  "sha256": "c71eb3d7e374e005fab8a2853067927cf68f8f389f5a53c7c1de2e4ac4123f4c"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y1536_x3072.txt": {
+  "bytes": 444,
+  "sha256": "e7515fcffcef83f9d437a0fbf23e299bfa098c3d8b8112c07a8e63a01fdebda3"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y1536_x768.txt": {
+  "bytes": 962,
+  "sha256": "52e2db5f443aa4f62863ff92556f69b7e026e752f99d232043f8fbe77135e57b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y2304_x0.txt": {
+  "bytes": 518,
+  "sha256": "53cd102729cdd2c794b7cf67f801d27e30815e062783d2e916144957f450b87b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y2304_x1536.txt": {
+  "bytes": 592,
+  "sha256": "e04a77d854fe0a75ebac0b2821b29533abbd2cc8a3e0311279ec09bb24dc2c8e"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y2304_x2304.txt": {
+  "bytes": 444,
+  "sha256": "759cd3f0149a44cde9725377393f2359411afd7f846832fd68d7856d1c5110d8"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y2304_x3072.txt": {
+  "bytes": 296,
+  "sha256": "d8ed836c490beecc904c9334bb543fbddda34b75bd4b3dbbf24ae88d3ffe35fa"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y2304_x768.txt": {
+  "bytes": 740,
+  "sha256": "1acb123a8d38fa59c0251e44a09fb0ea9b07cae65977a65a3b6b7b94793ea5d0"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y3072_x0.txt": {
+  "bytes": 962,
+  "sha256": "145681cb4da6c43e561ff2274046c8674ba323082355bce6b628ba9cc43d65c5"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y3072_x1536.txt": {
+  "bytes": 1184,
+  "sha256": "281de6ffc176f1b9be7e0368ddb0c9e9016ce3516f7e08d5b0eaed57558cabe6"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y3072_x2304.txt": {
+  "bytes": 666,
+  "sha256": "2f5fee4ba12c689ac458bf45ea797e64e02c01cf681423b012df9c6931b69d03"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y3072_x3072.txt": {
+  "bytes": 518,
+  "sha256": "c75dda3e92d9811941a06438b58afd0b04e6823dbdb558ebb1fd1495e05ddf67"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y3072_x768.txt": {
+  "bytes": 1184,
+  "sha256": "4503d1834bfc69d0f0dab9cc08f8521732f8f08bb03ac528109e9db59bebe0bb"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y768_x0.txt": {
+  "bytes": 370,
+  "sha256": "8aadd5bd0aca89f5d86e2bc41be8198188e8b52ae8c71791a4052954d70b17b7"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y768_x1536.txt": {
+  "bytes": 370,
+  "sha256": "944bb169f9981e90ab426868e86dd458dc956695b3742064290d887922aca037"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y768_x2304.txt": {
+  "bytes": 370,
+  "sha256": "afa0de8ca78214b8e3bb385a6685dc0744dd76700c89eee47c9d150c3d09dd61"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y768_x3072.txt": {
+  "bytes": 222,
+  "sha256": "54517234156599739e64d52f69cbc80f8d707797a6b8a2ac5241c8d65f56e4af"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c05__y768_x768.txt": {
+  "bytes": 666,
+  "sha256": "3d11381c6a6c5c2b9b16f40d8cdb0da3c6f3629678de294e41e5fe241207c10c"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y0_x0.txt": {
+  "bytes": 370,
+  "sha256": "32eda66353e1cb900d07c808fd690803a7e696b2650bae46c86573ce42076d34"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y0_x1536.txt": {
+  "bytes": 296,
+  "sha256": "c96414316709a5588ec411489b34725b35e99703bbfd6eb6bbcf1f925bfc428a"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y0_x768.txt": {
+  "bytes": 444,
+  "sha256": "625e02ecf581aeab0d415ed19a9c98ef2051bae2412c67d72a6e3035a987717a"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y1536_x0.txt": {
+  "bytes": 518,
+  "sha256": "a69a6babe26ed7b116c198d94ef9ef8ad7f7adb62bac329a053dcb6eea5309a8"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y1536_x768.txt": {
+  "bytes": 370,
+  "sha256": "93b5cbc43499e97bede1dbe22e530bb02248357c240b9ce2fea982546532bbb5"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y2304_x0.txt": {
+  "bytes": 666,
+  "sha256": "84cacb91198fd7ca45727273c9d4ffb2216a17f3be374ebfea26a6db7248c794"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y2304_x1536.txt": {
+  "bytes": 518,
+  "sha256": "6520410119ba26d767e89c1c20de7d3053127f84516233ce9cb3d4c84b6a1a62"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y2304_x768.txt": {
+  "bytes": 814,
+  "sha256": "3e4e6321a6a6f7cfb7d2b371387907af82bc2067bccca4f21e65b5390bc2f0c9"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y3072_x0.txt": {
+  "bytes": 666,
+  "sha256": "7f0d8b1d6f3352857df9a21d8103b82341b8c8c6a559bf6fbc0525e934843fc2"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y3072_x1536.txt": {
+  "bytes": 814,
+  "sha256": "947280d555c32da9968888fa1bfff203e31d0f356b846551909b55cbdd5af028"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y3072_x2304.txt": {
+  "bytes": 222,
+  "sha256": "691905b4a1279f49da5786a5dc7dfede4e66f552f1ff77583ebfaf9b816b4a00"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y3072_x768.txt": {
+  "bytes": 962,
+  "sha256": "f3737112a34c9ffec3aa6db717eccbcc0f18a0a5dcc2cf42a3d445860ce74a36"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y768_x0.txt": {
+  "bytes": 74,
+  "sha256": "27927a8c35fea9023e2be4dbe044b1a2adaf0906db4d3849512f1db648b3e5e0"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c06__y768_x768.txt": {
+  "bytes": 592,
+  "sha256": "daa94026e11ac2d5172869b323c9ac66fb34041a9110d32f7792f1dc186241fe"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c07__y0_x0.txt": {
+  "bytes": 444,
+  "sha256": "0312a652882c5d4f16e90504449c1233a30b0ac86b75149af36c635326d45da0"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c07__y1536_x0.txt": {
+  "bytes": 222,
+  "sha256": "6e7ae139a760bfbd5d8ee61a9a922d263fe40c89b007042a506d82aed3960226"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c07__y2304_x0.txt": {
+  "bytes": 814,
+  "sha256": "91ac34d33ff1a85d5253224c8c259b92b71eebe9bb4187ff75feb032f0961e42"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c07__y2304_x1536.txt": {
+  "bytes": 74,
+  "sha256": "eae51ca3efe970a8a1c43feb29ba989483decee7399124a734733aa663371ec4"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c07__y3072_x1536.txt": {
+  "bytes": 74,
+  "sha256": "42891345a9d00b4a0ab13b22c4fe6289f0780502879da0240aea42bb065b6235"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r01_c07__y3072_x768.txt": {
+  "bytes": 666,
+  "sha256": "4afa22f90d3df6c24831c68a6986d9815bc5ca7ff8dd131fe5d80f0b6f18e234"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y0_x1536.txt": {
+  "bytes": 222,
+  "sha256": "b833beda53ead719726b01a6cac9547fedb6dd9a6f871139102c24d4636d3873"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y0_x768.txt": {
+  "bytes": 148,
+  "sha256": "46dfd3bd382a208112e13dc37e5b5b43b538a4da6b7f12f903407908a0e2a0d2"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y1536_x0.txt": {
+  "bytes": 666,
+  "sha256": "b518297a3a9d2558f01ec08517d2ecb4f3bfc18329d6e4d629b87308a7c7ab1e"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y1536_x1536.txt": {
+  "bytes": 148,
+  "sha256": "fe2eae3aaaa29b09c228ef2cf22c2c1c53f0331b79e155480b00f3eacc1cb2d3"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y1536_x2304.txt": {
+  "bytes": 296,
+  "sha256": "9174d116a9d2ee90f7525b70b2ca568ca2d35e7ab22f64f27e2c5c24d3122ce5"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y1536_x768.txt": {
+  "bytes": 370,
+  "sha256": "bd18c18e860d24b554536c642217fe2720a89d9c10447bf23fc8772173136995"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y2304_x0.txt": {
+  "bytes": 148,
+  "sha256": "2d2d9af9d06e5f7df468da6982de567e368d10c6e3dbf0dc2170dc0798fcd553"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y2304_x1536.txt": {
+  "bytes": 666,
+  "sha256": "18ca0fac78f7ee25cf15a35fe3832abad6d71015919b967d83b714b04d227c56"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y2304_x3072.txt": {
+  "bytes": 222,
+  "sha256": "46aee09381c8a05f07bbd562eefbfb8efab6063483e71b8f018bd68273c461e3"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y2304_x768.txt": {
+  "bytes": 444,
+  "sha256": "f331c8334c9c69156e84214917ba038acbc60452d8aff1c6dce93a1fcf4212a9"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y3072_x1536.txt": {
+  "bytes": 666,
+  "sha256": "2db70c103395d57cb0fc6e89523f8a835c4b3a3ac4583d16a652d83a3af7cc66"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y3072_x2304.txt": {
+  "bytes": 222,
+  "sha256": "886f29eef787213ff1e38961a9ae207539293bc3fdb7713686f8f7e9b41276cb"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y3072_x3072.txt": {
+  "bytes": 222,
+  "sha256": "eaee7052d873258bd511a66cfb34be5273538726702ce68335666008d9f8b043"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y3072_x768.txt": {
+  "bytes": 370,
+  "sha256": "4ff81493b62b53906cbac963b01f26af50d49547c9dbce462e377155c70c40d6"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y768_x0.txt": {
+  "bytes": 74,
+  "sha256": "497fdeebd4cdf153f8b1f1dc240d22cc89a788fa14df4dc7c96ce94b066fd2c6"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y768_x3072.txt": {
+  "bytes": 74,
+  "sha256": "23a8b7249eb744222314a7c0636d6ab92c3bfb5faab7a6882565d33e63fd098e"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c02__y768_x768.txt": {
+  "bytes": 74,
+  "sha256": "17b77c322ab72ff2abb64fa1e8b5ecfd9aa3b12d12a61a7b2d464008d93ed86d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c03__y1536_x2304.txt": {
+  "bytes": 148,
+  "sha256": "3ec543d8df45bdf4bfe03a61093b03f1369646f80016ee2cddc8fff6f765cfea"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c03__y1536_x3072.txt": {
+  "bytes": 444,
+  "sha256": "277428069d4a513e2785394b479cd96d59b58af774a65eeee830279d4e14047b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c03__y2304_x3072.txt": {
+  "bytes": 370,
+  "sha256": "eb9fb479ff39b3c47fb0348f23622b83e358778e2fb3198ad2a9f18d62c51c12"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c03__y768_x2304.txt": {
+  "bytes": 74,
+  "sha256": "be6001d46444a72d0c1a375bea9e793517220f05bd22fb900df012e70f45424e"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y0_x1536.txt": {
+  "bytes": 1480,
+  "sha256": "85cd3e0d1f8eecae1ad386f6c5d770b7ae4fb8c3d3d38f795880da44e58294e3"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y0_x2304.txt": {
+  "bytes": 962,
+  "sha256": "ee6cf11f45f7cac3cb325419dbb190c5a991669571216031506735b1f224fa2d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y0_x3072.txt": {
+  "bytes": 1332,
+  "sha256": "adc216296987976281234ba245e8029b4983a5a280730e1f8aa13be70cd788de"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y0_x768.txt": {
+  "bytes": 370,
+  "sha256": "616b54e7d0eae0a88f87a0be95376528cdab63f38da05a4390ddeb30b8eccb7d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y1536_x0.txt": {
+  "bytes": 444,
+  "sha256": "571b3d8bbf7366dc9334eb804decc6086d08bef8859433106b5e959813dea814"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y1536_x1536.txt": {
+  "bytes": 962,
+  "sha256": "4c0a633f02d317901d915fd650eda893316d568239a72c6fe10889d890d5ca02"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y1536_x2304.txt": {
+  "bytes": 444,
+  "sha256": "0b1f3db645fe8b13a560f1ae4862e5ba13fdf01c512f81a6e2977e2cf3fe40b1"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y1536_x3072.txt": {
+  "bytes": 370,
+  "sha256": "b40eb1ff8aef11f29dc3ac69ba6b584d1a207371a03e55158b44fe75857dbcbc"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y1536_x768.txt": {
+  "bytes": 296,
+  "sha256": "fd4f79f90f3538be1780ec595d1724a413bb5bc558b7103dcc73ea3633e2ea01"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y2304_x3072.txt": {
+  "bytes": 518,
+  "sha256": "b0335ed035729f472bc64dd7840f0b67d07aa37daa97380c93eb7b12d8589932"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y3072_x3072.txt": {
+  "bytes": 444,
+  "sha256": "ee93d2e191a8c5a896e437a918baefacceb26a3c1af4ffb85584d044e911a35a"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y768_x0.txt": {
+  "bytes": 222,
+  "sha256": "9a7a035c122069497e747aaad763ad6c6f8671954af315de9ba0b30008f3aabd"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y768_x1536.txt": {
+  "bytes": 1406,
+  "sha256": "5b2df5763379ceef1b7d3c1eec3921cc09ab98196cf450fbfd68a7f6e5dfdb28"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y768_x2304.txt": {
+  "bytes": 888,
+  "sha256": "1a6b0faf95a0117a993879693b0f5329e425594e624bb3891da5e799dcc0d5cd"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y768_x3072.txt": {
+  "bytes": 1332,
+  "sha256": "8852fb5d1c3020c1f5fec9a6f5a38c8fcaf17dbbfa543f8fba0f3c5f4814c388"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c04__y768_x768.txt": {
+  "bytes": 370,
+  "sha256": "126b18b89407e1ab0a9b5633204239e7228b60109fcc6bdec3b5f0b079176313"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y0_x0.txt": {
+  "bytes": 1332,
+  "sha256": "dd66ccb4308d93b70b8303780444dbb661e02e2463eb9e102a68a841544a4f47"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y0_x1536.txt": {
+  "bytes": 1332,
+  "sha256": "33f70ed1986bc4713c2c7d9ff294a32d0f63d8d820b31461ec39763bc034695f"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y0_x2304.txt": {
+  "bytes": 1036,
+  "sha256": "c68eda1ecba369856c4033090f0509c912198d1cb43d518545179e70140ab5d3"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y0_x3072.txt": {
+  "bytes": 592,
+  "sha256": "b558e50ce67cbbd7d4bc114630955e5ca0028ae2ab0bcf709ba28b52d21bcc4c"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y0_x768.txt": {
+  "bytes": 1406,
+  "sha256": "61f818b176dcedac8f6c7edfa877d24380d6884e8bca914dc9508701ecb2ca00"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y1536_x0.txt": {
+  "bytes": 444,
+  "sha256": "20edd75ee7eba719d9966b36d2adeccef697685754eac9a43e09bce83fff6fd9"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y1536_x1536.txt": {
+  "bytes": 1184,
+  "sha256": "dcec274a8f3d2a959c138ce42ec07c36f00351b671b533fb42c581eaed927e4d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y1536_x2304.txt": {
+  "bytes": 666,
+  "sha256": "a438d5c1522a776b1b2cd22182788bc1ef7cfe3c888a511c9beb98f2196472cb"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y1536_x3072.txt": {
+  "bytes": 444,
+  "sha256": "450fca6ef313d03a818e5479ef8c907db699d992f11d82f1ae85693d6a108c7f"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y1536_x768.txt": {
+  "bytes": 814,
+  "sha256": "6b887846d1fb59b5271b22e497aa25151ae5c9d7f1f0b1c18977da82f21fef6c"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y2304_x0.txt": {
+  "bytes": 370,
+  "sha256": "cf645e6c99a5d40d728f81179186a82c4098ae3931123dcb270b6d4f3217e774"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y2304_x1536.txt": {
+  "bytes": 1332,
+  "sha256": "2db1b1cae00a2dacf6eea9e7261c9cedd1cd80a35253534b20fddff4288576a5"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y2304_x2304.txt": {
+  "bytes": 962,
+  "sha256": "4d070cf4c1609f37b95d1b396d686e68a36f8acd27a1955dbaee60383cab7708"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y2304_x3072.txt": {
+  "bytes": 444,
+  "sha256": "9c4a9871b9dae3cc134906e77b51777f0cebc258d471df74e92a99312281fb61"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y2304_x768.txt": {
+  "bytes": 370,
+  "sha256": "f3c2104083502de57bd6eb600d6df0dd44c8467d2426ef9b7623fa6c93dd8d2d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y3072_x0.txt": {
+  "bytes": 222,
+  "sha256": "52e7b1c800df45f7b48dd14ca9da8e009e557fb64c61e18c034f3062a1296b31"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y3072_x1536.txt": {
+  "bytes": 592,
+  "sha256": "055513835c52e5ca67cd23fb760c9c8ab5252b4e79d5cfbd94290f03727f074c"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y3072_x2304.txt": {
+  "bytes": 444,
+  "sha256": "e557244b1c4693b4f2a001aa4449a666105c680aaf1a40522a1c7278110d2cc7"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y3072_x3072.txt": {
+  "bytes": 814,
+  "sha256": "e0b1ed6c26307743e33e7fef251a061168670f56be33b0d134270346c79a9c22"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y3072_x768.txt": {
+  "bytes": 148,
+  "sha256": "3472fec50aa693b063033de515825490e869dc7456e896cce6de058c784171a6"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y768_x0.txt": {
+  "bytes": 962,
+  "sha256": "06c9de45435278f9013869eae98e43bd98fb0f7dc3a0910146fe7dd2931feb77"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y768_x1536.txt": {
+  "bytes": 740,
+  "sha256": "f70aa97caab5a96d4267a27ac9d25006e3596853bc6cc6b7fe393c48dcad7e15"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y768_x2304.txt": {
+  "bytes": 814,
+  "sha256": "daba8cb9d4dc0605b557685f9811791f192fc5df978531d57c2fbe0d6074fc62"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y768_x3072.txt": {
+  "bytes": 518,
+  "sha256": "214076f077608b81cf7e2df2d54b9967182c39791cbf41a15efa1ee9d9b8ba51"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c05__y768_x768.txt": {
+  "bytes": 962,
+  "sha256": "56da777c4a14cdcb5aafcb2e5b453b454336dce0cc67b10ecedab79ebb1a2c9b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y0_x0.txt": {
+  "bytes": 444,
+  "sha256": "e3b850f667c108a74ef242c9cfb01784d9a925026f5e6fad67e35e2c84753f0b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y0_x1536.txt": {
+  "bytes": 518,
+  "sha256": "9f805a39a6c450cd22d070fab004af1857295f6b2339cce8b2f8607d42ac8a49"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y0_x2304.txt": {
+  "bytes": 444,
+  "sha256": "ce1cc62863ea8fa002eed7dc977ab32c779adad9c6af092ee2af08e1febbef5d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y0_x768.txt": {
+  "bytes": 370,
+  "sha256": "36ccd7de058241db27c4eff2cd31f2ae0aea71b671d97c3dc9a30754de0e795d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y1536_x0.txt": {
+  "bytes": 518,
+  "sha256": "ccbb4e5724bae13ecc21dd0036933ba030627e7ce3de31f3c275618c535d8eec"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y1536_x1536.txt": {
+  "bytes": 666,
+  "sha256": "f923b8c32883b80b95506e025533a3c456eed04c9bb2c5ed9031b32732b7d485"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y1536_x2304.txt": {
+  "bytes": 222,
+  "sha256": "e332f5747d8bfd7ebfe88998cdd1e4f6d2caa86be824623e16f73629fad9242b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y1536_x768.txt": {
+  "bytes": 296,
+  "sha256": "6bc47a03efb3483a950b807cc37648812e16d9a26d32f03fb42b504a6dca8ed6"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y2304_x0.txt": {
+  "bytes": 222,
+  "sha256": "d9b75c39f34d5904ba85dd5bdb9eb897fe776485b1eff9526856ecc7e4d4dd38"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y2304_x1536.txt": {
+  "bytes": 518,
+  "sha256": "f5933d1744b5d7241acb0c037bbffaac7570427f62526aa53f2649cd7af0466e"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y2304_x768.txt": {
+  "bytes": 222,
+  "sha256": "f5d1c77e6a6d20fcc92fdab68a584716c03de7d0b72ef293c1bcb17f0e74dc76"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y3072_x0.txt": {
+  "bytes": 518,
+  "sha256": "8fa328e4cf9a2cd36643bf9f1fc3a41128fbc2121d85cfa5b7fd82a791f93be7"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y3072_x1536.txt": {
+  "bytes": 222,
+  "sha256": "a5436cd29f18b5e29cc6c3f7a381c8ced2a629e0e242a991d903fbc7ff05931f"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y3072_x3072.txt": {
+  "bytes": 296,
+  "sha256": "3b7cec1665512adf7cca386130f92cd3e751678f9f7c9f8cee1bd47c2fd7d5a0"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y3072_x768.txt": {
+  "bytes": 222,
+  "sha256": "5b2999a479e41f138273a67b08d249fb1170b66e89d0abd01c4cfbe2b74128f1"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y768_x0.txt": {
+  "bytes": 444,
+  "sha256": "b57a1e7ef2bedc0ca389152adddefd38afb0523dd1f94e53ae0a2131dbc21965"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y768_x1536.txt": {
+  "bytes": 666,
+  "sha256": "686d6e7be673f12111906e8385fbe8b186ea8e0feda8f8463c073dd54e8ea98e"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y768_x2304.txt": {
+  "bytes": 148,
+  "sha256": "58fb68cd4ce57681ffce2c55c6003ed3224c91a72929ec50b66a440c214b71ef"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c06__y768_x768.txt": {
+  "bytes": 370,
+  "sha256": "554c05391cabcfb691f6ba97fd0062bbc09bfdc168f2eb55f2123bba0d9f323f"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y0_x0.txt": {
+  "bytes": 222,
+  "sha256": "75f7ff85ef376cfa0406b1e7d5d57e0d864715a3db2b0926c263c8ad890ff2c4"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y0_x768.txt": {
+  "bytes": 444,
+  "sha256": "be6eb7092206eeee8f65865555d45d6570c19d7e0e9371cf52d09abb31bcca93"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y1536_x0.txt": {
+  "bytes": 592,
+  "sha256": "e4a5e9131be81b7c8f5d4026b2de88fc4b7dddeeb59bd8ffa0e860e24b66c7ba"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y1536_x2304.txt": {
+  "bytes": 444,
+  "sha256": "62076a080f89b7fb591ea7afc3db44a8c9db2ff3d69434041cc4a9159e27dc48"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y1536_x3072.txt": {
+  "bytes": 370,
+  "sha256": "a091d8b274764d13a11c8bb355aad8f1cc69664a84e4d9f695eb645513c1106b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y1536_x768.txt": {
+  "bytes": 444,
+  "sha256": "c4320b5bc716fe986fc101349781477d680de6ecc5e8dfda871eb943c428dc27"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y2304_x0.txt": {
+  "bytes": 370,
+  "sha256": "0dc555ab8f4395c0fc35c485bbc97099f40b7d9704818258835b766a8039be8b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y2304_x1536.txt": {
+  "bytes": 444,
+  "sha256": "028fd1f6100cba3030a4b3d8162221aa72ce606b53226001f43839c5b2da3c38"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y2304_x3072.txt": {
+  "bytes": 296,
+  "sha256": "e60d76c88c57b62a7c95bfe4ab3d4cc6b7e30a04b063d6cc464031080c1885b3"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y2304_x768.txt": {
+  "bytes": 592,
+  "sha256": "10f690c8c88a4dabcabbf2b615d0fedd7c18aa003344d10c59f766f91a5c3436"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y3072_x0.txt": {
+  "bytes": 296,
+  "sha256": "90743abd76dacbd4bb9a41142bffa1efd0984bfb9ab7d240429b246b608f7917"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y3072_x1536.txt": {
+  "bytes": 296,
+  "sha256": "4d3443d1956c461f4c2f36222f68829be176d5e93d3aa74dfbd1708cd1318dbd"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y3072_x2304.txt": {
+  "bytes": 592,
+  "sha256": "27ef99bc2fe241c39e4a2f0695b5f13851ab41898ba932a9cfd4d50ad19c3f95"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y3072_x3072.txt": {
+  "bytes": 370,
+  "sha256": "2f8fcba2a71306d8e51db7d2b4dbd57996f4a249ef6c8d847da4749fc1248e03"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y3072_x768.txt": {
+  "bytes": 148,
+  "sha256": "e881cb29046d62ce63339ac65a5c1b934eac868c727fd4e63503f0d6f9df0394"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y768_x0.txt": {
+  "bytes": 518,
+  "sha256": "9ae574d660639aaf985d7c5c2df24d71ba748b6b8d82a9a3cd54bca65c8d6a9b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y768_x2304.txt": {
+  "bytes": 296,
+  "sha256": "fd95a2fab6c07b54f17db4eadadd8317b0c4dd2022bbc062620fcbbc2601be1f"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y768_x3072.txt": {
+  "bytes": 222,
+  "sha256": "bca8ab72a3e7176f04c6ad1b6d0683c0ed3e38f3344ce39fa398bea079b07bd7"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r02_c07__y768_x768.txt": {
+  "bytes": 148,
+  "sha256": "4a41f4de6c954e6c4b404a9175e5b0e4c67e8080909a5661ac619c0735f4a55d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c03__y0_x0.txt": {
+  "bytes": 222,
+  "sha256": "5c9ade9f0ed5963ab9b7a7661855609f4a41d13a6994f2795a59b70e2cfc7205"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c03__y0_x2304.txt": {
+  "bytes": 296,
+  "sha256": "e8322674b3d58a492864f4090043c86491c4501c686b5c5967570a60a2323a00"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c03__y1536_x768.txt": {
+  "bytes": 740,
+  "sha256": "552814d74dc2e0e664aebdcfe7c24d749a83c4dc80fbbc43f5825765b0e0c0da"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c03__y2304_x1536.txt": {
+  "bytes": 444,
+  "sha256": "4761e477a588f1abcdebacc13df90b534aaa53ea162936ee82e8cfa709a0940f"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c03__y2304_x2304.txt": {
+  "bytes": 370,
+  "sha256": "2c75cc43eb1027032207be0489704dfd87c4cdb32912f4c71eb8f56a9dad86d6"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c03__y2304_x768.txt": {
+  "bytes": 370,
+  "sha256": "6901d138d9459811cbde19610142ac19de481e34e62a0d040dcdcd9af6dc6df7"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c03__y3072_x1536.txt": {
+  "bytes": 518,
+  "sha256": "ef5c7fe7c1bb222bd0b6231cedac2012f28eb989b41a4d651e6917c5edc74e9b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c03__y3072_x2304.txt": {
+  "bytes": 370,
+  "sha256": "124d31c4af5b723efa0fded4587663144785dd0a8914a0c4e0c7dbafe8fbc464"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c03__y3072_x768.txt": {
+  "bytes": 222,
+  "sha256": "6af84a99f9325ea752fbc868ee5ebb4712c09ce5deafb4010a112d99df73248b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c04__y1536_x2304.txt": {
+  "bytes": 148,
+  "sha256": "15b91516b598ea6b5473fbdbf88783839893fc73a5bcf1825a515b4e84fb5a24"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c04__y1536_x3072.txt": {
+  "bytes": 222,
+  "sha256": "7fdc68c1e2eccd037fbd5177a411de1679a823f1626bd964163070ccfe5162f1"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c04__y768_x2304.txt": {
+  "bytes": 444,
+  "sha256": "d44418e2625400e9d3eecf2969b2557c5cdcfcfee066241f2a30c472f99e07c5"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c04__y768_x3072.txt": {
+  "bytes": 592,
+  "sha256": "ea239cedbd930b778dea7f0df5b536bbd869ea8bafcce10e8a5d8d17ab59130d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c04__y768_x768.txt": {
+  "bytes": 370,
+  "sha256": "4bf020694fd987e9f09bef9da047e54aa075d3110ad7e162f182d0e8beb46740"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y0_x0.txt": {
+  "bytes": 444,
+  "sha256": "2802755a98c5c86e95e88744ae40eb0484ad99b97337b19f2de455c8df1b6418"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y0_x1536.txt": {
+  "bytes": 296,
+  "sha256": "8483538f18cc8b84c50798d2d4bb54823d8130867fac7f55af16fe0aea8be09c"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y0_x2304.txt": {
+  "bytes": 740,
+  "sha256": "eaa6897122678930d43ce8f2fd3b7b03757de88f6d4208b9ba0d514dbe2fcf96"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y0_x3072.txt": {
+  "bytes": 962,
+  "sha256": "b1fa1406c95018f96a7b8d03f844837ba7ff667e633f9ec9884888c41e48d333"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y0_x768.txt": {
+  "bytes": 148,
+  "sha256": "265b411b466c6d9ca57db2160e3f60a85155d1d00944580c1dc12dbcb935580a"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y1536_x1536.txt": {
+  "bytes": 370,
+  "sha256": "7e25f8e5710dac78c3b4666c26f60f0b05fbe7ac024507cadfd72024b1e92eae"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y1536_x2304.txt": {
+  "bytes": 222,
+  "sha256": "70717a353f7623095f4ebc5e428783d065b25b804c6f27c253af370ee0de8310"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y1536_x768.txt": {
+  "bytes": 148,
+  "sha256": "ed5f2a7c5e041bac79636e00e1ee509de972b2dfb61d1c726864825a4577561e"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y2304_x1536.txt": {
+  "bytes": 740,
+  "sha256": "0dc1c9d9f63d5a03213f24ebeaee54970f6ee898d22f46b9757771930425d0f1"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y2304_x2304.txt": {
+  "bytes": 592,
+  "sha256": "a8408723ca3a0590013f42c6a894c59dfd92970133926bd49fcf13e31cea8de9"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y2304_x3072.txt": {
+  "bytes": 518,
+  "sha256": "aab0f4b2e5c027e50f05ea83939da739483336027c4dab4b2543449d0395b7ad"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y2304_x768.txt": {
+  "bytes": 370,
+  "sha256": "120a614ed7e103fb44d796fd31049c233abca8f5e4dbeedd7aa6ab1661ad3624"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y3072_x1536.txt": {
+  "bytes": 814,
+  "sha256": "13825e2a0bfc34d7b56922f7186058eaeb8241b99c86c1a6cf203dd37bd5295f"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y3072_x2304.txt": {
+  "bytes": 444,
+  "sha256": "2da7d41d98230e0cbfcbcf4d7b44619edcc3c691fe27700899e0af11e19f4ee3"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y3072_x3072.txt": {
+  "bytes": 222,
+  "sha256": "2ba659d8f848e8cf204c0c2551c135e660ce753e31d7d161695e7926a70f2fd7"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y3072_x768.txt": {
+  "bytes": 296,
+  "sha256": "61ab16ea66c292e72e67416c3afdad9587824675804c09193f5d1c16507137ef"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y768_x0.txt": {
+  "bytes": 370,
+  "sha256": "c973f09254e8f422883cec63e8c6fdcc5d32b9302c448dc6689cfbf569b6e1f2"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y768_x1536.txt": {
+  "bytes": 592,
+  "sha256": "9b8a06f625e34f801e1d85dec287d2d0487ee8303bcb9aee68277591d642148e"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y768_x2304.txt": {
+  "bytes": 296,
+  "sha256": "e83e2754abf6bba8d189604d752b176d23e6f3f9fc7909718ce0980885771208"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y768_x3072.txt": {
+  "bytes": 740,
+  "sha256": "0a6fad8817367a3ee895661f5dd11364fa0f054256001cf7e04ab550e1283363"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c05__y768_x768.txt": {
+  "bytes": 666,
+  "sha256": "6f9be8731b8bcb9edac3787645670de14122fdd5048c2dfe4243bc9c6eee993b"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y0_x0.txt": {
+  "bytes": 962,
+  "sha256": "438f1a90c3516a5ff439f231c57cc5477fabef345c2f7e622c5f9876d729e8c3"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y0_x1536.txt": {
+  "bytes": 370,
+  "sha256": "1754c084e159c2e9016b9efe2c74a442d9c12fd160266ef81d9c694e22cb821f"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y0_x2304.txt": {
+  "bytes": 444,
+  "sha256": "ccc06da89206638bbc3fca399414f226012863c77ce8af522dc26b69111fe965"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y0_x3072.txt": {
+  "bytes": 444,
+  "sha256": "bf1980e506d02c3229362a45170585c331991223524c2bb612c1a3c6476600bb"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y0_x768.txt": {
+  "bytes": 518,
+  "sha256": "7b96116e9ffabeebe81b766e77cf088b66632a14de1c65257325d01dd0c48e7e"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y1536_x0.txt": {
+  "bytes": 518,
+  "sha256": "d1d518b0d9640fd18ae7f3e07b1362317152de55f42c79a368cc4e085fe8f444"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y1536_x1536.txt": {
+  "bytes": 74,
+  "sha256": "98e9dc683dfd9c4da4920ab9e22fff1395d85cfb4bead3f0733457c3f5811e46"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y1536_x768.txt": {
+  "bytes": 148,
+  "sha256": "da10bbe77c42fc5a2b2e0a5507590235fc7ff3550966b74e17fad85ebf0254d5"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y2304_x0.txt": {
+  "bytes": 740,
+  "sha256": "18d6c69f93820d2cc2229bea52af1b668d9d7e78b2b63faf753d2d6d2371bcd0"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y2304_x1536.txt": {
+  "bytes": 74,
+  "sha256": "c38c4d7d9f7d802e8cf35bb314e3ebf65a3416a137ac31380a084b70a54d7d07"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y2304_x768.txt": {
+  "bytes": 444,
+  "sha256": "eb9d361a88745c24e71733ffd741746e022c04789205798b636b2035e6d6ca33"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y3072_x768.txt": {
+  "bytes": 222,
+  "sha256": "f26a57b12850de5f0978c1371fa04701ad6807fa41e708431879e7a973874e0f"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y768_x0.txt": {
+  "bytes": 592,
+  "sha256": "bb9bb427b938766589703a06ff12d1868ba51bbbb661bb448f674f8e41936174"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y768_x1536.txt": {
+  "bytes": 370,
+  "sha256": "3de907b01f13632684b19c113431a71d14dd8ac9314bc37779b376f2bb68d7a5"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c06__y768_x768.txt": {
+  "bytes": 370,
+  "sha256": "233fe72cd1bd9e79882640403ef90e1a6d6dd7f03367413e0ddfd66f39e3b28c"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c07__y0_x0.txt": {
+  "bytes": 370,
+  "sha256": "63fd2dbfdf90f492f0e455dd365d75c4b5a4cb91695795c69fa5cc1911b86401"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c07__y0_x2304.txt": {
+  "bytes": 370,
+  "sha256": "22376c4fe36f650381afcfba2d0d6a9b49779c107734cb675fbf29a5a09cd27d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c07__y0_x768.txt": {
+  "bytes": 296,
+  "sha256": "17c7007026ffeca351ccd2f87ddccd2349f1bcbf2908fd680544deaade3f7145"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c07__y1536_x0.txt": {
+  "bytes": 222,
+  "sha256": "99511350fdfaac016c4c791e00fd1c86d18c1f3bae4107db552b38d71c2cb219"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c07__y768_x0.txt": {
+  "bytes": 222,
+  "sha256": "c1fe409373d92e8d18f82d0d5d7ce572e506b0bb4bf873dd9ed710dfe6b80a65"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r03_c07__y768_x768.txt": {
+  "bytes": 444,
+  "sha256": "af794fe688bf92ebb98ea2bd9296e657eec2f6d631f20f90e0150f51214a048d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r04_c03__y2304_x3072.txt": {
+  "bytes": 370,
+  "sha256": "d39e18bbc3a7f398948b8e006babad6b7261ffc294bbde53afb5a9ccae85ab8d"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r04_c04__y1536_x0.txt": {
+  "bytes": 148,
+  "sha256": "ccb3b0583b9d474c8d9bf0b19abdcf560691772f57932f254fb9b177152bece4"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r04_c04__y1536_x768.txt": {
+  "bytes": 592,
+  "sha256": "599496f046a6f3448b6b0f6c695c4eb53c32cc87a8d784daafb4044d81bd37ba"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r04_c04__y3072_x1536.txt": {
+  "bytes": 74,
+  "sha256": "a3bd37df7965fb57adb19d9b1c2109e29d16ccd1bef213fe1610bd0ce6553423"
+ },
+ "final_codebase/datasets/cwd_CtoA/labels/test/woodfin_ortho_r04_c04__y768_x768.txt": {
+  "bytes": 222,
+  "sha256": "63850aaa09a87ab5583c2537b73941ca09c028dffb6909bce35da19377ced0cc"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c02__y3072_x768.txt": {
+  "bytes": 105,
+  "sha256": "447f8682f84d1910a1f588a6ccee153d3cdabb191898fd56dd6eb447f9433436"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c04__y1536_x1536.txt": {
+  "bytes": 589,
+  "sha256": "320c438d334f21173e6d5994358e44f910c21f139844564c07db0b701ac8fdb6"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c04__y1536_x2304.txt": {
+  "bytes": 50,
+  "sha256": "809732444144b86fdb4858adf0898ef3530f2c980dcee2e45452b1a73b9f9fa4"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c04__y2304_x1536.txt": {
+  "bytes": 590,
+  "sha256": "5a9e9d70de0c24c3f589de8951c75571ea634a0ca86865e2dad1d2c2e421c8af"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c04__y2304_x2304.txt": {
+  "bytes": 271,
+  "sha256": "39c2bdde4ffdc6ab1ec92e357ae8b0aa2cd1e9ed56b130b30d4380fa2afb42a3"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c04__y2304_x3072.txt": {
+  "bytes": 268,
+  "sha256": "35b560e62826fa30c6bf1b0973086dae1ab36597bf3a349459354da31e96714d"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c04__y2304_x768.txt": {
+  "bytes": 267,
+  "sha256": "4449bf33b1c5eca1ab1d9680c247fcc2b02e9195c82c620b7522c510b4bc71e1"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c04__y3072_x1536.txt": {
+  "bytes": 535,
+  "sha256": "21a3193d8a452daeb21e16b62d0f37af338ff7bfaa0cd2906343d33e8915337b"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c04__y3072_x2304.txt": {
+  "bytes": 541,
+  "sha256": "0da552e666d531f731a8c334acc0a3e9e26ae4626e5a343ebfbdd125e568f94f"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c04__y3072_x3072.txt": {
+  "bytes": 158,
+  "sha256": "e0f98df76e5af520a19bd6c9b3bdc5e884ef186e48827fae6a2b34210e1c2f4d"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c04__y3072_x768.txt": {
+  "bytes": 212,
+  "sha256": "46ee1a31e57f2c3bea831e36b3eb406c540a74cc84e30460fde86943b2333674"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c05__y1536_x2304.txt": {
+  "bytes": 54,
+  "sha256": "6f29af7c591806045f425f2b420e5ac05cfcc93f80acf8d80758e62c7c405050"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c05__y1536_x3072.txt": {
+  "bytes": 54,
+  "sha256": "ee85ef8d08825763a16111903739cb1e2b9bd14eaac46783bdfd68c60a9cc146"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c05__y1536_x768.txt": {
+  "bytes": 56,
+  "sha256": "feda9fd80c9a9e8256a087437170c231417325deea64593f86f6becb8cc789db"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c05__y2304_x1536.txt": {
+  "bytes": 210,
+  "sha256": "faabe462dc3f58691a6d384c79434b1276b8899eb08b865732eecafa736ea429"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c05__y2304_x2304.txt": {
+  "bytes": 380,
+  "sha256": "154e4651e43a48444f137e553bba894642ddd36c8cf51a10d90958125005979f"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c05__y2304_x3072.txt": {
+  "bytes": 208,
+  "sha256": "ac733f5ad993ae2a0da6b57fe318c7c18ed9a8dd8530e6fcc79867ce48b30068"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c05__y2304_x768.txt": {
+  "bytes": 440,
+  "sha256": "a62795604384f49431a04ee25ee1fda569681e65d8d08f865892dbcabb5bc7bb"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c05__y3072_x0.txt": {
+  "bytes": 220,
+  "sha256": "06bee1b51612683fc71fde9e74ba7361c4d423be3aed15c645fd1d36189a1520"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c05__y3072_x1536.txt": {
+  "bytes": 589,
+  "sha256": "c552631885c34a07b8f425bb5028535cf9d26400091400b733a99a7f5f1f225e"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c05__y3072_x2304.txt": {
+  "bytes": 528,
+  "sha256": "144cbc67a1ce4e4dcfc7f23827841e04587db173db7ee70b10f3dcc93fbbcc86"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c05__y3072_x3072.txt": {
+  "bytes": 216,
+  "sha256": "4e834b76d20a55b856253b85199b4c9fc12f53a90653fb0afb3a531e6601a3e6"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c05__y3072_x768.txt": {
+  "bytes": 640,
+  "sha256": "458535cf1f43794d264496a95295a5e097dd4f15c6186bfe1ccb3f7346ad7081"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c06__y1536_x0.txt": {
+  "bytes": 110,
+  "sha256": "14fcb3153b818d5cc8a5ae023f2df4b60c31faeb25de7d5a368713c563f0ec85"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c06__y1536_x1536.txt": {
+  "bytes": 155,
+  "sha256": "42776d6bf0c2631b0025bfdd457cd102eff8f7e0606419722117c4d3ebf29b8f"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c06__y1536_x768.txt": {
+  "bytes": 326,
+  "sha256": "1372cc7ae91ccbeec051b037e8be6589ebbc24331f5a5b0ace29de570fc21814"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c06__y2304_x0.txt": {
+  "bytes": 431,
+  "sha256": "c250ebb3bf8471018a9887b0f7f6f63cd597a736cc301ceb896fa46c0b10b5ae"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c06__y2304_x1536.txt": {
+  "bytes": 269,
+  "sha256": "512af73ba9a49e29e6487048bbd66daf663434d3ecbabea44a0970f828e5ed38"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c06__y2304_x768.txt": {
+  "bytes": 267,
+  "sha256": "a8fd7a3911724cc2186c7ea1ab821bc300babbac4dd2c6dfaffbb2a13fdfed2d"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c06__y3072_x0.txt": {
+  "bytes": 326,
+  "sha256": "088735a9c60adb7833c727b67e88d4e1a50725fe61d862f439983365ebe8c671"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c06__y3072_x1536.txt": {
+  "bytes": 421,
+  "sha256": "58f655c0e7f471b5be3810a920478548bae079c5770a235bb8b995dd21ac1560"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c06__y3072_x768.txt": {
+  "bytes": 593,
+  "sha256": "49438d41f5cea72306c3ba0523571888243b79662164d0983a2cf576e93c7588"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c06__y768_x1536.txt": {
+  "bytes": 54,
+  "sha256": "d6e216df957a6a734a7dcafbe6a5528fa3e3a8c6de14cad97baea726f57e6ec0"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c07__y1536_x0.txt": {
+  "bytes": 217,
+  "sha256": "b7e73d3f707c5e8959d7d4e29f2710cca62bb986dfe8faca73dd05f55acb42da"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c07__y1536_x768.txt": {
+  "bytes": 378,
+  "sha256": "8c514a47e19193721dd4cf99d4519588e67b6b632f5b075cb06c3f66222b66ca"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c07__y2304_x0.txt": {
+  "bytes": 550,
+  "sha256": "aecc77296795dad9726fec1640abcf080184223a6463952427ac8829f6871db4"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c07__y3072_x0.txt": {
+  "bytes": 419,
+  "sha256": "1ff6c2b4b16b238be9fc47466cf160906e16604f6669d8820adb21767fe86ac6"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c07__y3072_x1536.txt": {
+  "bytes": 54,
+  "sha256": "4bc5ec6714e23ed29ccdd48405c5c333af0d380ee731a9959c21ac6cb5074434"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c07__y3072_x768.txt": {
+  "bytes": 152,
+  "sha256": "ede64772d95781226d6f0441d93fe0b2ef2e51cb5648a9c97c6f086be513907b"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c07__y768_x0.txt": {
+  "bytes": 712,
+  "sha256": "d6f4fad1bc7c726ca8cc65f1ed288fd8ab9445cb6b05aa51808fb878e445e938"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r00_c07__y768_x768.txt": {
+  "bytes": 54,
+  "sha256": "aa17774faebd8a564f5433ae032f114acbbe5ba70789f22f613f1888dffc7945"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y0_x1536.txt": {
+  "bytes": 746,
+  "sha256": "e698a28cb8d699bc1a1f3fbf3e5f2eb56ae9562b820581ded627717286d52ea8"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y0_x2304.txt": {
+  "bytes": 708,
+  "sha256": "6545bd9f683bfc71d371eb428ed5863798ef95ef8f492f29446b3ab614ccd532"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y0_x3072.txt": {
+  "bytes": 423,
+  "sha256": "58dabd52f312b9c082941d02bd9c0a4c4a5d0e161438dd71db0f36c4fda59166"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y0_x768.txt": {
+  "bytes": 438,
+  "sha256": "9001e4885417bc71f60b8a965c3c7c45f8704148c8dbe15cb7b27d00d9d3ac29"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y1536_x1536.txt": {
+  "bytes": 370,
+  "sha256": "bd1940f998f8bdde39b601765a8f88b976dbb696750b893d511ab1f46c8c303a"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y1536_x2304.txt": {
+  "bytes": 1667,
+  "sha256": "496be52046c5d6d49fc4f18a1dec4bbe1f92e5f3707815aca6239fbc1caa91f8"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y1536_x3072.txt": {
+  "bytes": 529,
+  "sha256": "fd83bc7812f488e07a3941f543c525fa574f917b692f5320ec48a4db00caa0d2"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y1536_x768.txt": {
+  "bytes": 316,
+  "sha256": "439c525dff2498e629f4003b8a8f579412b76c3b1e5f83570b98552b92c8c8c3"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y2304_x0.txt": {
+  "bytes": 213,
+  "sha256": "51fcbb8f0d2e8e9caa1ef7067cb6cb2f3934eaab4ece6cc96d5b443ace0aa2b2"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y2304_x1536.txt": {
+  "bytes": 1128,
+  "sha256": "4c5e2acc095817bbb515341738ced051dab33d131fe32bfff884b5140c5d7a52"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y2304_x2304.txt": {
+  "bytes": 1646,
+  "sha256": "dc1e14ab3bef9a3d5b55953199aae22d1fc98696af2a88c9dc5c1e51d1792f61"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y2304_x3072.txt": {
+  "bytes": 992,
+  "sha256": "428b6bd27cf3276870c9a109c17db7686ff6b9e7d2b471588c78decbd583aa93"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y2304_x768.txt": {
+  "bytes": 271,
+  "sha256": "4c4aa54c34da96b30e7375ce9ebdab2fdfa6255132848ff214c8de8b9ecfa336"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y3072_x1536.txt": {
+  "bytes": 1162,
+  "sha256": "55f0f5d5d2b0a2610eb777f3641d68ad324f7f2129fb2d7e43a91ab01cd0bcce"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y3072_x2304.txt": {
+  "bytes": 772,
+  "sha256": "55f5ae96a95a8577a012b0dc1bb5f13eabe86cbe9eff80ab2783d14ed3b45d10"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y3072_x3072.txt": {
+  "bytes": 420,
+  "sha256": "1a654952bbc4052f432f2e32b730f36c22b001bc77ec8cea7fd90ccb2e3cbaba"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y3072_x768.txt": {
+  "bytes": 213,
+  "sha256": "67373c945288e100fe4fb74c57cbcb60addfdaa8ab0b0de5fb0923796bc91d68"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y768_x1536.txt": {
+  "bytes": 638,
+  "sha256": "b7d7f74db7addf44baed373e9f5cd2ced755267c080b9003213299d3adfb936b"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y768_x2304.txt": {
+  "bytes": 474,
+  "sha256": "87f6887f5459615c48f1533c845273776c536850ba3ba1b3be312ffd509260ba"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y768_x3072.txt": {
+  "bytes": 318,
+  "sha256": "6a0504c1095c5689f95cef32af1b19f87cdc597c3b10a81cca504e6df0f4eb1e"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c04__y768_x768.txt": {
+  "bytes": 376,
+  "sha256": "e6736dcaade4cc214efaefd3c02a682a746966139896905e1878e97a37a6fada"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y0_x0.txt": {
+  "bytes": 108,
+  "sha256": "0d20ca5d5c6bc3a7abdc7edc1646f3d2332c3c4ecd2a7a5a7ec4b0695b6ffff2"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y0_x1536.txt": {
+  "bytes": 486,
+  "sha256": "006c68006bf803895e5d9634015674bc7e1cb979bf849861157e5cc9f5ee9ac4"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y0_x2304.txt": {
+  "bytes": 480,
+  "sha256": "92ee6669c9e8e2672ee67ca35b8ab41b77080ed9ed6369100bbf53078fbe8546"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y0_x768.txt": {
+  "bytes": 483,
+  "sha256": "1df178a3970f920bcfddd5125cbed251366d4cafee96b2c779affcdfa1947ddc"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y1536_x0.txt": {
+  "bytes": 215,
+  "sha256": "3025a77024f49dd36f8b21a507edc18a50786a129180d6986112caf307090b4c"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y1536_x1536.txt": {
+  "bytes": 363,
+  "sha256": "70ebb0a172880f1003a067cdee6dcfa7118a4009bf907b91e213ad11fd576e11"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y1536_x2304.txt": {
+  "bytes": 269,
+  "sha256": "511c4803f52b34dbcbb0fc70ea06aa1f6f0e1f83c6eec795802e45c371ffc1d3"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y1536_x3072.txt": {
+  "bytes": 157,
+  "sha256": "38ce9afc7e2a39849639e5325209d968ae7723973811b2e4869317eaffbf2b58"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y1536_x768.txt": {
+  "bytes": 704,
+  "sha256": "bcd37f7197070fd910a749e5abecb0031088f37af664afcbf448cc46f10104c8"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y2304_x0.txt": {
+  "bytes": 375,
+  "sha256": "7311cadc52f1a18449be06c25bbe0ff0e4056f803ae37c767426d5856e7f8784"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y2304_x1536.txt": {
+  "bytes": 427,
+  "sha256": "a871806e8880962740f369b0ec891ba08901c84ba25cf811ea12aa65eceba76b"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y2304_x2304.txt": {
+  "bytes": 303,
+  "sha256": "21b30b228ff594c3e453f60e326e9511362ecc4fc0143513fb27261b332f1c0d"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y2304_x3072.txt": {
+  "bytes": 220,
+  "sha256": "501b358a0e7e21f560188715bbb826e9e41b8f75cccab4141c02545edb921d65"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y2304_x768.txt": {
+  "bytes": 525,
+  "sha256": "b652c0c7a2484cd9e6c2b85e5c0ae7b4c3104783982e8cdd702ae37f430c74dd"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y3072_x0.txt": {
+  "bytes": 701,
+  "sha256": "c0ebe5b2945dabcc62e325ec7d9a9c057c6e0ce8b51872988cc30d019fe0a87f"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y3072_x1536.txt": {
+  "bytes": 865,
+  "sha256": "49e71fc0e2620a5a5e6784663d7828cfd491ea32d35c4a990b7a2f8b11c13874"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y3072_x2304.txt": {
+  "bytes": 483,
+  "sha256": "0870696edd191cd20d5add60e00b8c0435e1d1c3333d021fc98bf0c63765764f"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y3072_x3072.txt": {
+  "bytes": 377,
+  "sha256": "4155b699af417e459fbae956aa8b163ec71bbd5ebb7c6624e080f9a15f07fe29"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y3072_x768.txt": {
+  "bytes": 862,
+  "sha256": "84b4945202ee2176094847f5c7513ca499f6a9723dae01013d2e868e010283f5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y768_x0.txt": {
+  "bytes": 272,
+  "sha256": "ab4e64874f36e8c0925c80df04e218d4b7350f22a4d08ab2b9c0aed17087ec0a"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y768_x1536.txt": {
+  "bytes": 263,
+  "sha256": "53007c2d889453691c1b2b4b4aa68589da4a0820f557da95b2ad174b17657206"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y768_x2304.txt": {
+  "bytes": 264,
+  "sha256": "38ae7e99bc44e16df5e0e8fdcf0413bc4d3fe3cf416764e2b509a4d603182222"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y768_x3072.txt": {
+  "bytes": 164,
+  "sha256": "e8793d0058be874ebfb3f7e7de61b7841b1bcb576046a249ce313d793b5287b8"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c05__y768_x768.txt": {
+  "bytes": 481,
+  "sha256": "0c2ffa7f242995c36097c09b8d97c7c99de74b57b54df1f1ee94ae83e8f413f2"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y0_x0.txt": {
+  "bytes": 270,
+  "sha256": "79d253de708b8fd815d62ee3e809e1245b0aa99b51a165ed97778004fb886fb7"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y0_x1536.txt": {
+  "bytes": 211,
+  "sha256": "54c00cec309f8bf2fd4fc2eb90c60428bc47392fa159b1a6b7265061165632f7"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y0_x768.txt": {
+  "bytes": 320,
+  "sha256": "3ddccd4727c15541f9241156c4d641479a5a24bc481a30d555eff94be92bdc35"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y1536_x0.txt": {
+  "bytes": 366,
+  "sha256": "fdf64b627876d34ab87640708ba35119163a2f9443aa8215c83983db2528bd20"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y1536_x768.txt": {
+  "bytes": 271,
+  "sha256": "86ddfa5732129ec269733b21fe9b231ef3b7c908656e508845cc726c96270d95"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y2304_x0.txt": {
+  "bytes": 489,
+  "sha256": "3545dee597997001593051fd46d85277e98a66732c550cd03d2973801614eced"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y2304_x1536.txt": {
+  "bytes": 375,
+  "sha256": "4aeb0e2043818b855aebc5d4f55eafd86c1cd099d5be6d93475f3b78befa3405"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y2304_x768.txt": {
+  "bytes": 584,
+  "sha256": "a06b9ff4154469dc269fea03fc554a9fd99290cc6db53d2f68ce6dba50ade1c5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y3072_x0.txt": {
+  "bytes": 484,
+  "sha256": "fc0872627a7f876e2af8b0c11a3a6599fe11a207398d9528e9c9dbea3a224c08"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y3072_x1536.txt": {
+  "bytes": 586,
+  "sha256": "527e3680c4f2c4e8557fb720663bcf17296055acc3fb27bf78e2c979c7f76924"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y3072_x2304.txt": {
+  "bytes": 156,
+  "sha256": "0f4e7e411700b517009be1fb259c70765ca794ee19ae078c4ab7600388b23243"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y3072_x768.txt": {
+  "bytes": 684,
+  "sha256": "513f36dd4cfdc780ed47589243f85426e19455ac048f290476f5092fdf914495"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y768_x0.txt": {
+  "bytes": 54,
+  "sha256": "23a3dd2e2ebde550a867ccc25b86ea34eedea947231ad760a54e13ef024ba356"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c06__y768_x768.txt": {
+  "bytes": 423,
+  "sha256": "16824b7695b5d280283281eeb319b9f5f83a546fa85b48759ff059a54e8d6de7"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c07__y0_x0.txt": {
+  "bytes": 316,
+  "sha256": "71358dcacdd69223a7a6aa1fd6c54b169aa98a8df3d9542c55cc71c625e17026"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c07__y1536_x0.txt": {
+  "bytes": 155,
+  "sha256": "2865c6a3caf4392fb30a7839aa5eab7cb245740b4e381be78b8a714bf8efe015"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c07__y2304_x0.txt": {
+  "bytes": 584,
+  "sha256": "39ca0bd3b27ffcef5bdbbf29148c10f13e7b810413a2b99e42effc85600cf894"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c07__y2304_x1536.txt": {
+  "bytes": 50,
+  "sha256": "c187e1bbadd4cc1e8c0a1e26f7d450af91012ae80804cfe2c09e7233b552490d"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c07__y3072_x1536.txt": {
+  "bytes": 46,
+  "sha256": "93c14897d03d432bdfe6964c7f58176aad7e1119db963183e9e620f9c2e3bab4"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r01_c07__y3072_x768.txt": {
+  "bytes": 485,
+  "sha256": "8978f47108eaf9e2c35aee3987fcef02bbb870c8ae6ca7ae3796f65cb54629c5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y0_x1536.txt": {
+  "bytes": 162,
+  "sha256": "aa1199c1204909ec5521c6c65beef0d701a194aabc40258b540488f1a6c6c826"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y0_x768.txt": {
+  "bytes": 108,
+  "sha256": "994789ae7a9e5c860d4dde0450181322d8ae192d0382594563bdc28a32150565"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y1536_x0.txt": {
+  "bytes": 485,
+  "sha256": "813a7e053b94ed4caa13cfde5df1dc97ed7b9645d67c2f9b9b4ac5b1a7adc745"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y1536_x1536.txt": {
+  "bytes": 108,
+  "sha256": "6678c5c48e2ee981f3542b265cbf56ee0a70616f15a6daec895edf62e6f4615e"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y1536_x2304.txt": {
+  "bytes": 211,
+  "sha256": "bc5a1b49c2a458e8407d11610571298c48ff19313a3640464b6a2a8465c04684"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y1536_x768.txt": {
+  "bytes": 256,
+  "sha256": "b9c1930da4324c7135b641acf4ad96ee2e2473fbf34b2afc480644823f9c790f"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y2304_x0.txt": {
+  "bytes": 106,
+  "sha256": "3cc528f6057858ab10b12e908e82d13503c61d5a775f031dc616232863bd5085"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y2304_x1536.txt": {
+  "bytes": 481,
+  "sha256": "21dbacb784c96191e716b1d02a65acab2c1923ce3a80e289f270ab1bd9cc129f"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y2304_x3072.txt": {
+  "bytes": 162,
+  "sha256": "dfc98b1432b04bdfa2b048a82d7265b183947a49b6bdc2770d00d9f7791da0db"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y2304_x768.txt": {
+  "bytes": 320,
+  "sha256": "c19f333afbd47498666324c052abcf05ce415df1ae3a2fae45447305f489ca4d"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y3072_x1536.txt": {
+  "bytes": 467,
+  "sha256": "aeb82919d176a042aaf0008a7c0c97d8f8bd0231f6e4e2e27a8903b4c755093a"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y3072_x2304.txt": {
+  "bytes": 156,
+  "sha256": "428b604f461200faa16410a51bd886d6ee651c364e672c4adf395859a3a737b5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y3072_x3072.txt": {
+  "bytes": 148,
+  "sha256": "6bd9e9b26336535d7773a3c4b29c46f817ceab35c34de8f802aea7433deb1dd1"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y3072_x768.txt": {
+  "bytes": 271,
+  "sha256": "dc728589e105da1f89f1ac07518e84884bcc3c7cfa22b0da75712bb689e8ae35"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y768_x0.txt": {
+  "bytes": 56,
+  "sha256": "d70b626d17d99a3db351d6c75a2bda2a761ab74b0285565410e2084d1af8a632"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y768_x3072.txt": {
+  "bytes": 54,
+  "sha256": "72683046570e2c915ea59761ba9b5c145f307b8c2aebd4379901ce0ccc62e81e"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c02__y768_x768.txt": {
+  "bytes": 50,
+  "sha256": "8fd64e5099821dcd32128037eaf4b435da514b2f2c75c419127b5eaec55078a0"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c03__y1536_x2304.txt": {
+  "bytes": 106,
+  "sha256": "97a286abda85afb8359d54b00b3bc32e9764d8a9e6c744f53b1f4b9b389b7022"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c03__y1536_x3072.txt": {
+  "bytes": 322,
+  "sha256": "5d205778aecdab8e351715c519cd2725b8fb4e09204234bd784f7c366a48b48f"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c03__y2304_x3072.txt": {
+  "bytes": 268,
+  "sha256": "fcf43eaa318f18ecc389c4f1127bb8138a2e88d41d4f163f8141b5ae1b7e3206"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c03__y768_x2304.txt": {
+  "bytes": 56,
+  "sha256": "3f3f55a41bf46df6fb2004536a03b7750a87186428f14866f24c33317df168bf"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y0_x1536.txt": {
+  "bytes": 1073,
+  "sha256": "9d2b84a189bc48d9c9f0d7343f0a4e9ee6f4e800b7ff1eaa22e88e1afcf35802"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y0_x2304.txt": {
+  "bytes": 680,
+  "sha256": "20312f2f3024f080a0f3ebe2788f47b5b7fdaee27f05e7563cff64244cfff0eb"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y0_x3072.txt": {
+  "bytes": 974,
+  "sha256": "df45e5e07bab12d19a17c6c1eb3055894e27720f3b5befa9c4b29f02ef565251"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y0_x768.txt": {
+  "bytes": 270,
+  "sha256": "6ac37ae15e272febefa5b475987545dcde9b571e258301e747c0573d387957c6"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y1536_x0.txt": {
+  "bytes": 318,
+  "sha256": "245860ec9fcfc2d3fcd0170f72cdb678f7920bf9d80eb9e33e787e40f48e7b38"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y1536_x1536.txt": {
+  "bytes": 684,
+  "sha256": "2507f4f7d5ea33392891870e8756243b7d5c273526d4a22d4cffb5804d8c623d"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y1536_x2304.txt": {
+  "bytes": 311,
+  "sha256": "d925c76c52f83d4784b1ac54c1fd48964c1263805a82bb40ae7746b63ca632f5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y1536_x3072.txt": {
+  "bytes": 261,
+  "sha256": "357a5d81747eaaf4a90ac88452ca8e52d0456f3f62eb917cc0913d53d8d81f9b"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y1536_x768.txt": {
+  "bytes": 203,
+  "sha256": "08f0f02baf5bcbf7fb0e58a84647776d81660dba0d1defb9b09534e4f5fa5c6c"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y2304_x3072.txt": {
+  "bytes": 382,
+  "sha256": "209a8f453891de1b5ca119a17fe63a04d371fdbe399f43f965d444bf1cd6e418"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y3072_x3072.txt": {
+  "bytes": 318,
+  "sha256": "08a1c37195f1b77c032c28a238c37130873b1c2527d381b972832b0ebb0f00d5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y768_x0.txt": {
+  "bytes": 167,
+  "sha256": "2488bccdb2a6c7e97860fb264b93d197da38e6250b413ad96c2f9795fe80d033"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y768_x1536.txt": {
+  "bytes": 1017,
+  "sha256": "a3c93d86b902dc3c68981959badbdb8b3df36ce1463235f345230779010218f6"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y768_x2304.txt": {
+  "bytes": 645,
+  "sha256": "37861636ae7abbd027bdc96a27d1a56ade96b79eb633bf3fc7f6e200f72d7bb5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y768_x3072.txt": {
+  "bytes": 952,
+  "sha256": "6acf8fdcf2fd09fb470b111a01ee36aa26b5e5a2ca0b2c9c80ddcd05afd8c56d"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c04__y768_x768.txt": {
+  "bytes": 264,
+  "sha256": "397f1e15f770a344818fbdb7c786ef3a5333f1633d1a64fa43b0719e7bdc5340"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y0_x0.txt": {
+  "bytes": 968,
+  "sha256": "9512405835ebd1ba8f8d4f13d99f6d925ecabf0f0dc8f1bddc5658cbd590507a"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y0_x1536.txt": {
+  "bytes": 973,
+  "sha256": "ab7badb9a396be9ea2a67eb76e719a7f6427f5224bc5351858e2653a36361b9b"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y0_x2304.txt": {
+  "bytes": 754,
+  "sha256": "bfbe553a9b45d30ec85e633c422c128003afe0bb27a09c8d9cff8c9c6fe52c03"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y0_x3072.txt": {
+  "bytes": 420,
+  "sha256": "ce5579f9a066ad2a0c09b7177367bfb88c0dec803574e4576eae9c8a0933e7a3"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y0_x768.txt": {
+  "bytes": 1005,
+  "sha256": "395f4d0d480330c4ce7b1216ef30a19b38862c91c6482e59aa1d21cfdb754296"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y1536_x0.txt": {
+  "bytes": 307,
+  "sha256": "c40bc75f76af8c9ec5e23d072671f8c9cb6f2a210cea556926b693002b5e4351"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y1536_x1536.txt": {
+  "bytes": 861,
+  "sha256": "d9713785a6026ab368699745f2d8380c89749df648ddafc1bc51eaaaf18fe40e"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y1536_x2304.txt": {
+  "bytes": 483,
+  "sha256": "df52d0d94160ab1c06fe4c3a32293e878185446aeec83a5758c4c560888cebc2"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y1536_x3072.txt": {
+  "bytes": 315,
+  "sha256": "74cb9370aa03437ef5371b5bcd0f5ecb88fb9c27ff33f61af1041908da590b14"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y1536_x768.txt": {
+  "bytes": 590,
+  "sha256": "13632794ac181ed3751bc1d962e4c65ac86a3b992dcd97b0f9704990c7a6520f"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y2304_x0.txt": {
+  "bytes": 274,
+  "sha256": "cf49948c16ad30c998594264522bff0a12d4df85cff04d5374924bf24c1e43ba"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y2304_x1536.txt": {
+  "bytes": 957,
+  "sha256": "52cc592348d7c493476f90220b6d069acfdf25793166a7ab4c32ba35490b01e3"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y2304_x2304.txt": {
+  "bytes": 673,
+  "sha256": "b9b54c052a3882ff74fc5655bed003b1b864c8940ee9730ca8e45350270122a1"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y2304_x3072.txt": {
+  "bytes": 310,
+  "sha256": "e8ee82040134675ee47d0353d4c3f7e5ab30e2fa14e18ca1b7875332a62423d5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y2304_x768.txt": {
+  "bytes": 269,
+  "sha256": "ec01d2dbc05268767eaac7f98d5e09dcc63645109aaefc128353cfecd7e1c7f5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y3072_x0.txt": {
+  "bytes": 154,
+  "sha256": "952b88eed5cb941771210f3f194c5b11947b356f23fc0789397c792d4e8dd7e3"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y3072_x1536.txt": {
+  "bytes": 428,
+  "sha256": "a776fcba072d76062113e3e93fde6b3d028f4238fe409c5035a730aca185053d"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y3072_x2304.txt": {
+  "bytes": 326,
+  "sha256": "ed2ab675fd3a69288757c64a5d5183bb5c24ea1f0b8f98be1db948991656457d"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y3072_x3072.txt": {
+  "bytes": 583,
+  "sha256": "427392941a7689b16d12f4156dd1db3b28e3231250f8e688ed107f9a92b5f539"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y3072_x768.txt": {
+  "bytes": 110,
+  "sha256": "ea7ab003f2faa612f0d0a7b0cf01049179bdb92dd0fc195532522dec38134067"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y768_x0.txt": {
+  "bytes": 694,
+  "sha256": "055de077bd01e58d82aa4e334dad8e473be8c9a0735585a3422535368c7c0962"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y768_x1536.txt": {
+  "bytes": 535,
+  "sha256": "3b3a775b4445a73a7c485cf00079fa2c72fcfa5a4c4b90f6bf399d60880c8ef5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y768_x2304.txt": {
+  "bytes": 590,
+  "sha256": "6c89b707120705eb3d78faac75bcc3a35827a9b9bafd731bf95df1bb155a813e"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y768_x3072.txt": {
+  "bytes": 378,
+  "sha256": "f566093ccdaa3334a1dc4f15017288aaded8992d0956b124474fd29ce999153e"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c05__y768_x768.txt": {
+  "bytes": 693,
+  "sha256": "e093400f1cd0170640817aba52b88708eb266c5c2f6d88bd0c5bdab8c798e4db"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y0_x0.txt": {
+  "bytes": 321,
+  "sha256": "76be4177ba6a56949e94730f49f3f2cb925ab012795822324619ddd663e141a2"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y0_x1536.txt": {
+  "bytes": 385,
+  "sha256": "ff6cf98f99c61e10ab461c2f36b8174d7ab374868ee1c8f402c8e2d903c913cb"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y0_x2304.txt": {
+  "bytes": 312,
+  "sha256": "9f7d6bf124ddc8fbf9a1eba37c2768bf2d50c8e86dfb7009b47f0b09475a5b95"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y0_x768.txt": {
+  "bytes": 264,
+  "sha256": "3c80efbd52acac04e48412e6a3fea7aece24b18403857fef7461ea4383cb5a14"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y1536_x0.txt": {
+  "bytes": 384,
+  "sha256": "1b3ddf79c568daf8afc74cb8c283934bf83386046f26ca0115ef8b0193faa8b2"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y1536_x1536.txt": {
+  "bytes": 485,
+  "sha256": "e290d036911479402434dbd9e24ef1eecd06e4faf31635adbeffa7deae3c4c9e"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y1536_x2304.txt": {
+  "bytes": 159,
+  "sha256": "31e7741eb3c86c61ac703a118550ca1674fc7307b3b9f040672346eaacd4e10f"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y1536_x768.txt": {
+  "bytes": 214,
+  "sha256": "4f9406dd7d90b8f66dc18af15180a1aba64f1cda92c81b0a00e1090a90972b0b"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y2304_x0.txt": {
+  "bytes": 158,
+  "sha256": "7858354672cdbdaa76e7f1b8e904d76a2c83069060a387a1cdc6f5769f88e897"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y2304_x1536.txt": {
+  "bytes": 373,
+  "sha256": "634ef3189d116074fa7d69b3d57b7d511ea85479c98b0c173517f5d0cfe7db8a"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y2304_x768.txt": {
+  "bytes": 159,
+  "sha256": "c02f4468581783fb444830b35a9701c55cbc67338a6fd4a0e6a2ee2e1ec52787"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y3072_x0.txt": {
+  "bytes": 371,
+  "sha256": "8ae6a4cd0754217380768b36f6f812864b5e89ed21a19dc91a7576a67a6a627e"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y3072_x1536.txt": {
+  "bytes": 162,
+  "sha256": "f510feefde7519422a10dfecab33c90a28dcfac7a208b7b831f81b9e9c31a9c9"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y3072_x3072.txt": {
+  "bytes": 216,
+  "sha256": "f0d633717a5891395263d0310344e2ae2404f200d043b5c26f408a19ad54bd22"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y3072_x768.txt": {
+  "bytes": 165,
+  "sha256": "2fc988b530ff433756725f4a66771f683701045ae1f9ca07b949e7aa7e7e0bd7"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y768_x0.txt": {
+  "bytes": 322,
+  "sha256": "9a7380491102f44d32ffb8103af19549bef4cf1207a7d3a72d45ee316ae6f3bc"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y768_x1536.txt": {
+  "bytes": 490,
+  "sha256": "10ab3f48dde3595368d6e648d4ffa14f8ac7e98ff967e29707c8e1361c2d0764"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y768_x2304.txt": {
+  "bytes": 100,
+  "sha256": "25129d3189775ef3f11a60b201124dda5de68d11e4e16bfcf9cda1d4f2aced45"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c06__y768_x768.txt": {
+  "bytes": 261,
+  "sha256": "ac568c779638e93ac2f6f356eca3ee46b77d59180214dea6a80563c0a8738393"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y0_x0.txt": {
+  "bytes": 166,
+  "sha256": "4292bce5c6a00cff782be0aa0b72144538659f23c6777468e9e29ba8d9e0f331"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y0_x768.txt": {
+  "bytes": 325,
+  "sha256": "1238e6cc9f29264d4ce678ca23a1ed04c949d1d29032606e27ad2b0dbd123718"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y1536_x0.txt": {
+  "bytes": 418,
+  "sha256": "5aabf47e92ebd20f062d428f04e983151672eeca0a2ce68784e2d165cbbda2f3"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y1536_x2304.txt": {
+  "bytes": 324,
+  "sha256": "a3de9b93d55b4ec521c80e9b5dc5194cf8de83151f6429fa4e852819265dff20"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y1536_x3072.txt": {
+  "bytes": 266,
+  "sha256": "ab8d488fadd54cce96d993e4c5d9e7fe5a7dcc9d1eb07bda258c979d5c0b0146"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y1536_x768.txt": {
+  "bytes": 316,
+  "sha256": "5c5d6ba4bb17d7b43fb064518acbe8327651f6dffe0c067d49448167cbec3b11"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y2304_x0.txt": {
+  "bytes": 262,
+  "sha256": "01080bfe481eaf373790d4c85697d20e40dc7e8106970089eb9c1fc2fffcc2ba"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y2304_x1536.txt": {
+  "bytes": 313,
+  "sha256": "d75ebb43c7f595ffa04e9b2c41b0f30a928c34bb21e3a1c526072904c6dee15c"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y2304_x3072.txt": {
+  "bytes": 211,
+  "sha256": "51e2398631a92fc090333bdb751c0dff4a4aed0cc7270450ec4c3891b96ba178"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y2304_x768.txt": {
+  "bytes": 424,
+  "sha256": "0bde3d39bdfdb1bee46c526ede4ee1c4351d9efbf37cd94a1a0c1f9c24c722a7"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y3072_x0.txt": {
+  "bytes": 221,
+  "sha256": "727b923d2839a3bb9bcbae6e05d019d140dd2f256391d2bb4bdd8dc5a49fb540"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y3072_x1536.txt": {
+  "bytes": 216,
+  "sha256": "d8ae6cbb53548f2d0964f297904a1d20d7fe8a5349544792b13f6837cfce4af8"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y3072_x2304.txt": {
+  "bytes": 430,
+  "sha256": "1a8d8c96eb3e18483dd93d313d0374565d311ada9f93b1c6725cc7c8e6ff5fd8"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y3072_x3072.txt": {
+  "bytes": 270,
+  "sha256": "0d1a33ce976a8348de6789436c1573806de3f9e402eb82723eac91fd22c523d8"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y3072_x768.txt": {
+  "bytes": 105,
+  "sha256": "cccaa58b9b0d201e85680a67f8006e596270e10f2d664420ef6e003f3eda05d1"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y768_x0.txt": {
+  "bytes": 384,
+  "sha256": "a323048a3cedb9a88bb8e371e49a27eaf6ecb466c904479be65ce72fb550c0ef"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y768_x2304.txt": {
+  "bytes": 219,
+  "sha256": "b89a4374171384ba72316e6554b14523f5576d6f3423c8983724c62feb88ba24"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y768_x3072.txt": {
+  "bytes": 155,
+  "sha256": "cdedd2fb68a80030214cbaf86bd682ff270caba874f5e03d2ba49e78c22bf14f"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r02_c07__y768_x768.txt": {
+  "bytes": 108,
+  "sha256": "7f62dbacf22c01584075ad97111a6cf2066dfa3f75108741c9ae451f77e70d57"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c03__y0_x0.txt": {
+  "bytes": 159,
+  "sha256": "aff87f7e162895c0c75c4e12a17dd2e8301eae5a47c870d8230e9d494914525c"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c03__y0_x2304.txt": {
+  "bytes": 220,
+  "sha256": "22d2c8989f0e4c116a19d5fe6c17072dcb98dcd9fa6f4f3ac0932c9a7863a1d0"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c03__y1536_x768.txt": {
+  "bytes": 535,
+  "sha256": "266e92c680dfc3a1acf94c86cf0f4d8309b94d0d387d7b936d62a62e0a76ed8c"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c03__y2304_x1536.txt": {
+  "bytes": 317,
+  "sha256": "452af0464c9f349546aac099aa18fad9720a912cc16afa15f68422dbba34128e"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c03__y2304_x2304.txt": {
+  "bytes": 269,
+  "sha256": "f67f9519dc8742b2949ec3808edba41c5044abba9237c31d8f3116fdf994a154"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c03__y2304_x768.txt": {
+  "bytes": 262,
+  "sha256": "1aceac96425c7e87f27ead880a52b73c99f5f4f4010acebef141a7c5949a2522"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c03__y3072_x1536.txt": {
+  "bytes": 371,
+  "sha256": "f5b70a3cbcb8df3165d182def1fb18bb3f205f585b1d638e25b36bfe0d2f1ee4"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c03__y3072_x2304.txt": {
+  "bytes": 267,
+  "sha256": "3c6ad745d8f1e3250a2714a4027c4be24a8e4557f7cebbc337845ccd20238dd9"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c03__y3072_x768.txt": {
+  "bytes": 162,
+  "sha256": "f720f779ff12dae3ddbf582b8c7b1c8c738052887de0917420945cd53d9d4bdd"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c04__y1536_x2304.txt": {
+  "bytes": 103,
+  "sha256": "8fa011a37ce6bec76c584c6d4e8b82c6b9fa8ba8fdff3ba5299def60e182d0a0"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c04__y1536_x3072.txt": {
+  "bytes": 157,
+  "sha256": "c32b681144a5a607c141081bca37e4708aae0934f1af3f994a499b4f454af11c"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c04__y768_x2304.txt": {
+  "bytes": 322,
+  "sha256": "d75f3ca57f5df08ce95ca3d275de13c68088f2f861f8c2a002de99d07e31d1e9"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c04__y768_x3072.txt": {
+  "bytes": 426,
+  "sha256": "9c733a1445c9de68708bed352b98e14beacc00403a90ac8a037a7194ffaea8ea"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c04__y768_x768.txt": {
+  "bytes": 270,
+  "sha256": "b06f93cb785c48cc91a3a1327c48c273111e18f680a897bad59dd14e33330aa5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y0_x0.txt": {
+  "bytes": 320,
+  "sha256": "6b95eb8f2438451e8c2b4c5f917cfd0b6077720a1fc6c65ff2d49141c3bb05ca"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y0_x1536.txt": {
+  "bytes": 214,
+  "sha256": "e8773a967d0c9d8599c8b8fc2e934166e011505d2ad137323a0cb9379b271e63"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y0_x2304.txt": {
+  "bytes": 541,
+  "sha256": "d9a62d73c236b493f62f909fa27fb68b75f538aed777e028dc8deceeae9c3379"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y0_x3072.txt": {
+  "bytes": 704,
+  "sha256": "3dc48d03dfdf25fa26e2e40621d1f54690d2845edec8684748e0dc090776036a"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y0_x768.txt": {
+  "bytes": 109,
+  "sha256": "874596bbdc94023ad68cf2a282d602c85d70451b388cdb8649d7871023df2df9"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y1536_x1536.txt": {
+  "bytes": 265,
+  "sha256": "4576129f7e7c1c98503830c2ee7afbde8c7a1975b31de51a1cac21a3f6436d0a"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y1536_x2304.txt": {
+  "bytes": 158,
+  "sha256": "cf4b285029d645402591dd0dc2c39dc2763ccbcc557ab8bfad99b93e7097e681"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y1536_x768.txt": {
+  "bytes": 108,
+  "sha256": "350d5041a2f3a04d3911974600e33ea9ce05282fbdb5bb5fc989ebbbe5a3e7db"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y2304_x1536.txt": {
+  "bytes": 530,
+  "sha256": "7695008001d1d32e1c2d730adcd31b9b0dcaee63689d27891858152d230562f4"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y2304_x2304.txt": {
+  "bytes": 426,
+  "sha256": "5ac665892bc29e6ee72c62e46c5d1dbb39a5f54f8336e5f60ffa2fb4196df2fa"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y2304_x3072.txt": {
+  "bytes": 376,
+  "sha256": "91a1b669caa073b23bb900e3a519c76365ccbbc244dca1b35c3a47e7f5108559"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y2304_x768.txt": {
+  "bytes": 270,
+  "sha256": "5c6c87f3296416f586e9a6af6f69f4900b9866be0fd2d33a818594b0582ccdf0"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y3072_x1536.txt": {
+  "bytes": 588,
+  "sha256": "fd124adb87ca3d966679e7c758bb17f2ef80a1d376ea51d3c77bec1a1a621ee0"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y3072_x2304.txt": {
+  "bytes": 324,
+  "sha256": "724d7b21b085c7f010f9ee87a8394c8356b21612f480403b6fbb6cbc004b970c"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y3072_x3072.txt": {
+  "bytes": 160,
+  "sha256": "212df46e3f299bf03de25bce4c46a5df1cb579b76e7cbcbf2cbb248f9e865853"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y3072_x768.txt": {
+  "bytes": 212,
+  "sha256": "73afd0b9fe88b7b26200b3f0a1e8c20d1df19601399ba443df276a79481582c9"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y768_x0.txt": {
+  "bytes": 266,
+  "sha256": "3edd4ed5eb03a84e6bdd990c58cf3bd938357bb6fc09b9701eda4e99ea8c2f12"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y768_x1536.txt": {
+  "bytes": 430,
+  "sha256": "48ffd4b75059bfccb941071a9afc018304144f6a8dc7c73d806630f73dd7d952"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y768_x2304.txt": {
+  "bytes": 213,
+  "sha256": "e51f846828ecffdba6a868e03a9b71180ac8fd1f4335c0d7115d8d669e7175d5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y768_x3072.txt": {
+  "bytes": 534,
+  "sha256": "b514224f7e5b624a11967de0336b1861bc6afd0b0e129b1a6006dab18b5aef4a"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c05__y768_x768.txt": {
+  "bytes": 480,
+  "sha256": "69cc160f4fc624b3adcec20d519912459851f3c2da6b5ee1247bf280e7fcbafe"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y0_x0.txt": {
+  "bytes": 686,
+  "sha256": "cedd9d0046f846616f952f18bc6b43ca460096e209badf6dbbf8bb82244a41f5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y0_x1536.txt": {
+  "bytes": 266,
+  "sha256": "aa11ef85d8708aca8e6143e119b67d3f71dbf8a0945ca8d803302dfa65d1dd8c"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y0_x2304.txt": {
+  "bytes": 314,
+  "sha256": "2027c9798c8877650045885698ee605ef3cab31c1fd3aeacf17089114b1b9bf7"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y0_x3072.txt": {
+  "bytes": 317,
+  "sha256": "bc0c44c345f4eb98815761e983133e7aeea0c7c906d574569c63613c051c3487"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y0_x768.txt": {
+  "bytes": 369,
+  "sha256": "a53f4d8d464b4ba3577917df1587f595f6bd72fe362bf8dde625ae1749cf15f6"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y1536_x0.txt": {
+  "bytes": 374,
+  "sha256": "e03fe97b62bb339d95ba024a3c1a2e59ccd12ee9c9e9575ba2133ede256bc030"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y1536_x1536.txt": {
+  "bytes": 54,
+  "sha256": "6575d4bb64735aeb36246a1fd1c8013a78b325740b7016a21d4fcd3858fafeb8"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y1536_x768.txt": {
+  "bytes": 106,
+  "sha256": "865bf996bc5b4957b9b81584a2ff4a32a4ae14d703b129f6a0c96c2c4963abf2"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y2304_x0.txt": {
+  "bytes": 542,
+  "sha256": "4d1abf63863c3683cd521b02720a720aa6c8da1903a315bd1a88c36fbca76dc5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y2304_x1536.txt": {
+  "bytes": 53,
+  "sha256": "d68749b549471ac1f66a020f41388436973617c81bd1c25c86b44729db559065"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y2304_x768.txt": {
+  "bytes": 314,
+  "sha256": "9c34cdc9cbd5190094deb78535160015287c6cd99ccb9da294d9e16cdbb9ca6a"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y3072_x768.txt": {
+  "bytes": 156,
+  "sha256": "8431e92e3dce944b4141eb36954f305c173ca17a53b728b295a4e8e0494971fd"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y768_x0.txt": {
+  "bytes": 420,
+  "sha256": "8794644877dcd895bc5d449a1a18ca30a98464070e746f8a2106e847435d60ca"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y768_x1536.txt": {
+  "bytes": 262,
+  "sha256": "f0959dd9fff0d3a3dc61fefac0832048f2515c58147b1f24ba19cd92a57bc135"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c06__y768_x768.txt": {
+  "bytes": 271,
+  "sha256": "0ebd171470f873169b47f941bd87f0c50a5a57bcd012eb3b9da67ee39cdb882f"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c07__y0_x0.txt": {
+  "bytes": 266,
+  "sha256": "d99b627906b85f9471e29db0417ebde26ecdd0fdc401ab3ebca201ec464d7776"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c07__y0_x2304.txt": {
+  "bytes": 261,
+  "sha256": "e6c6c166aa5c1cbb4e6ed5490dc66fda4eab41e124b4eac4488c72fe9b271266"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c07__y0_x768.txt": {
+  "bytes": 215,
+  "sha256": "0ceda361e13a48eaee406f83f7367040f7af7bf65f6a7b5e066cd4a49d2c01f6"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c07__y1536_x0.txt": {
+  "bytes": 160,
+  "sha256": "e20a6fcfbfd416476f0d967a70f0db516ca09d36dbfb371c005b0155b2c6c4f5"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c07__y768_x0.txt": {
+  "bytes": 163,
+  "sha256": "a60bbc478e2dd091ce6c330d548f614d39ad60b7daa89ccff5ac266d5f23f5c8"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r03_c07__y768_x768.txt": {
+  "bytes": 318,
+  "sha256": "2ab65683984e0a28c95362341e6206cd60ca52f644a884ef32034df4b4886809"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r04_c03__y2304_x3072.txt": {
+  "bytes": 266,
+  "sha256": "c76d2aa6da0476665f05ba6061fd28096ce855894de037693dc471d8c8563cb7"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r04_c04__y1536_x0.txt": {
+  "bytes": 109,
+  "sha256": "c434179c7a9534b25be6cc4b33bc0e0e839963183f086e2543f192ec5cb2b655"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r04_c04__y1536_x768.txt": {
+  "bytes": 429,
+  "sha256": "298e4effed7ef8ec12c379a35fc41aa4f02cc8b719e69cfafe36609bf84ed0d4"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r04_c04__y3072_x1536.txt": {
+  "bytes": 51,
+  "sha256": "c7109952794c8c9bd889ba1bf934c583ef0f54fef1d010e647cee1d7ab2dd0b6"
+ },
+ "final_codebase/datasets/cwd_CtoA_dota/test/annfiles/woodfin_ortho_r04_c04__y768_x768.txt": {
+  "bytes": 162,
+  "sha256": "34f7f8c1b06fb7971c3446438434c16cb08474c0e582545b9ef79496d7feb5fb"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/A/tiles.json": {
+  "bytes": 111,
+  "sha256": "7c23674d87934cd7463688de3cac89bb70722a50d45487d73cf2849ea7b61682"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/ACC/tiles.json": {
+  "bytes": 99,
+  "sha256": "d2ec7711fcdcc8ed7c2e828f05e710a385b8b82be6ebca38abff0425372a1b85"
+ },
+ "final_codebase/models/analysis/figs/seg_examples/deadtree_all/tiles.json": {
+  "bytes": 53,
+  "sha256": "a650af3710835ae2a67b65b30e2f180541aaf106d89f4db2f3172d6ed309b3ed"
+ },
+ "final_codebase/models/analysis/mask_recovery/m2f_dinov3_ACC_recs.json": {
+  "bytes": 75439,
+  "sha256": "2b5df62f0dd9c5d8b959e30ea0c88c4c75866fdac40421ee27f4451aaf04db58"
+ },
+ "final_codebase/models/analysis/mask_recovery/m2f_dinov3_A_recs.json": {
+  "bytes": 377609,
+  "sha256": "2809050473c68ca498b31ed7a223270eb34b01c3f80311f57d122f90879f3643"
+ },
+ "final_codebase/models/analysis/mask_recovery/m2f_dinov3_C_recs.json": {
+  "bytes": 1245497,
+  "sha256": "0d4e700429a24df326b0c1c95f52ef6069e76c07fad7d543ed76d08c1645f2dd"
+ },
+ "final_codebase/models/analysis/mask_recovery/m2f_dinov3_summary.json": {
+  "bytes": 290,
+  "sha256": "286d2d58cf82c039058f476c5aa63fc36eb310330cfd7884f52f3a7ea77f3fa8"
+ },
+ "final_codebase/models/analysis/mask_recovery/m2f_effnet_ACC_recs.json": {
+  "bytes": 74969,
+  "sha256": "40247d4d57fbec0d56c0838199f7d7932006cf9e6061bab2877519ab35908063"
+ },
+ "final_codebase/models/analysis/mask_recovery/m2f_effnet_A_recs.json": {
+  "bytes": 367269,
+  "sha256": "3e4f3af39ed08f6e4db9fcc21a8e400e930a692ac6126eecaeca1a1bfad45f80"
+ },
+ "final_codebase/models/analysis/mask_recovery/m2f_effnet_C_recs.json": {
+  "bytes": 1243454,
+  "sha256": "aa6d5cffda6d3341f7cd22a402db02e1efd766d1d1fdc51249a8fb423c64eb90"
+ },
+ "final_codebase/models/analysis/mask_recovery/m2f_effnet_summary.json": {
+  "bytes": 289,
+  "sha256": "848c4f5d73b00caf2a91207ae9b46c47b585c4bb4c054b768c467c6a88fca313"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_m2f_dinov3_A.json": {
+  "bytes": 241,
+  "sha256": "781e0fb8ecfb1de3801caf479f88b321aefc2a5ad6019f8876ccab73f1211f1c"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_m2f_dinov3_ACC.json": {
+  "bytes": 239,
+  "sha256": "1076fe091cfcb76431d7b196177de4196a394f00dd269ef8ee9d0abe0661046f"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_m2f_dinov3_C.json": {
+  "bytes": 243,
+  "sha256": "d430333b4e2d1e31321868bfff69b2c8210a78278cd993306388f4b7b9f10e27"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_m2f_dinov3_deadtree_all.json": {
+  "bytes": 242,
+  "sha256": "09ad37f6d35cae95214cd759f32471b02a2864bac2ac0729310c72f2646a5ecb"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_m2f_effnet_A.json": {
+  "bytes": 244,
+  "sha256": "465de96de29783765097f62a000d3882bb6d3e0d52c9d4635e65c1bb09fc7399"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_m2f_effnet_ACC.json": {
+  "bytes": 240,
+  "sha256": "15952803e917068932ca099e50e71d0463a3ff3252cef858a52bee328708408b"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_m2f_effnet_C.json": {
+  "bytes": 241,
+  "sha256": "0e5f6cc970eb5850a6c35ab0bccdd1a670e87f33714f96a8aa019dd1674d4aa7"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_m2f_effnet_deadtree_all.json": {
+  "bytes": 242,
+  "sha256": "e763fd69d4058ff92682b60f05d32b286e3dc546cba851651fa551a2391842f9"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_sam_argmax_A.json": {
+  "bytes": 233,
+  "sha256": "5176768926d474aa12b4ed24fc863ed3f4e83025a40541a275f0c156fc9eb3bb"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_sam_argmax_ACC.json": {
+  "bytes": 232,
+  "sha256": "8205e628a9ca7bab3aabd6af43d549223202bc28f34db44b75e9cde6bc2525d4"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_sam_argmax_deadtree_all.json": {
+  "bytes": 232,
+  "sha256": "b5d8cae4f58d40cf26af62a3c097596a13442be0c0dbcf9e6fe034c4664cee8b"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_sam_logness_A.json": {
+  "bytes": 232,
+  "sha256": "321636e024ba449a8a891235bf290d2a73c9b643eda0b1bd8496e09ab7bf45e2"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_sam_logness_ACC.json": {
+  "bytes": 230,
+  "sha256": "a7877074a2010136bdd9cb3b4acf3faf6c61b4714eda7436a15de5b25951ed78"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_sam_logness_deadtree_all.json": {
+  "bytes": 232,
+  "sha256": "69bc467cd125e019ce8592961c52a4528c133d26d71ff796f36207498981e41a"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_ACC_s0.json": {
+  "bytes": 235,
+  "sha256": "11c3d71b16c7654ecf7c1a6315e378280775d4d946709925934f93dc8a16d797"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_ACC_s1.json": {
+  "bytes": 235,
+  "sha256": "e40766a5023bad52aa2f7d216bd2ca86233d379669b063acc4fde5b9e2f13205"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_ACC_s2.json": {
+  "bytes": 233,
+  "sha256": "fbcf8dabe9ec3e8a4ba196818a8ffd35570a5d3230e959d27c5ab70d2676fed4"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_ACC_s3.json": {
+  "bytes": 235,
+  "sha256": "3313c786d9f6ceab02a5c731acc38ce89e03e4cf71ab5a14b9187cae030d268e"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_ACC_s4.json": {
+  "bytes": 234,
+  "sha256": "f1f59969363682bcaa491d89b0bb9f50505e231f53b500260b17a8d047769d43"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_A_s0.json": {
+  "bytes": 235,
+  "sha256": "ed9e0021d7a8eeff91c352e9f065d37ef7c923c47cfae5067486a983471a00a5"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_A_s1.json": {
+  "bytes": 236,
+  "sha256": "8dfec44de47102184015c36dd4314e53db0257779e2ffd2ec2fdb9b4fc947014"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_A_s2.json": {
+  "bytes": 235,
+  "sha256": "a50794fb74a50667e8ce9620a907afc137ed50c496aba2763cc1c8e6ee1a00e0"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_A_s3.json": {
+  "bytes": 236,
+  "sha256": "cca229bcee1c787c6fcfb462c80cf8156924eb191c9e046b00215fc85b3cd4f1"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_A_s4.json": {
+  "bytes": 236,
+  "sha256": "637eab7a25e19d56a57d3d3a74a4df29386877cda8f6351cc4f541354b75548a"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_C_s0.json": {
+  "bytes": 234,
+  "sha256": "44943fb31b58bcbd395e5b3a5f53b556899a711b7e0da6a2867e68e62a904244"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_C_s1.json": {
+  "bytes": 236,
+  "sha256": "aa580ecbbb357db9f402e4a235b32687594a5dd2961836bff3dce8b2225fe892"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_C_s2.json": {
+  "bytes": 232,
+  "sha256": "6508b17c481851c4322e31dbba3dceb2741d8f4fe86d0bf6e130d1f062397d85"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_C_s3.json": {
+  "bytes": 234,
+  "sha256": "6355379afd7170958a931a8c1dfaa50fd729c0a65b314610bcca13eba927d18a"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_C_s4.json": {
+  "bytes": 236,
+  "sha256": "7eeb7cafa4ea42ffe60fd2ceb0f54556ac0082e2d0c2f93e0897e0bb282c3f25"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_deadtree_all_s0.json": {
+  "bytes": 235,
+  "sha256": "6b39e7b568b79105de7f64342afd0f3f908b5a1000d8bc89020452f4bcd432f3"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_deadtree_all_s1.json": {
+  "bytes": 236,
+  "sha256": "f400da54525651f7b2bf9b0d11af1615620acc2d99300448cd733aec10361f2f"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_deadtree_all_s2.json": {
+  "bytes": 235,
+  "sha256": "b44af4d6ac8693abca1b646e0c43b7321074f5a0cc746fc08522ab494d7c786e"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_deadtree_all_s3.json": {
+  "bytes": 237,
+  "sha256": "dbccfc75e095dbb724e3e498ec8d834d7cdb7825d29ac7341ea259f3ad528c01"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolo_deadtree_all_s4.json": {
+  "bytes": 236,
+  "sha256": "65ef099e4b1650c4f1ae6a054812173d0c1296367802f74e93602e589772d56f"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolov8_deadwood_ft_A.json": {
+  "bytes": 236,
+  "sha256": "75d500a6abd60aa602c0761ede920ccbaa2140fb943e1a3a05d29c095c07671e"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolov8_deadwood_ft_ACC.json": {
+  "bytes": 233,
+  "sha256": "a1d775602af1866c8adf86da143250227e35ef73dd0091b307a7612de9d78e49"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolov8_deadwood_ft_C.json": {
+  "bytes": 235,
+  "sha256": "400202fc6974cc220b6ea0b7e16481120dc833f483e09f264d2b4f643069fe39"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolov8_deadwood_ft_deadtree_all.json": {
+  "bytes": 236,
+  "sha256": "fb4fcdd4e52e2d5099ced1aa3434719f10324b807b599f88e80b69b4a4053822"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolov8_deadwood_zero_A.json": {
+  "bytes": 236,
+  "sha256": "d6fe5ce7f335eb1ef0847910850a7a9cafd561550b7b658a01a4606f4d0a1950"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolov8_deadwood_zero_ACC.json": {
+  "bytes": 235,
+  "sha256": "d16bca7c390bbddb11df839077ae9215dc6936eb67e1fb0529ca9ceceeba9d7e"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolov8_deadwood_zero_C.json": {
+  "bytes": 239,
+  "sha256": "eea17b2def80c4b8604c2daa0e88a72c3a699cbf3e3ffffb7ba542f8d7e46baf"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolov8_deadwood_zero_deadtree_all.json": {
+  "bytes": 237,
+  "sha256": "713fdddfdd709ecfe0b8651ef1fde33f7d08b990f1a76594bf458bb64c57be89"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolov8_normal_ft_A.json": {
+  "bytes": 235,
+  "sha256": "91f40b0e821b4f14ad9ff531322523d40098d0df526dfb41cd4045f98d978824"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolov8_normal_ft_ACC.json": {
+  "bytes": 232,
+  "sha256": "7e6ba937fa920b96fc154a43c0c486f046999f6061a49b32b3d3c0936869c08e"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolov8_normal_ft_C.json": {
+  "bytes": 235,
+  "sha256": "409b145a9074f31092bf519b62efd6c715e766c69daf82d3c0ea32d6249230c1"
+ },
+ "final_codebase/models/analysis/mask_recovery/proto_yolov8_normal_ft_deadtree_all.json": {
+  "bytes": 237,
+  "sha256": "1aca997fa12325cedd04abec1a297a4a5c23cc431fde56cb74fdb8020da8fef1"
+ },
+ "final_codebase/models/analysis/mask_recovery/sam_argmax_ACC_recs.json": {
+  "bytes": 76511,
+  "sha256": "04335511d7fea182e45a35578f0d3fce64f945874b00d237463074458e4f0d0e"
+ },
+ "final_codebase/models/analysis/mask_recovery/sam_argmax_A_recs.json": {
+  "bytes": 478726,
+  "sha256": "bd27b32460ddad055ab835115653417c2cf85f9b3f93c9a5de47874d885a8dfd"
+ },
+ "final_codebase/models/analysis/mask_recovery/sam_logness_ACC_recs.json": {
+  "bytes": 76696,
+  "sha256": "4c3bad5308ae43ddc82f17a113a0433d554f4d80d2a47f17488ec3bd7a10a8f8"
+ },
+ "final_codebase/models/analysis/mask_recovery/sam_logness_A_recs.json": {
+  "bytes": 479242,
+  "sha256": "2262199fd7cbaa6982653aca2a2f2fe9efbd8d9b18ac2533092d893a97e8f967"
+ },
+ "final_codebase/models/analysis/mask_recovery/sam_summary.json": {
+  "bytes": 777,
+  "sha256": "2b6c65cfc4ad59483d784a02e2315b908f25c48f25e3978f84d1296144147754"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_dinov3_A.json": {
+  "bytes": 226,
+  "sha256": "379d88dd0625377375a720f39811054e75eb86b3a776d611c85be1ebcca84117"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_dinov3_ACC.json": {
+  "bytes": 223,
+  "sha256": "024d76652ab509590d9ac4694b16a4d572c4078470ba512a1a0df153b095f543"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_effnet_A.json": {
+  "bytes": 229,
+  "sha256": "497264c861ad4ccc02f8c940d38edf9c1dbd13e15e0213a9e6b4ddfa17ee7510"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_effnet_ACC.json": {
+  "bytes": 226,
+  "sha256": "db5536e2d91fb27e2386f758cc46864b096edfb1c3d8f988dd2ca45947e85710"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_ACC_s0.json": {
+  "bytes": 218,
+  "sha256": "1a497256bf3f3ddc7c132d0dfce734aa6e12a74a3128f8fedeb6c370ad8c194c"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_ACC_s1.json": {
+  "bytes": 220,
+  "sha256": "6706dcf4e7c51e7cd95270f65d107727b6c5f67f1e61f733bfe7b0793fe48853"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_ACC_s2.json": {
+  "bytes": 218,
+  "sha256": "29cf9802d9baffbb9a30faa87f5adefd462f843f0fbb519b8763cff46a32a254"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_ACC_s3.json": {
+  "bytes": 220,
+  "sha256": "836ae61e1d92f931f4decfb4bf901d012a1008007e9fde1340d266b7295eb06d"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_ACC_s4.json": {
+  "bytes": 219,
+  "sha256": "174fcebcac72184ab994baa7f6ecd071c2be3c690f3e8c4b0ee3fd51305e0d05"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_A_s0.json": {
+  "bytes": 220,
+  "sha256": "b8f2aef9b03d76d814bbea17d1443318219dd1dfd8c6e7ed7e52896fea00bbe4"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_A_s1.json": {
+  "bytes": 221,
+  "sha256": "2136903fd94fba038d9016522d2ce04eedf3e9d9f72ea1001de9de4e2b41dca4"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_A_s2.json": {
+  "bytes": 224,
+  "sha256": "e0eb254eb3d5bea498cb43b6c21be49ea1f42b01c44433ff5870784492ff9e54"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_A_s3.json": {
+  "bytes": 222,
+  "sha256": "aba98a40092dedc8ad09cf452d5c5ea153f712bd1d6930431d49a1a8368da06f"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_A_s4.json": {
+  "bytes": 222,
+  "sha256": "27fd8b293dc2ca799b651c579d83b2af5fa88ada6264d3271a067f6d5699caf0"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_C_s0.json": {
+  "bytes": 218,
+  "sha256": "d96c7d2c2725717a087dd174b27d9e4434c76a6e13d77898046fe16d107d48ef"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_C_s1.json": {
+  "bytes": 218,
+  "sha256": "c866dde63d73e3d58e20e4a85a0abc3ca6c530f3af5cf5e7eb3bc0182765b42c"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_C_s2.json": {
+  "bytes": 219,
+  "sha256": "974f672845b84c2d51f8858e9f13b2798953679d1ae622b7ee9e189d1f1795aa"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_C_s3.json": {
+  "bytes": 221,
+  "sha256": "27c560f0ef7cb4cae292b0243819055991ac1808009e8da79a20bc87ab18ce9c"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_C_s4.json": {
+  "bytes": 220,
+  "sha256": "fe91f6b3386a2660daa66df177e71e4cbfc9234e616bd881270b0e6fc6c8afa6"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_deadtree_all_s0.json": {
+  "bytes": 219,
+  "sha256": "ade969a7b8b77b20325e2c6caacc817a2af3792eff0ae87a56d8936d2196331d"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_deadtree_all_s1.json": {
+  "bytes": 223,
+  "sha256": "47951c3fa7b3389b2f240bbec4c890250ded0612f5b6f94db1a2d76c9b6ced60"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_deadtree_all_s2.json": {
+  "bytes": 223,
+  "sha256": "36e81006359c98a8cceb9938fbc978a89ee0f7e2fa07a532156fe31c8fc4e3e6"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_deadtree_all_s3.json": {
+  "bytes": 223,
+  "sha256": "364dff813e140c8e2c48518726fcb7cdc8bff0158b4fc07a8ddb7bc8a536567f"
+ },
+ "final_codebase/models/analysis/mask_recovery/segfull_yolo_deadtree_all_s4.json": {
+  "bytes": 223,
+  "sha256": "9338da7bdb0bda3737794187dada7e5baa22188f9553defae91b97ce4cf231e9"
+ },
+ "final_codebase/models/analysis/mask_recovery/yoloseg_ACC_recs.json": {
+  "bytes": 59204,
+  "sha256": "48d0c2be292771d8c5b79fea3547eb0b908a1f3a836ff8285d0eeb24d6a1dccd"
+ },
+ "final_codebase/models/analysis/mask_recovery/yoloseg_A_recs.json": {
+  "bytes": 365515,
+  "sha256": "ef1343e1e0b4fb25faebcb104274a662653eaff664283b93377c73b7f903d1dc"
+ },
+ "final_codebase/models/analysis/mask_recovery/yoloseg_C_recs.json": {
+  "bytes": 1489395,
+  "sha256": "b4f657b717dba3ad23e49a0c24f1ab13e61b5a1bb3b5f3a42e6e4c84739b7224"
+ },
+ "final_codebase/models/analysis/mask_recovery/yoloseg_summary.json": {
+  "bytes": 220,
+  "sha256": "5f65f24b6340e18e39e84ce906402b660186ca85af7eeb9df3091dc18919bbe0"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s0/acc_metrics.json": {
+  "bytes": 855,
+  "sha256": "14548163f3d03ce21eabc94aa291f1c8c97133a3ce77a94c5823b216b7874bc2"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s0/deadtree_metrics.json": {
+  "bytes": 861,
+  "sha256": "c003ba8a5ec7037822bba2d81489d410718f4d17581b4f4f69b31ce9adc0c00e"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s0/metrics.json": {
+  "bytes": 847,
+  "sha256": "06c52926fbb3e3792ee9bfa6f65ae4c9cb85dff04f61696507adbf76c379ce4f"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s1/acc_metrics.json": {
+  "bytes": 860,
+  "sha256": "3fbb92ba082a1ddffb9258bd81b99745899936c139b38631ad5fe84707507099"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s1/deadtree_metrics.json": {
+  "bytes": 862,
+  "sha256": "0b09a2681f0e3be067d37fc2b07e9f63e6cf9d96ad3b86f4892710c2af50cd98"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s1/metrics.json": {
+  "bytes": 864,
+  "sha256": "30db70ce55e317876f241d49e0b41525068a709c786e8f124fc23c8b84e56905"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s2/acc_metrics.json": {
+  "bytes": 855,
+  "sha256": "1979cbdc3fe7e9adbee8757fc49cc8e162b74df1134944bd78879181619bca20"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s2/deadtree_metrics.json": {
+  "bytes": 860,
+  "sha256": "b93e93c4f8d02c8e92a9ea32edb0c31bd2231174191907c8fea25dea7c981906"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s2/metrics.json": {
+  "bytes": 862,
+  "sha256": "a9621e3050a9aa70882183e2c46ab6b1857fad0865d5bb646f8158484ec6be4d"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s3/acc_metrics.json": {
+  "bytes": 860,
+  "sha256": "9aae8a9b17f2899f4fe2cf50da470b46476e8e42998a58bfbfcdb8e8bf21490f"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s3/deadtree_metrics.json": {
+  "bytes": 868,
+  "sha256": "0bc8844a2b3efdb7d25eceb84cce78b8697562a263190cb490234a6dae791f26"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s3/metrics.json": {
+  "bytes": 861,
+  "sha256": "fc3db4739c3ececd92ac5ed209bd7a7043d8289612e2c2b53e501a9e47515436"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s4/acc_metrics.json": {
+  "bytes": 846,
+  "sha256": "0c0a0b57eeadff6242a5c0f89daba9b00920d4e918e98399faff92e438c1580b"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s4/deadtree_metrics.json": {
+  "bytes": 865,
+  "sha256": "41e1e6f67339843990f488b00e375e10334ac807d81743ad763a4c85527480ef"
+ },
+ "final_codebase/runs/lsknet_cwd_cA_s4/metrics.json": {
+  "bytes": 867,
+  "sha256": "62d6e0621f55e797e2e38dfb307a4a640e6e726a02d36d6d07b4646ca9fc77c7"
+ },
+ "final_codebase/runs/lsknet_deadtree_all_s0/metrics.json": {
+  "bytes": 869,
+  "sha256": "1f0fe18e16241bed88447dfa6aa5c90401cbb0a514ff356625df919044b5b762"
+ },
+ "final_codebase/runs/lsknet_deadtree_all_s1/metrics.json": {
+  "bytes": 864,
+  "sha256": "25a6a4af48f53ba024c5d65094f84033591bead1b90b3324bab3fab60e4a9b81"
+ },
+ "final_codebase/runs/lsknet_deadtree_all_s2/metrics.json": {
+  "bytes": 865,
+  "sha256": "a29d6d3353cad232006a75cafc164c7976412ab58af570bba90c479a70090a94"
+ },
+ "final_codebase/runs/lsknet_deadtree_all_s3/metrics.json": {
+  "bytes": 857,
+  "sha256": "74ab88aeee72c3c80f0105caf0c9577ebc28477fa1ff84a3e1a86128f3316698"
+ },
+ "final_codebase/runs/lsknet_deadtree_all_s4/metrics.json": {
+  "bytes": 869,
+  "sha256": "64945a181c69dbc9c335f3047a76c168041e7a1d31418b3e312b14ed34d92478"
+ },
+ "final_codebase/runs/lsknet_ncsliced_s0/metrics.json": {
+  "bytes": 366,
+  "sha256": "d6ad6cdbcd8a4f217444af92286760d80e33b2bcea4e64686328612331a03ef3"
+ },
+ "final_codebase/runs/lsknet_ncsliced_s1/metrics.json": {
+  "bytes": 366,
+  "sha256": "f4b81c17c900d31284eb24dd3dda042d3fa9ff38f272873c64f78609b2511097"
+ },
+ "final_codebase/runs/lsknet_ncsliced_s2/metrics.json": {
+  "bytes": 364,
+  "sha256": "abacecbad3fc8660a39f868098416b3bf40da4344ae1d1b7a69775638d88e5bd"
+ },
+ "final_codebase/runs/lsknet_ncsliced_s3/metrics.json": {
+  "bytes": 349,
+  "sha256": "bbf9dc6fa7cfc98393c1932afc78e6681a90b373b6ba7d002ec579de71a44071"
+ },
+ "final_codebase/runs/lsknet_ncsliced_s4/metrics.json": {
+  "bytes": 365,
+  "sha256": "71fa7725871bbf166101e99b2aa011c549e09eb6c2170c1147cd0735d6df7a48"
+ },
+ "final_codebase/runs/o2_deadtree_all_s0/metrics.json": {
+  "bytes": 868,
+  "sha256": "8035b3a309ffe43e08f88b017311d168d974779e94825a1979aed711fe80fd5c"
+ },
+ "final_codebase/runs/o2_deadtree_all_s1/metrics.json": {
+  "bytes": 872,
+  "sha256": "7d9b8a2cc4dbf30f4185f0b726497b7e9627c0310814b09acf22ae81f21ef88d"
+ },
+ "final_codebase/runs/o2_deadtree_all_s2/metrics.json": {
+  "bytes": 863,
+  "sha256": "f5bb6709d585acc0447d393afae4ec7dac6d39d0520883a7e75894711081b378"
+ },
+ "final_codebase/runs/o2_deadtree_all_s3/metrics.json": {
+  "bytes": 867,
+  "sha256": "75e910502f2edf8ca038026d496e887131336ff9dfc7406d261f5581ad5ede4f"
+ },
+ "final_codebase/runs/o2_deadtree_all_s4/metrics.json": {
+  "bytes": 855,
+  "sha256": "094c72b421b58c46bd23a27df2b78c4d360b6c663b62cc2a15e06662d141bed7"
+ },
+ "final_codebase/runs/o2_ncsliced_s0/metrics.json": {
+  "bytes": 352,
+  "sha256": "0029f4c28c1e2409c45cd98b0fc30e7d7247f979ebd0eac821d4a7f64d9e1204"
+ },
+ "final_codebase/runs/o2_ncsliced_s1/metrics.json": {
+  "bytes": 366,
+  "sha256": "d23af30ab4b8c36a0bfa62cc7409a9de9d3ba3b90f2e6b2263afa447ca49476c"
+ },
+ "final_codebase/runs/o2_ncsliced_s2/metrics.json": {
+  "bytes": 365,
+  "sha256": "eaae893ae4428bb19c44ecda0b11645237996a73af0172a3cedc2a239ac07f08"
+ },
+ "final_codebase/runs/o2_ncsliced_s3/metrics.json": {
+  "bytes": 366,
+  "sha256": "f92a5fcbc4c6bd3027ce24226d2b139d8d40998b3596a45ade4b1fee3069c081"
+ },
+ "final_codebase/runs/o2_ncsliced_s4/metrics.json": {
+  "bytes": 363,
+  "sha256": "31a52d92cb3c7596b6401119f68b73fdbe3f0f5746b01b689c933913caa7de3e"
+ },
+ "final_codebase/runs/o2_rtdetr_cwd_cA_s0/acc_metrics.json": {
+  "bytes": 857,
+  "sha256": "e4c25c1ad10b94f3ab9e0d2b190fd5482dba9c8e95aab7a9bd209d068a207238"
+ },
+ "final_codebase/runs/o2_rtdetr_cwd_cA_s0/metrics.json": {
+  "bytes": 862,
+  "sha256": "0f6a70f148d5b818084ac56561892b79b02abdeb3e5637f3ed76418e632e4a38"
+ },
+ "final_codebase/runs/o2_rtdetr_cwd_cA_s1/acc_metrics.json": {
+  "bytes": 860,
+  "sha256": "e96d6562ceca1feb5c4d997ccf1be4a9bb17f7c4975fc4f51c7336fd49b94757"
+ },
+ "final_codebase/runs/o2_rtdetr_cwd_cA_s1/metrics.json": {
+  "bytes": 866,
+  "sha256": "a776435694d330d689e45a90ec8348ed4d23afe9e48280ae6e0a44ab4c2f21c6"
+ },
+ "final_codebase/runs/o2_rtdetr_cwd_cA_s2/acc_metrics.json": {
+  "bytes": 864,
+  "sha256": "3259d97ca6012ce67e74dd32632f4cadb138bddc355adaf8284a990b915cc585"
+ },
+ "final_codebase/runs/o2_rtdetr_cwd_cA_s2/metrics.json": {
+  "bytes": 868,
+  "sha256": "a5b2f0fdd39bc792adad071652c35146298d7eccb050866d365cd2d7470f306f"
+ },
+ "final_codebase/runs/o2_rtdetr_cwd_cA_s3/acc_metrics.json": {
+  "bytes": 859,
+  "sha256": "c8a924513bfc11cf2c1a3be9773fc449529e674bd3aad8cee3052d2d9a3ac842"
+ },
+ "final_codebase/runs/o2_rtdetr_cwd_cA_s3/metrics.json": {
+  "bytes": 865,
+  "sha256": "6476bd83f7c59e38128b63f5b71c261c45ec7c9778ec705c8d94ae105f08848c"
+ },
+ "final_codebase/runs/o2_rtdetr_cwd_cA_s4/acc_metrics.json": {
+  "bytes": 859,
+  "sha256": "e17c63311569b43930fb2ed8faeca24284bd79935093800e0857c7b903fa006d"
+ },
+ "final_codebase/runs/o2_rtdetr_cwd_cA_s4/metrics.json": {
+  "bytes": 865,
+  "sha256": "c8e3ae04f2d001df740b6dd13d410a0c27a7194ef324f436d8c198b40a4d3597"
+ },
+ "final_codebase/runs/of_deadtree_all_s0/metrics.json": {
+  "bytes": 864,
+  "sha256": "c783319da9efaae3ecbaa481490b4ff4099bb14df2e9b1feb6f5819e8552c19b"
+ },
+ "final_codebase/runs/of_deadtree_all_s1/metrics.json": {
+  "bytes": 855,
+  "sha256": "45d7a53e42f5a4c96afdd4eef5e6ce95e31decdab5bda5306b42825b59acbd1e"
+ },
+ "final_codebase/runs/of_deadtree_all_s2/metrics.json": {
+  "bytes": 865,
+  "sha256": "1f06bb34eb7b0433ccfda51693a51a01c121186de96e52120774a57895b3ea09"
+ },
+ "final_codebase/runs/of_deadtree_all_s3/metrics.json": {
+  "bytes": 870,
+  "sha256": "c3159cce608b92744fc96287cd35905886cffeae0c40dede1aa528a44cdacc41"
+ },
+ "final_codebase/runs/of_deadtree_all_s4/metrics.json": {
+  "bytes": 866,
+  "sha256": "b19ec46808fd70945b038b2cb88c5a53b4f2b73d920c60ec1721cc4e021eaa96"
+ },
+ "final_codebase/runs/of_ncsliced_s0/metrics.json": {
+  "bytes": 365,
+  "sha256": "f1b3434759aa6519ee0227833b631c15445b5cbbebe47a367e646e4dc82ff157"
+ },
+ "final_codebase/runs/of_ncsliced_s1/metrics.json": {
+  "bytes": 365,
+  "sha256": "df4512236f5aa66fc0da8e072bc0287ccf7ea1523c464571e3f571177dbb83e3"
+ },
+ "final_codebase/runs/of_ncsliced_s2/metrics.json": {
+  "bytes": 369,
+  "sha256": "36ed5f78fcea804a8e1d9c645204ce3912c6bfc98299a13fc3a2d12bd3498442"
+ },
+ "final_codebase/runs/of_ncsliced_s3/metrics.json": {
+  "bytes": 366,
+  "sha256": "98c2bb7f27104ea05f6e0b9282b9c512437eee25cb129b63437d4fe97d22a984"
+ },
+ "final_codebase/runs/of_ncsliced_s4/metrics.json": {
+  "bytes": 363,
+  "sha256": "6dd43e3b794c46b075c2ab633c16a832ba9af0b2790ff6adee356318e0afde1d"
+ },
+ "final_codebase/runs/oriented_rcnn_cwd_cA_s0/acc_metrics.json": {
+  "bytes": 858,
+  "sha256": "08535a289728889c0492c7ffe730053a5ae792c7a45d5368d816efca717d3687"
+ },
+ "final_codebase/runs/oriented_rcnn_cwd_cA_s0/metrics.json": {
+  "bytes": 862,
+  "sha256": "bda0b46ff827e21c92e51fea7fd1fe0fcc62c6e1dd663e07e7e52e575b2cfef5"
+ },
+ "final_codebase/runs/oriented_rcnn_cwd_cA_s1/acc_metrics.json": {
+  "bytes": 847,
+  "sha256": "1af68226c96bc6753ef8730a2df1f2db2d1ac9ab5f323ca1f06d71380b316154"
+ },
+ "final_codebase/runs/oriented_rcnn_cwd_cA_s1/metrics.json": {
+  "bytes": 863,
+  "sha256": "afc572a1c7d436a0729e273021b93e2339e7b13f6b3edea5ee34cc285ca5c296"
+ },
+ "final_codebase/runs/oriented_rcnn_cwd_cA_s2/acc_metrics.json": {
+  "bytes": 844,
+  "sha256": "e6a0c30638dfe29f299607a4b3a6256c86e31601803c93ff2bccf7c19caf968e"
+ },
+ "final_codebase/runs/oriented_rcnn_cwd_cA_s2/metrics.json": {
+  "bytes": 852,
+  "sha256": "1882bff3923e1dd7d4474a501bade4d9b9ebb7a67c0f5b21ad238fc18bf217b6"
+ },
+ "final_codebase/runs/oriented_rcnn_cwd_cA_s3/acc_metrics.json": {
+  "bytes": 857,
+  "sha256": "24c3d60535ccc9082d858b2531b345ed90b32b91791d089058dcd6dbe6601cce"
+ },
+ "final_codebase/runs/oriented_rcnn_cwd_cA_s3/metrics.json": {
+  "bytes": 851,
+  "sha256": "9f90973896e9611ed0dec3251f3a4c258f287c10ceea2471ddc5b83e706f6507"
+ },
+ "final_codebase/runs/oriented_rcnn_cwd_cA_s4/acc_metrics.json": {
+  "bytes": 859,
+  "sha256": "ddfacdddb058678065be08a98003834af05c2f79237f17c97ad649d4900e73db"
+ },
+ "final_codebase/runs/oriented_rcnn_cwd_cA_s4/metrics.json": {
+  "bytes": 864,
+  "sha256": "ca9bcbf37f2dfdf892ecc73a55aacba43a6907a07751db0bfab49df0600122ce"
+ },
+ "final_codebase/runs/oriented_rcnn_deadtree_all_s0/metrics.json": {
+  "bytes": 848,
+  "sha256": "1770c36ae494435eb436037671bcbe4752fea0f5abdccbae2eb3c7bc3d583779"
+ },
+ "final_codebase/runs/oriented_rcnn_deadtree_all_s1/metrics.json": {
+  "bytes": 866,
+  "sha256": "35cee963e0259b2a20d85834b82dc1a8d4b3e33a386173df53d75e0a74a2d25f"
+ },
+ "final_codebase/runs/oriented_rcnn_deadtree_all_s2/metrics.json": {
+  "bytes": 865,
+  "sha256": "03ea57b02fb4f45af7870f22f01d2ffaeaa3cf7a451665127a96a5b17aadebb5"
+ },
+ "final_codebase/runs/oriented_rcnn_deadtree_all_s3/metrics.json": {
+  "bytes": 858,
+  "sha256": "c7d71b5944b49596a842130558a4ae998d6395f8773a5179cddf14c8e2c729f7"
+ },
+ "final_codebase/runs/oriented_rcnn_deadtree_all_s4/metrics.json": {
+  "bytes": 846,
+  "sha256": "9e7eab6a77b2483d5d0abf38bc35333f31c87e0fd8d35ee394c4dd451b951a83"
+ },
+ "final_codebase/runs/oriented_rcnn_ncsliced_s0/metrics.json": {
+  "bytes": 365,
+  "sha256": "9fec5fde4d349d71a9ab6168a1b76d64a8d88fb0321e801c477d1446814d0962"
+ },
+ "final_codebase/runs/oriented_rcnn_ncsliced_s1/metrics.json": {
+  "bytes": 353,
+  "sha256": "f7d75fb582b72bdc7194f57eedf0c8ae436d6eedc439cb5c5ed11612a401d355"
+ },
+ "final_codebase/runs/oriented_rcnn_ncsliced_s2/metrics.json": {
+  "bytes": 365,
+  "sha256": "a5d79865905b8eba170d07f610aa81f26b708e2c7f8a38026ef2e40ac1ce72fe"
+ },
+ "final_codebase/runs/oriented_rcnn_ncsliced_s3/metrics.json": {
+  "bytes": 365,
+  "sha256": "7f9eb08bd6e91250d5605cd5fe287d20f8359da6cc93f869e9024999213d84c8"
+ },
+ "final_codebase/runs/oriented_rcnn_ncsliced_s4/metrics.json": {
+  "bytes": 363,
+  "sha256": "2038f2bac81e4ee3d62c97b2de000680abc2e143fab3731d28e929b2e11d0c88"
+ },
+ "final_codebase/runs/orientedformer_cwd_cA_s0/acc_metrics.json": {
+  "bytes": 867,
+  "sha256": "4c2ec4e00ea67c7aa4f216520ff327bc6d24fd113b093ae8fc21ab50eb8d4374"
+ },
+ "final_codebase/runs/orientedformer_cwd_cA_s0/metrics.json": {
+  "bytes": 862,
+  "sha256": "bca85bc87b9484a280c9a4313e9e4020535364c58b202029d7179fbe71088cdf"
+ },
+ "final_codebase/runs/orientedformer_cwd_cA_s1/acc_metrics.json": {
+  "bytes": 866,
+  "sha256": "480114340efbd0ab383f7a24f3236a06d423b0c9b44790d5e3082f4c19bd0b37"
+ },
+ "final_codebase/runs/orientedformer_cwd_cA_s1/metrics.json": {
+  "bytes": 864,
+  "sha256": "dd60f24053256e9817e0bf2a6b4ebafef7cfd9dda29dff4faf0d1e7b7ca8e860"
+ },
+ "final_codebase/runs/orientedformer_cwd_cA_s2/acc_metrics.json": {
+  "bytes": 848,
+  "sha256": "e7828b66a7046c45608a2453c2b69c8a175b8a0e00d41d496d70cc0bc92dce2c"
+ },
+ "final_codebase/runs/orientedformer_cwd_cA_s2/metrics.json": {
+  "bytes": 866,
+  "sha256": "22df8598cfbd3728dc10ef028e53e928d1dc5d7e6920ea29dd5f2241b64a7593"
+ },
+ "final_codebase/runs/orientedformer_cwd_cA_s3/acc_metrics.json": {
+  "bytes": 863,
+  "sha256": "2985e6ec5e5a9065321c71231e68457da4f9e39614014c9a0295a66237e812a6"
+ },
+ "final_codebase/runs/orientedformer_cwd_cA_s3/metrics.json": {
+  "bytes": 862,
+  "sha256": "3df52b47cff9683977e4b896820423386377a64c23c1d8840f4d2eeb8eb4cc76"
+ },
+ "final_codebase/runs/orientedformer_cwd_cA_s4/acc_metrics.json": {
+  "bytes": 844,
+  "sha256": "80adf9e591f64e04a8fc5579963a8d8283efd034a37f3e5347e33a833aebd53d"
+ },
+ "final_codebase/runs/orientedformer_cwd_cA_s4/metrics.json": {
+  "bytes": 863,
+  "sha256": "1469428798c589636cdd28ef0c9c8ed848c837b9346aa84c6334d5337d4a0d34"
+ },
+ "final_codebase/runs/redet_cwd_cA_s0/acc_metrics.json": {
+  "bytes": 854,
+  "sha256": "1087251f73ddf553d7cbe39760df87b17b186e726a2783f50c8e63a5c0eeea81"
+ },
+ "final_codebase/runs/redet_cwd_cA_s0/metrics.json": {
+  "bytes": 864,
+  "sha256": "c23930183df0c7812debd8e4bf0667b70e3f466ce049c33f306ea29dc1bf6698"
+ },
+ "final_codebase/runs/redet_cwd_cA_s1/acc_metrics.json": {
+  "bytes": 858,
+  "sha256": "8198ac70969203620e880e5fb15212a5fdb428cb4c5b0ff66f47093697f4ad58"
+ },
+ "final_codebase/runs/redet_cwd_cA_s1/metrics.json": {
+  "bytes": 864,
+  "sha256": "c02ae578e1c595600e26784bcd8c27e123d8f4c176c2f7867fbf9ac2dc8d1bd4"
+ },
+ "final_codebase/runs/redet_cwd_cA_s2/acc_metrics.json": {
+  "bytes": 857,
+  "sha256": "d88f4ec72b2d4532375a93ba515c83a0498f0fe63df29817807fe8d592f6737c"
+ },
+ "final_codebase/runs/redet_cwd_cA_s2/metrics.json": {
+  "bytes": 860,
+  "sha256": "4a1306b8e414c00fee2f83c6436a60f72504ef44f39bbf823162950c6eaa4277"
+ },
+ "final_codebase/runs/redet_cwd_cA_s3/acc_metrics.json": {
+  "bytes": 857,
+  "sha256": "68b478c50a3b50702e752b43d02f975c60b1b89fcd6a93ba97ac1e6f0b3ec0fa"
+ },
+ "final_codebase/runs/redet_cwd_cA_s3/metrics.json": {
+  "bytes": 848,
+  "sha256": "53c837303c18d7c3d030853012f7fb4824603a287769f84d5cdb0e957cac2a9a"
+ },
+ "final_codebase/runs/redet_cwd_cA_s4/acc_metrics.json": {
+  "bytes": 827,
+  "sha256": "18dc705a4d189df07b18a358824fb0f40a8eb6d57bb44fd4f7c2b0b74f41a609"
+ },
+ "final_codebase/runs/redet_cwd_cA_s4/metrics.json": {
+  "bytes": 860,
+  "sha256": "f0fcc8bb070d56a5f7e7a86f1dac644fe2365b58c3baa356c7127fb627ff82ed"
+ },
+ "final_codebase/runs/redet_deadtree_all_s0/metrics.json": {
+  "bytes": 867,
+  "sha256": "63bec092e59f72d7a1bf9b6509e4315065e4ca048280eb9663edfb8701ce451e"
+ },
+ "final_codebase/runs/redet_deadtree_all_s1/metrics.json": {
+  "bytes": 852,
+  "sha256": "d52991f053ce3497a3ae2101a99729f106cbfd5d8ea74ede0de883f7c11543f3"
+ },
+ "final_codebase/runs/redet_deadtree_all_s2/metrics.json": {
+  "bytes": 862,
+  "sha256": "2bc0ff68d9e30829b23688ad53d9bb9338078005323f9891d308072865eab13d"
+ },
+ "final_codebase/runs/redet_deadtree_all_s3/metrics.json": {
+  "bytes": 865,
+  "sha256": "84ae67b49f36b6a87f74fd7109e5d657b6984154aaf0125cf4c4ce1f6a906427"
+ },
+ "final_codebase/runs/redet_deadtree_all_s4/metrics.json": {
+  "bytes": 867,
+  "sha256": "bd861a111a646f6ef239b2c62cfe6c21134798895815508fe7ec37f15b1400f3"
+ },
+ "final_codebase/runs/redet_ncsliced_s0/metrics.json": {
+  "bytes": 363,
+  "sha256": "646f3d633b9fefd030b5055586ceaf0879f0367d29558392dadacee65000aaa4"
+ },
+ "final_codebase/runs/redet_ncsliced_s1/metrics.json": {
+  "bytes": 364,
+  "sha256": "8c6d27242c69da5ace84f386027366fcc01e1a111ac1458ce510ce41f5b22b3b"
+ },
+ "final_codebase/runs/redet_ncsliced_s2/metrics.json": {
+  "bytes": 366,
+  "sha256": "b91d464e823c0a564bddfe60afc95d95b80e61c53549ebd312a4530550741dc6"
+ },
+ "final_codebase/runs/redet_ncsliced_s3/metrics.json": {
+  "bytes": 355,
+  "sha256": "2b73894f8303f75fbeffd4d2b152cba60d1ce4e9126707c8a322043ac21c7270"
+ },
+ "final_codebase/runs/redet_ncsliced_s4/metrics.json": {
+  "bytes": 366,
+  "sha256": "4d27385157a6f6ec0eabbd88ff0528d6b6c95d310426be86bc2b5332facd55c0"
+ },
+ "final_codebase/runs/rtmdet_deadtree_all_s0/metrics.json": {
+  "bytes": 870,
+  "sha256": "f8f6ac7def65a97d470c15adc22411744f21ada469f707206f0572a6ac1dc3ab"
+ },
+ "final_codebase/runs/rtmdet_deadtree_all_s1/metrics.json": {
+  "bytes": 869,
+  "sha256": "3bed7eca880d8d188b5f4f6690f757436e901d4bcc96a4e344b38d793d79eb34"
+ },
+ "final_codebase/runs/rtmdet_deadtree_all_s2/metrics.json": {
+  "bytes": 851,
+  "sha256": "b3c6f91367e109c871127876c8abc7f50671fcf693105b8e78dbc39eef9518b8"
+ },
+ "final_codebase/runs/rtmdet_deadtree_all_s3/metrics.json": {
+  "bytes": 865,
+  "sha256": "6c1727b587a8d651761c50ac843c5abe78cf0efc13ea1867121241bb3fc23d99"
+ },
+ "final_codebase/runs/rtmdet_deadtree_all_s4/metrics.json": {
+  "bytes": 869,
+  "sha256": "57eae49fb9f93e09d2b9f19833a56556268b1918b98b90e499b3122bf5764863"
+ },
+ "final_codebase/runs/rtmdet_ncsliced_s0/metrics.json": {
+  "bytes": 365,
+  "sha256": "2aefa1c1a3474fe6d7fdf587ea69358fbead86d907ff2d9a248f0ef968aebd83"
+ },
+ "final_codebase/runs/rtmdet_ncsliced_s1/metrics.json": {
+  "bytes": 368,
+  "sha256": "71f8212c882dd3e94a61836ff27427e5d2c17805cbb6bb3d6b6ba6b1e23e8adf"
+ },
+ "final_codebase/runs/rtmdet_ncsliced_s2/metrics.json": {
+  "bytes": 366,
+  "sha256": "5bdc9489113e343e7e7790016eca14e1167fb6aeb6681df3b931fa9dd58890c4"
+ },
+ "final_codebase/runs/rtmdet_ncsliced_s3/metrics.json": {
+  "bytes": 368,
+  "sha256": "55ea2e8b4f31479fc57bbd9147b6b7949d0e4494b72f462ca4f64c1f34258f53"
+ },
+ "final_codebase/runs/rtmdet_ncsliced_s4/metrics.json": {
+  "bytes": 366,
+  "sha256": "a4d6645ecf7c15fd6491de635583a0f4311819bf222dd7a98b89c6f539277c0d"
+ },
+ "final_codebase/runs/rtmdet_r_cwd_cA_s0/acc_metrics.json": {
+  "bytes": 859,
+  "sha256": "2cf66cc017ace898e31f88ca68fe70db79858296f888b76b8329fe51326ae5bf"
+ },
+ "final_codebase/runs/rtmdet_r_cwd_cA_s0/metrics.json": {
+  "bytes": 848,
+  "sha256": "04e85cbde94168ddbd661d594f40418ac3e829398fa89010353e1cb73c3247da"
+ },
+ "final_codebase/runs/rtmdet_r_cwd_cA_s1/acc_metrics.json": {
+  "bytes": 859,
+  "sha256": "54ac5f4488d8cfc05c0995f65bb6db13cb76cf9cbfaff9367d86ed3b1064b703"
+ },
+ "final_codebase/runs/rtmdet_r_cwd_cA_s1/metrics.json": {
+  "bytes": 860,
+  "sha256": "969f6f4716de04d7d6cde812ce7df96726fa11feb9eaea0499675afed9842470"
+ },
+ "final_codebase/runs/rtmdet_r_cwd_cA_s2/acc_metrics.json": {
+  "bytes": 841,
+  "sha256": "8396fa011936edffe8f6e281968059c779e918963aeea4dfde1814413345d5e1"
+ },
+ "final_codebase/runs/rtmdet_r_cwd_cA_s2/metrics.json": {
+  "bytes": 862,
+  "sha256": "ffa27dbf4f0ae4c5c53df6baf50f37a44fab900cb3a6ee77dd465329ab3866bc"
+ },
+ "final_codebase/runs/rtmdet_r_cwd_cA_s3/acc_metrics.json": {
+  "bytes": 860,
+  "sha256": "ebfe49a40fba32b7e779ec075046a6a9c8705871299af1dc7961e21fcd578161"
+ },
+ "final_codebase/runs/rtmdet_r_cwd_cA_s3/metrics.json": {
+  "bytes": 866,
+  "sha256": "e52c1cdce2f3cb4db55561beac0c0535ee7cfea9c60a5174e45bcffdc3a42314"
+ },
+ "final_codebase/runs/rtmdet_r_cwd_cA_s4/acc_metrics.json": {
+  "bytes": 856,
+  "sha256": "3ae88cff86856d37a9f87c9e6f4901b37989e58d4e6d581f7c143a0a245702fc"
+ },
+ "final_codebase/runs/rtmdet_r_cwd_cA_s4/metrics.json": {
+  "bytes": 863,
+  "sha256": "fd11cfd71c5ab34d61a88208b4b2efacc1466782952114206740990073eca1c3"
+ },
+ "final_codebase/runs/strip_rcnn_cwd_cA_s0/acc_metrics.json": {
+  "bytes": 828,
+  "sha256": "846dee897521c54eaf1ef0d7a638d2b62fcc5119e08417a58279091530c20d73"
+ },
+ "final_codebase/runs/strip_rcnn_cwd_cA_s0/metrics.json": {
+  "bytes": 862,
+  "sha256": "b69e94dd56daa1513e25b3ca561ec8a5aec5fe5fa60bf6dea3f365f5c2e6c365"
+ },
+ "final_codebase/runs/strip_rcnn_cwd_cA_s1/acc_metrics.json": {
+  "bytes": 848,
+  "sha256": "e87c321adb7a744f4c400b57cd8e8d1d4a877def787a7002424f781590727710"
+ },
+ "final_codebase/runs/strip_rcnn_cwd_cA_s1/metrics.json": {
+  "bytes": 862,
+  "sha256": "3442a5fe7370acac3eae5cca211bf90781d8790f8f7f5ebbdb231e220c7b55ac"
+ },
+ "final_codebase/runs/strip_rcnn_cwd_cA_s2/acc_metrics.json": {
+  "bytes": 859,
+  "sha256": "156bca9bb0cba600a070752dca827df57e224f0e7ef27e4a5fec1e4377e387f6"
+ },
+ "final_codebase/runs/strip_rcnn_cwd_cA_s2/metrics.json": {
+  "bytes": 859,
+  "sha256": "1b5109d7845dfb1f7d80a6ee9640807035e49b7595892adb64a4bafc46d82ee9"
+ },
+ "final_codebase/runs/strip_rcnn_cwd_cA_s3/acc_metrics.json": {
+  "bytes": 857,
+  "sha256": "e78eed9666bbff89bd1c595ee75f93110409819710ca8e99a02076c7dd76c9a4"
+ },
+ "final_codebase/runs/strip_rcnn_cwd_cA_s3/metrics.json": {
+  "bytes": 856,
+  "sha256": "ae68a27fe6493eb9e4bd225a5d994d9f198bcd472aaea490a726d880c386bcbf"
+ },
+ "final_codebase/runs/strip_rcnn_cwd_cA_s4/acc_metrics.json": {
+  "bytes": 858,
+  "sha256": "906c63e9e0e65282eaf5dec27b4063658316ef249e200ea7ef1e53af42060e74"
+ },
+ "final_codebase/runs/strip_rcnn_cwd_cA_s4/metrics.json": {
+  "bytes": 863,
+  "sha256": "8bf72a28fa2fb60ea9b3801ad69297ada86dd71ef1872272d532593fe8de5788"
+ },
+ "final_codebase/runs/strip_rcnn_deadtree_all_s0/metrics.json": {
+  "bytes": 861,
+  "sha256": "ea86db67149a86120e65a70591c40112d3e661861d9dec94ef032c6fa3ecb851"
+ },
+ "final_codebase/runs/strip_rcnn_deadtree_all_s1/metrics.json": {
+  "bytes": 859,
+  "sha256": "689088168d4c572d75e0fd3e7f82ccf2ca77487124de16b6fd01ed1e6bc9e925"
+ },
+ "final_codebase/runs/strip_rcnn_deadtree_all_s2/metrics.json": {
+  "bytes": 848,
+  "sha256": "ec4ce7353fafa9e8e71fd8f48991f83ab1d3df68389a9197185a47a85061af55"
+ },
+ "final_codebase/runs/strip_rcnn_deadtree_all_s3/metrics.json": {
+  "bytes": 867,
+  "sha256": "904abfa4adc75c4010476c9f8ce77d2f951959ec844a54a130f4136e56260dc5"
+ },
+ "final_codebase/runs/strip_rcnn_deadtree_all_s4/metrics.json": {
+  "bytes": 861,
+  "sha256": "a62e8d0496d0f9a16ded2214b13ee276f767ed71751b73ab3ce8866bb30f698d"
+ },
+ "final_codebase/runs/strip_rcnn_ncsliced_s0/metrics.json": {
+  "bytes": 367,
+  "sha256": "0c7376119a2fd823c7876d1bd4a42a5167a569e81558aa016f7fac057e8db456"
+ },
+ "final_codebase/runs/strip_rcnn_ncsliced_s1/metrics.json": {
+  "bytes": 364,
+  "sha256": "0f2bd2e607e14511898ca3923bd7d51c3a917d7c50fc96d2d5008e7d8a4d0f2f"
+ },
+ "final_codebase/runs/strip_rcnn_ncsliced_s2/metrics.json": {
+  "bytes": 365,
+  "sha256": "bb8a96d1f496251f47880362adb134749772f99b39d512d90e69cbfb02d17102"
+ },
+ "final_codebase/runs/strip_rcnn_ncsliced_s3/metrics.json": {
+  "bytes": 345,
+  "sha256": "e7f33b9ab47d4472e17c6e9f70a55f14058e45c49184f739b3b65ca25c767313"
+ },
+ "final_codebase/runs/strip_rcnn_ncsliced_s4/metrics.json": {
+  "bytes": 363,
+  "sha256": "6250ff785d7e448fa832a50faeecd6d607618d7b4215ba13a7d46c582dc7c119"
+ },
+ "final_codebase/runs/yolo11n_cA_s0/acc_metrics.json": {
+  "bytes": 859,
+  "sha256": "34cf9773526a1d3cd4a9e1a71695997758ea0e9bf95aecd7a8c4bf2be6c27ae2"
+ },
+ "final_codebase/runs/yolo11n_cA_s0/metrics.json": {
+  "bytes": 863,
+  "sha256": "44d3c3bb213e2ce4d0c9b13cdfb7c74754326c3bdc50133170eb282418cbe27b"
+ },
+ "final_codebase/runs/yolo11n_cA_s1/acc_metrics.json": {
+  "bytes": 859,
+  "sha256": "c2643aaea2de6f514433afcb1b3eda0878af77545e1173b4b76ed2984fb6caf3"
+ },
+ "final_codebase/runs/yolo11n_cA_s1/metrics.json": {
+  "bytes": 864,
+  "sha256": "75359ddeb6698973cef2dbbafaae660d7990acb65a7e8fc874961d8794a5404d"
+ },
+ "final_codebase/runs/yolo11n_cA_s2/acc_metrics.json": {
+  "bytes": 846,
+  "sha256": "d25d2ecf6482ec3647b57785dc615d7a048ce082e42bc92dd09b0c09576bae03"
+ },
+ "final_codebase/runs/yolo11n_cA_s2/metrics.json": {
+  "bytes": 865,
+  "sha256": "dd31a48b13e530cc6f184eda653a4247855599272c82288e8062696a4e316014"
+ },
+ "final_codebase/runs/yolo11n_cA_s3/acc_metrics.json": {
+  "bytes": 858,
+  "sha256": "a7733f8cf8a0c8b7ea2b76d32fefd5248229e0670b45ea4f54594fcb6e171581"
+ },
+ "final_codebase/runs/yolo11n_cA_s3/metrics.json": {
+  "bytes": 863,
+  "sha256": "56926ac4d0e12261ddc8ead47c08a6234e7a0a1e969b9c1e54ea02f979ccd390"
+ },
+ "final_codebase/runs/yolo11n_cA_s4/acc_metrics.json": {
+  "bytes": 857,
+  "sha256": "9484d3a7f03863b2b5578e2c5625d9f3df200c12770dd68393204956bbd1abf1"
+ },
+ "final_codebase/runs/yolo11n_cA_s4/metrics.json": {
+  "bytes": 863,
+  "sha256": "18aede39f42818aa4a68c19bc677ce73bab3c128818652502a2038e53b8cd44b"
+ },
+ "final_codebase/runs/yolo11n_deadtree_all_s0/metrics.json": {
+  "bytes": 871,
+  "sha256": "7459325f57a9e7a5ee9904fd8932f37d646f8ec4135870c801a70ebe8c6b3bb0"
+ },
+ "final_codebase/runs/yolo11n_deadtree_all_s1/metrics.json": {
+  "bytes": 874,
+  "sha256": "eb56b929e3b3da8378536ca836c55c0417e04df99ae99333bc3024ff2000dadd"
+ },
+ "final_codebase/runs/yolo11n_deadtree_all_s2/metrics.json": {
+  "bytes": 867,
+  "sha256": "55096a7f176ef00b3a2a31f4eee8d7d89751ae3e7961cb59c5c85338d7ad19d0"
+ },
+ "final_codebase/runs/yolo11n_deadtree_all_s3/metrics.json": {
+  "bytes": 850,
+  "sha256": "c1b09d7d67d9f8ad1c20a88feafce78bfed5c64e35ef80762f518ed71d4f93c0"
+ },
+ "final_codebase/runs/yolo11n_deadtree_all_s4/metrics.json": {
+  "bytes": 866,
+  "sha256": "03b47d121f7ed9861ded7f6fd5a2be1f3bf9c8634d2f94a1aabe2837105a3647"
+ },
+ "final_codebase/runs/yolo11n_ncsliced_s0/metrics.json": {
+  "bytes": 367,
+  "sha256": "a8edd615d4d1e4a45739abcc255b082cadc8c70cbcb78262467810065454134c"
+ },
+ "final_codebase/runs/yolo11n_ncsliced_s1/metrics.json": {
+  "bytes": 367,
+  "sha256": "379b9160baef0ac2d8d2d57bfb984f7aeeb10339b6eb4c04018007a914ef271c"
+ },
+ "final_codebase/runs/yolo11n_ncsliced_s2/metrics.json": {
+  "bytes": 351,
+  "sha256": "b1da6997a5aac4f75a6e3ce13d45113735113a8bc505bf3d483a3e3bb11dabbf"
+ },
+ "final_codebase/runs/yolo11n_ncsliced_s3/metrics.json": {
+  "bytes": 367,
+  "sha256": "a81305aaff94b6dd14acece7f49fbccdb926c9fa007613b075ab310fefaef6ec"
+ },
+ "final_codebase/runs/yolo11n_ncsliced_s4/metrics.json": {
+  "bytes": 369,
+  "sha256": "353e521ec26a15658cec5e821da872e35451d44839d427db0b814356e880f3ae"
+ },
+ "notes/dataset_coverage_map_satellite_relabeled4.svg": {
+  "bytes": 1034067,
+  "sha256": "bbf260fca3658894ef941535d04f3124368e640285a065671ac9b37c51078710"
+ },
+ "supp_sample_dataset/README.md": {
+  "bytes": 4569,
+  "sha256": "d6f845394936846ec578b8446d4aa0b2565a61640e40f253190ea8c3a635cd52"
+ }
+}

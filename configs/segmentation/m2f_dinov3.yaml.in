@@ -1,0 +1,51 @@
+data:
+  aug_profile: basic
+  img_size: 1024
+  num_workers: 4
+  train_ann_file: @DATA@/cwd_CtoA_coco/train/annotations.json
+  train_img_dir: @DATA@/cwd_CtoA_coco/train/images
+  val_ann_file: @DATA@/cwd_CtoA_coco/val/annotations.json
+  val_img_dir: @DATA@/cwd_CtoA_coco/val/images
+logging:
+  keep_last_n_ckpts: 3
+  log_interval: 10
+  n_vis_samples: 4
+  save_dir: @TRAIN@/cwd_m2f_dinov3_cA
+  use_tensorboard: true
+  use_wandb: false
+model:
+  backbone_lr_scale: 0.05
+  backbone_type: dinov3
+  dinov3:
+    model_name: dinov3_vitb16
+    repo_dir: @DINO@
+    timm_equiv: vit_base_patch16_224
+    weights_path: @DINO@/dinov3_vitb16_pretrain_lvd1689m-73cec8be.pth
+  feature_strides:
+  - 4
+  - 8
+  - 16
+  - 32
+  freeze_backbone: true
+  no_object_weight: 0.1
+  num_queries: 100
+  out_indices:
+  - 2
+  - 5
+  - 8
+  - 11
+  patch_size: 16
+trainer:
+  base_lr: 0.0001
+  batch_size: 2
+  early_stopping_patience: 40
+  epochs: 150
+  eval_iou_threshold: 0.5
+  gradient_accumulation_steps: 1
+  lr_scheduler: cosine
+  max_grad_norm: 1.0
+  min_lr_ratio: 0.01
+  score_threshold: 0.05
+  use_amp: true
+  warmup_epochs: 5
+  weight_decay: 0.05

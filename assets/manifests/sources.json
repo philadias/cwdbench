@@ -1,0 +1,2146 @@
+{
+ "KC_dtm/chm_32617.tif": {
+  "bytes": 376946115,
+  "sha256": "ca8c3cd88960c64b4df35be43834c4f94e67d467dab986949fcd08c9c0701583"
+ },
+ "KC_dtm/chm_dsmdtm/A_chm.tif": {
+  "bytes": 69238992,
+  "sha256": "80493173db40e7e544e301aa371b53288bda33228a1c639251e3f2e09e10e5b2"
+ },
+ "KC_dtm/chm_dsmdtm/B_chm.tif": {
+  "bytes": 61032238,
+  "sha256": "cdb642037e2fc1ae2bfda09c2e94d9e26fc52fdd5ab5cac254d11b03e119b610"
+ },
+ "KC_dtm/chm_dsmdtm/C_chm.tif": {
+  "bytes": 45831697,
+  "sha256": "c9d8054da4a597071309a2d196fe399e5423c5650750657632b6ac57dbbf2ba6"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1010.json": {
+  "bytes": 1491,
+  "sha256": "108b1fda9767d1ac99abaa15af814de0f441ea0b1ce40742ea1fb06874e6f340"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1010.png": {
+  "bytes": 1661590,
+  "sha256": "12f8e43d1ea63736499f490f432f7e1abcd20cae806829515e8c1bac3529ff93"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1042.json": {
+  "bytes": 2770,
+  "sha256": "b597f237e83b954e330caba8d243eaaf81721f93bfd53d1ffabdac29944f41b6"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1042.png": {
+  "bytes": 1906291,
+  "sha256": "dd4371954811b2f13a7c8a7ace8f58b86c8e20ed830db454b24ec9bd95a629df"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1061.json": {
+  "bytes": 158,
+  "sha256": "3a74040fba96c69decd9627b4664e3af19dc24ec6feeb90e0e840e8e49865498"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1061.png": {
+  "bytes": 1692211,
+  "sha256": "1e4e65b5718a1fdccd482845f5ddf879a2c2f9c689509989a998e20fe4a16075"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_114.json": {
+  "bytes": 3776,
+  "sha256": "3e792edffd960978abb33d36874c5cd3e5499354dc4082c8e03c4493f5748b45"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_114.png": {
+  "bytes": 1658066,
+  "sha256": "0495d95d2ee6923fee3de007dd92ccd5a077a737bc90e2829dce77a6bee7ec9e"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_128.json": {
+  "bytes": 2491,
+  "sha256": "9b0b364388badbb9f92cf2e0aa2ba651661ad91d7197e51432c9fb25e7df69a1"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_128.png": {
+  "bytes": 1528719,
+  "sha256": "5a0ddb80762fcc816f1a77b8f42ebb90ad453140275f3d536863f318bd055a01"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_143.json": {
+  "bytes": 2563,
+  "sha256": "e7da4b2a719de699ad2db30f516737ba4921139ca471290a624f20861fbe365e"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_143.png": {
+  "bytes": 1705915,
+  "sha256": "90ca85906ec838797f6a8b485a458d4a8ed4802fd9ff063b8ad790cf48fc8acc"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_155.json": {
+  "bytes": 9011,
+  "sha256": "3e71e33eb9a865527f4866e8fc3bd5e2d940cf1c149bf036e18231b737642924"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_155.png": {
+  "bytes": 1779607,
+  "sha256": "b3b86ec0e4ddcc01cb5a8c5c919b78e5d2c94e02ac2fee466ad8221a321e8fc2"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_161.json": {
+  "bytes": 7382,
+  "sha256": "aec478ca7dff8b50b2c69b07e0bd844c172abd979207b0eca20215ad956f435f"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_161.png": {
+  "bytes": 1804489,
+  "sha256": "9f48cd9687a8c4e21e3b84eb47f8446a39434a4c380132d9fa70252c138477ec"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1619.json": {
+  "bytes": 3175,
+  "sha256": "efe4e53559565ee0fc91ea28c8605990d259c23d4dbc6184cced35240bac471a"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1619.png": {
+  "bytes": 1270017,
+  "sha256": "bcbf6eae61583d518045201c49beda78e982b731cc092c3e90ae1e5744006088"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1623.json": {
+  "bytes": 158,
+  "sha256": "d00e9511474cc8d814fa3265f1502f73fc128ae4999c35da4e36f377b9bc6702"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1623.png": {
+  "bytes": 1695150,
+  "sha256": "607351c17aa3643f3defa3ae3f9847496562c6f9e1f0d1bbd0eebb044b72af32"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1624.json": {
+  "bytes": 964,
+  "sha256": "198d3da77832e398f768e017aa7aa9adbe4bf44a4dd002f971d841d20d127ca7"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1624.png": {
+  "bytes": 1573570,
+  "sha256": "c644e2ea120c38cfc23146ee98072a9c3e336acc053962b8ee8fd2a3a864dd88"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1639.json": {
+  "bytes": 648,
+  "sha256": "65c78b1017a75add5bfbfae6895f108acd441fe6079c77c98d522b384639c614"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1639.png": {
+  "bytes": 1497937,
+  "sha256": "d4a66d052ab65af7a46179b49051dd464a2f858dbc80de5a11b0399ac03343b4"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1653.json": {
+  "bytes": 158,
+  "sha256": "045fefc13c96457c5d523470aa4add6006e547d86a1e14ac1c30e4033dd3b7ec"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1653.png": {
+  "bytes": 1526789,
+  "sha256": "4a95a73b14bba54717c644831c85da4b8be67cead1739df7f7e142d67740098c"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1668.json": {
+  "bytes": 1169,
+  "sha256": "28d22dcc416dcb3aba22a0d9912b8cf81a89ae15f9d8bc58c17d0de3282015a6"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1668.png": {
+  "bytes": 1798558,
+  "sha256": "a531ce848ccf076dfb4081f45a280148e3857e047551813bcd7f5d6989638596"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1671.json": {
+  "bytes": 2177,
+  "sha256": "6b7e52715778bdd18e120993773c4e40b43fc66a2a3d78a3c8807012964a76ce"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_1671.png": {
+  "bytes": 2111791,
+  "sha256": "736b74ad0c3999dcee3fe1f9a8671f1f057c3d916e4bedab0741bc731ec0d20a"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_171.json": {
+  "bytes": 5067,
+  "sha256": "672549f32cbf14e0632dc804a0b64633d26e301c23404eba692a2468cc23b5b4"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_171.png": {
+  "bytes": 1653076,
+  "sha256": "d73107b449391f851c9460241c6277f1d54f197fcf8c580ef2ea95257041c7ed"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_178.json": {
+  "bytes": 5730,
+  "sha256": "7f90cdbff51f36a665eb97c937f17c62435889be802f1aed30347138bbb54aeb"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_178.png": {
+  "bytes": 1818719,
+  "sha256": "a68f511f7b881496802bc2ccf3f817ceeb8e4e42852bb9363ef1043da6999dbb"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_191.json": {
+  "bytes": 1932,
+  "sha256": "19850b091c8f185cbee6060baf6eb827a2e716a5c95b497ec961dbeedbe76b3a"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_191.png": {
+  "bytes": 1823463,
+  "sha256": "0107d370ebcc31cc5d2d1b88bc16336140539d1ac2e60c48999498896abdfc8f"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_195.json": {
+  "bytes": 8765,
+  "sha256": "b6269fcd207117515203c02aa4b20e1445f7514b524a7d8810328fb906767b72"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_195.png": {
+  "bytes": 1792285,
+  "sha256": "54136cb18ce17f74ae6cb1e9eac9a61d18cf9e6f4ac49f79d54845d1f96d9061"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_199.json": {
+  "bytes": 7512,
+  "sha256": "24280cf5e515f37ebc2bbd50a1b04cd5c1a236daf8f03c174fb5b2fea2c4bc6e"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_199.png": {
+  "bytes": 1787451,
+  "sha256": "f5b0dc2239b276ec3a49790975829e0082ae739c9d320b8ad2031e2784353e7a"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_203.json": {
+  "bytes": 3185,
+  "sha256": "3adf152a526e516967f14f5ea2873cc475c7909d553888d119a12d73bf362be5"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_203.png": {
+  "bytes": 1760667,
+  "sha256": "77736153ab03386d8fdfda2298543ba1aaf7d6a8980dcc3df7b9ee692ed42467"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_283.json": {
+  "bytes": 625,
+  "sha256": "b3b0dd9dc2e4ff008180d57a56d30a4c2131b7dac65d2d9e0318e054a73f2227"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_283.png": {
+  "bytes": 1534569,
+  "sha256": "658291969e6f76f3b29d6c38e9e0356624f71d731a29851c46d6a5eb5f7e7291"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_306.json": {
+  "bytes": 560,
+  "sha256": "823e00c5594200e586283db82c06412d6ea8ad431406e922bb55f1452aebc31e"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_306.png": {
+  "bytes": 1799684,
+  "sha256": "30ab59cca849ac7d6f29315406f4d15a9db7ef7acc4723704a3d7eb9d09ae4f7"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_313.json": {
+  "bytes": 3762,
+  "sha256": "cc479b2057d0003195c5c88fdf8767249b24be3cc0d7672a3ab3cea7c8f0fe07"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_313.png": {
+  "bytes": 1913904,
+  "sha256": "ca283315b5ec22b9455e9d38566dce895ac1a85b5013480111036a55cec77f06"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_322.json": {
+  "bytes": 4525,
+  "sha256": "2b81d7a3ec8a092ab324daf2892c704f45f00bf5f07899a9527e63d41011e3dd"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_322.png": {
+  "bytes": 1967985,
+  "sha256": "8ec8325e7a73c29d715e4d90ffe489abd68dd1e0e6acb1776ece8e10336d4d2d"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_326.json": {
+  "bytes": 4047,
+  "sha256": "8939a68c778ea22c2cf870d9682b9e6e2271941f176d24336b42c8fc965acf34"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_326.png": {
+  "bytes": 1815716,
+  "sha256": "9121ac17bb917887fe830aa9b8a4d9a85cd6bb3a4f183fc5245f3d2a88cb4b0f"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_524.json": {
+  "bytes": 1166,
+  "sha256": "912042447481e7e09b96fc0bd7884db7432f6b18f7297fbf0117b8c75cde8d5e"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_524.png": {
+  "bytes": 2297267,
+  "sha256": "ce88899af0733e6827982937c9c0f95da81f55ebc1f9fbc4527271186508cec5"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_525.json": {
+  "bytes": 1005,
+  "sha256": "49138f779ed826fcc749defc7058c3c98db614176b7acc9f55d8ce7654d497c2"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_525.png": {
+  "bytes": 2234504,
+  "sha256": "49b096a97ffd3382b3e780794840e8f3ac0dbc4dd2e1ec0e861f7f7ae900400b"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_558.json": {
+  "bytes": 578,
+  "sha256": "a29bcca92c8b88fd77cd7c2296d008c6b154f0826055817b2de61d333fbdd3ee"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_558.png": {
+  "bytes": 2255662,
+  "sha256": "3a8ab242778aff4a3691f57385f0879e0b05d9b9a63b4b6c494d89b91efb8175"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_582.json": {
+  "bytes": 1164,
+  "sha256": "86c8f6389b474d0cd5b45330369250984fe6504688fdfc89080232afe624a78f"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_582.png": {
+  "bytes": 2213673,
+  "sha256": "84b8fe2192568f4d19e349fd6977f8f51f3d83b93aefc06147b42fd697d7e718"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_588.json": {
+  "bytes": 1674,
+  "sha256": "cb26af7ac83b350d6e0dd1649ff5b7b5f0c3148dfda723304c859ecb606535e5"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_588.png": {
+  "bytes": 2159601,
+  "sha256": "882c2d0f26751fd6721f41778a94794222e28b58a8217e20f59f72a012179aff"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_608.json": {
+  "bytes": 663,
+  "sha256": "73e6fcfaa3de1f87b26f7f2daa5d2e2df8e3dac8da488ab3791a03774da98b9d"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_608.png": {
+  "bytes": 2128250,
+  "sha256": "0a86f77fe3577df9cd71b87518f5fb1d52b45179c3bdad3913aba0f3a7e1972f"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_693.json": {
+  "bytes": 157,
+  "sha256": "eea96d326758d820f8a2e6b8f24bbba92bb303a04da87704342abfd240332fae"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_693.png": {
+  "bytes": 1622914,
+  "sha256": "586c7d246dd90b226a7802b37a162f0b308761e1dc5ad31c81194242b940673e"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_828.json": {
+  "bytes": 3210,
+  "sha256": "94e98b0d58b31277a84ef4f4d55367a56969930abe64039d2102b9764a7676d0"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_828.png": {
+  "bytes": 1819744,
+  "sha256": "115eea55b343cb18d8ee24e065b6e54c5a87f8dd737ab5dc61cdd02cd8833d08"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_830.json": {
+  "bytes": 4615,
+  "sha256": "b28a2ec12ec7da6f447fd9f34200050f25f254f6870be31e25590b97282edd89"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_830.png": {
+  "bytes": 1857957,
+  "sha256": "db6f3feb019b3cf6dd71841c0a671d20044e74e30b5fdd72eb75ba1ba637d246"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_874.json": {
+  "bytes": 3123,
+  "sha256": "5711690f2301f1ac79ae4c68cfe218a77fe107c21c4ac14335d9f059cf1494fd"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_874.png": {
+  "bytes": 497959,
+  "sha256": "e3d344fe2daa6528befbc986e65ad8f98fb0f1b749d5dfa7cff00a232ed1afdc"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_901.json": {
+  "bytes": 5557,
+  "sha256": "aea30a79e86a75c3848818de2d65dd2e6cba02dcf46defc94dd9707dc4ac8dd6"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_901.png": {
+  "bytes": 1996485,
+  "sha256": "b090a48f98cbcd3523e1652cb3a66abd6702245c2dbd813a354fb8595b0f13c5"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_970.json": {
+  "bytes": 3608,
+  "sha256": "9740f13e6fc10e45ccec6c38e7900f686efe37e9af1f4c390d16e6e54f1574ff"
+ },
+ "dataset/all_verified_data/deadtree_verified/val_deadtree/deadtrees_970.png": {
+  "bytes": 2043653,
+  "sha256": "23faa4c0430201a8d580905bb3cebb02e0d5a158ba9b0f2b3ae34ccb7b5a4805"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r00_c00.json": {
+  "bytes": 165,
+  "sha256": "92cd634d79787e9feeca3ed02b4003aa4c3e110a0d883ffdacf44b96ab602eab"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r00_c00.png": {
+  "bytes": 17405346,
+  "sha256": "54a8d3ddbfe8e0ffb94925daf22d78f8a5e706c0225d4395c4c1e2fe72ba5a7c"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r00_c01.json": {
+  "bytes": 165,
+  "sha256": "26a1f6674867b65063c0841f272227cd030288d8b84ef2c2c8f275ab7ecddb4e"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r00_c01.png": {
+  "bytes": 11793560,
+  "sha256": "a6979ff9c926c891d7e18129d6010db717d74922e14dc143206d844d57ff7cf7"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r01_c00.json": {
+  "bytes": 24551,
+  "sha256": "db4d7aa535455e4bb8b4b7c82a831ceba7c38aa7662e1a9b626341a0fbcc706a"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r01_c00.png": {
+  "bytes": 21275439,
+  "sha256": "e28d9bddebefe615cf882381e4b6807507ffef12790c34bb9ac7a96fb45b9ae2"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r01_c01.json": {
+  "bytes": 17038,
+  "sha256": "b03ab592f58b9ad1ed8392c21306d9214c346581d35f7c856824470d763df775"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r01_c01.png": {
+  "bytes": 26655793,
+  "sha256": "c6c66f8f181d64e0e136125a650bc05d376db6d135d6fcc14f1fe47f22b56594"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r01_c02.json": {
+  "bytes": 165,
+  "sha256": "c1b5c10e7be576445a62d9ee1302b09c3a324ef35b3a62dfe703b0ea358509bc"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r01_c02.png": {
+  "bytes": 13751624,
+  "sha256": "0921dcb6c50760d60fbf405b479dabd570fc18ec089d6deb4a3ca6a90634f61e"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r02_c00.json": {
+  "bytes": 30915,
+  "sha256": "61bda9784a4fce38f9ba3d7f03c817d83c22af9fec5e13871d0b0f5d84fb2d67"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r02_c00.png": {
+  "bytes": 23195452,
+  "sha256": "4643061b0c1849c92f0ad0d4cd4a03fb2f325e0d89be22cae2257065133b55a8"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r02_c01.json": {
+  "bytes": 43678,
+  "sha256": "2e267f2fe5bfc21649fb3410a3ddfe60793be63a465ee8531d3347fc0ed76177"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r02_c01.png": {
+  "bytes": 31499671,
+  "sha256": "bb1d2858451a8c1bb93eddbdac95d8afe462df8e5de9e32b4ddcc485b3288528"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r02_c02.json": {
+  "bytes": 7036,
+  "sha256": "2637ec85de038123b2de4f681077e8f6263a0c78d04272a5b937b1ea81e705d5"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r02_c02.png": {
+  "bytes": 27632184,
+  "sha256": "62319dd114b5b29db978eb75ccf3d14b279e0873ae5623b5b029c4176f2c27c7"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r02_c03.json": {
+  "bytes": 13930,
+  "sha256": "449455c24f897904311a4abfca9789fed563f2a037185a746791f0d9a07644b0"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r02_c03.png": {
+  "bytes": 18675393,
+  "sha256": "b6cf690c87ff2641ad8ce53a29131e2709d5a53e28321bf9a910c157b023a0ec"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r02_c04.json": {
+  "bytes": 14991,
+  "sha256": "92a987ec6541ef1bf154dd6d0bf94d6cc3a24b91f45d9a0e2e721673116b8e9e"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r02_c04.png": {
+  "bytes": 9582822,
+  "sha256": "f05ceefa28a87eb067714d362449cf58202b04b459accb11b9d2cb2344934c23"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r03_c00.json": {
+  "bytes": 15832,
+  "sha256": "81ed9f3319c3931d162894f31610f1da21d4303302963bf68f0c8db3f81ebe65"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r03_c00.png": {
+  "bytes": 17797974,
+  "sha256": "1b3dd485cba1ebc0d9fec27ac8f4ab708a773e7d929261292ad1aad0b6c2c02f"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r03_c01.json": {
+  "bytes": 63951,
+  "sha256": "915d0aeead97eb0e58e43bec0f42b09c2056553aed85bb1f5fd933b66cff188c"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r03_c01.png": {
+  "bytes": 32085909,
+  "sha256": "a464665b21c414fdc75bb77b73eed3883f1834ca46ec1792b0ca3f88d1ee6185"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r03_c02.json": {
+  "bytes": 44372,
+  "sha256": "87276b71b52f633494056bb47b7518b9c1d77e456d4f9d8ce9415a3a26be5c74"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r03_c02.png": {
+  "bytes": 29410485,
+  "sha256": "83aef7e32294300805c6b41b2abd23be4cbae0266be8edaee7e244482e34dcdb"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r03_c03.json": {
+  "bytes": 54911,
+  "sha256": "dd4fea67448c15a2a7ce9b75cd7648d4322117257be790ea799c673eaa92603c"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r03_c03.png": {
+  "bytes": 30084185,
+  "sha256": "dcee1e82b115c0df5a15af19aa58f2eac90a3983ea3e3726ce3754fe67869286"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r03_c04.json": {
+  "bytes": 39527,
+  "sha256": "3cc8d6d939969912cad3d288a4ec7ec7f94388ff104d24fdc40a569876580a00"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r03_c04.png": {
+  "bytes": 27302381,
+  "sha256": "05f3dfe9fb8bc4c50558e89d32f0eb54115d5b5a0bf7132cc979ff74cd0c0c62"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r04_c00.json": {
+  "bytes": 9794,
+  "sha256": "585f61c6dbc8d73017658338df070c389a96b1689cb9c06e582f56dff853d18f"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r04_c00.png": {
+  "bytes": 14697458,
+  "sha256": "c2dee0292f45b688a3278bed921ed8cb95e58b6621cee06e9871a1e7e0901a2d"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r04_c01.json": {
+  "bytes": 55990,
+  "sha256": "df8b83eadc1e38b9ada1a87064d0da8f208e523c113309bf9312f1fce717cd43"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r04_c01.png": {
+  "bytes": 31109084,
+  "sha256": "90e5b362d991c6f922942eca2894ccb3c782538efff2f90228f2d8e80db9234d"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r04_c02.json": {
+  "bytes": 34365,
+  "sha256": "fb5f8840283b0c14c132b8497310747546d9603205b58c1ea7a477980f4f5857"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r04_c02.png": {
+  "bytes": 27799002,
+  "sha256": "7618e9be60880c69b07ff689044f3c8052e5716aa17bd653cadb3f20b430a74b"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r04_c03.json": {
+  "bytes": 30841,
+  "sha256": "f2a34ced7682305b4d7f2e5b567ec071cb65989e2f1bd6b0ed907bbd9c54e334"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r04_c03.png": {
+  "bytes": 29491320,
+  "sha256": "5e39d1b7e9baa40f56461295cf51bca3f3a7c7316cb6ea0d34fbc0a8af95be04"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r04_c04.json": {
+  "bytes": 23478,
+  "sha256": "562a1b336435ea80ea1c29e0dc6ffc57b8df73d3697bf06ea76431f6362570d7"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r04_c04.png": {
+  "bytes": 28008984,
+  "sha256": "d241146e8d414ad39fbf92daf2f8c9f2d126f7aac7cf87ca964309aa8ad06ea1"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r05_c00.json": {
+  "bytes": 985,
+  "sha256": "5efed16b4c1f1dfa1c70b886478c2174bc9832cc1bebbc3292152bab0b95a3b2"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r05_c00.png": {
+  "bytes": 4271983,
+  "sha256": "7f14e91a135ac41c615af36dfe8f1a9906c483d416ac7a071630964b566e360b"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r05_c01.json": {
+  "bytes": 38291,
+  "sha256": "cd3dddc9582bc20857a753b39f3f59fea17a1be2e78cfe67026672ae3d287450"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r05_c01.png": {
+  "bytes": 27344715,
+  "sha256": "ddc9ba6a3f00d9e0320031cbaa4be32cea5274af4b9c98af5676e0c4c0cd65c7"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r05_c02.json": {
+  "bytes": 46994,
+  "sha256": "1763aeb1143ab6436a2117407a22268e2b9d719679178f7e012f7cc69b017c22"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r05_c02.png": {
+  "bytes": 28068051,
+  "sha256": "9b9196322bd3a9a5b11f0570396507926f21181826f15e6e994d5df4c9cb4a28"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r05_c03.json": {
+  "bytes": 10734,
+  "sha256": "31c27a15fa46d4bf3be45dfd87ddff893a28bd9a229c5628ec5680bdbc9406be"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r05_c03.png": {
+  "bytes": 28465586,
+  "sha256": "ba5dc212e9b481a164f42257814bea4d01f440db024d3fcae4649311b1db8f93"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r05_c04.json": {
+  "bytes": 28067,
+  "sha256": "f37627e8a1048fadec0239387a433ffbcfa736ec8a7de338920e0d25b3901daf"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r05_c04.png": {
+  "bytes": 24936993,
+  "sha256": "434ce35771d0795079fe605eb3a6372664c6a6f5e56cb458471ff0c8211d0535"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r06_c01.json": {
+  "bytes": 23620,
+  "sha256": "ead45001596836509e3b945691c65154f86ba8cab53bbe477c4266a78fc40704"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r06_c01.png": {
+  "bytes": 17238030,
+  "sha256": "f8166aa2f0df55b141f8a7a7b7f851b1cadca76f48d21941742d26e318cbf40f"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r06_c02.json": {
+  "bytes": 29902,
+  "sha256": "a32d53b3eda3958e548db8bd5ba6f16e57d6ee3530ecbd12015df8e1eb081dbf"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r06_c02.png": {
+  "bytes": 28277497,
+  "sha256": "250bd1ac9ff0424adce32cdbc4e7bdb8570f9a1c772238284d6e5ba6be78d61a"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r06_c03.json": {
+  "bytes": 29099,
+  "sha256": "1eee3520ab3bd189591d575b2e1494c72c4157076094e626cdc45ffa5cfaaf6d"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r06_c03.png": {
+  "bytes": 26601524,
+  "sha256": "bc3c98bc879fa15fb286273b3ecb0a8dce3f477187fe12f6a3e4106a010afe8f"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r06_c04.json": {
+  "bytes": 18548,
+  "sha256": "0c8690192f2fcc277faaf77db12b3a43b65da426113dcf6c21ebf0a9a5d9e440"
+ },
+ "dataset/all_verified_data/ortho_tiles_153607_verified/images/woodfin_ortho_r06_c04.png": {
+  "bytes": 16765415,
+  "sha256": "20680cc2ff61911d05e7d1ba85cd3fc244c48047c2223d589cedf42f57ef4cae"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r00_c02.json": {
+  "bytes": 1129,
+  "sha256": "dbf2cbdf50e2ad46fe374b1054e389634c7e30070c05166d101c7afc07fe00e1"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r00_c02.png": {
+  "bytes": 6159489,
+  "sha256": "b62592fec49d091dc11dfde5357757df92085d64e819f78d54624a31431e3c79"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r00_c03.png": {
+  "bytes": 14448542,
+  "sha256": "a5ad9c98012ac8e92dee8f92dafd42a7332a6565257c6a857dbc2ed4b9b0035b"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r00_c04.json": {
+  "bytes": 11656,
+  "sha256": "5432bd0061930f80bb2d6df44e14c8cb043c5a303856793d8f6f403c941a684d"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r00_c04.png": {
+  "bytes": 23642679,
+  "sha256": "9ba0d2218505ff4f379e47c3134c590809c33deec0965346583eb48c82473bf7"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r00_c05.json": {
+  "bytes": 13931,
+  "sha256": "69fe598629ed8b753c08602c7c9bdb41a36bfa28eb812637656ba8e47e055c5c"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r00_c05.png": {
+  "bytes": 24830666,
+  "sha256": "188d08a0fd97253a819088145e2d57f53397cc1215102f76e6ab27527f584191"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r00_c06.json": {
+  "bytes": 8684,
+  "sha256": "f4d93181e486252d9fa66de1de4adadab98a233579a307b29986897fa04e34b2"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r00_c06.png": {
+  "bytes": 15850681,
+  "sha256": "b42bd7effeddd1afa7607edef0a3ebfe35563f7da19e50f55945647783bae612"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r00_c07.json": {
+  "bytes": 6681,
+  "sha256": "9abdcf49a05804a2bf106b6c0eb2895e16f52ee232a696d99fd0584f8c8764fd"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r00_c07.png": {
+  "bytes": 9169331,
+  "sha256": "85a7cd6bee8ec732a0a3ad47c58d823c0fa9992d295cce6ea09ed607a499ca1b"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r01_c00.png": {
+  "bytes": 8531395,
+  "sha256": "96e8de3e2b9eecb7eaf7488b9b78fe521ff7ef2d9b945354fe03769414f29878"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r01_c01.png": {
+  "bytes": 15333425,
+  "sha256": "b9d2d58bd75082dde0eb8b4ab858dd907b28fcb7922a8733ac4a2ea5033372a5"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r01_c02.png": {
+  "bytes": 21288854,
+  "sha256": "c542f08c6ff0ed0592cd9189a8c398eb4a40238c5d3509814cb30941fddbef1e"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r01_c03.png": {
+  "bytes": 23949194,
+  "sha256": "4b523ea0270fac15c9ba23fdcf05145c086fdab830d229f893e7909c75d5f940"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r01_c04.json": {
+  "bytes": 32741,
+  "sha256": "2d325c6e39f8adba06e93e9e196c42a8e0695ea891f4475ece8f351860f321d6"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r01_c04.png": {
+  "bytes": 27935875,
+  "sha256": "55c36d4e80529f98f4f0021c48bed674ba96feeeb4dfc38d3083092cc3c41aa4"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r01_c05.json": {
+  "bytes": 23357,
+  "sha256": "2d166d797f2b02a8f6ba426fd3c2dab1c3551fbe65591b91fa7889a9f74034b4"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r01_c05.png": {
+  "bytes": 27310684,
+  "sha256": "b215b64c778f18c68c1b6acf6c2869c3b90a89b57d1aae24ac0c841a74c748a0"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r01_c06.json": {
+  "bytes": 13664,
+  "sha256": "72ab0258f89486869cbcaa27f4900bb8657d7e09725a21b1d0c329b30e72dce0"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r01_c06.png": {
+  "bytes": 24643215,
+  "sha256": "13bb36db04aa7033bc98c4151e608b8923cfeef61717da0f3812badb053c7e7d"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r01_c07.json": {
+  "bytes": 6702,
+  "sha256": "1dc141729461d2a8f04f3c8b28ca1a0b40d9b863831bbcc505ed7afde3f80d8a"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r01_c07.png": {
+  "bytes": 18051435,
+  "sha256": "e905e6a3e98931ca764ef981262c6c19bdabfdfeb57127458f7366a0404c5c7a"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c00.png": {
+  "bytes": 23319998,
+  "sha256": "fa3b3e9e2a31e5e38300d849eb505f3dcb19f90a964a12c2fb9e3804b921bda5"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c01.png": {
+  "bytes": 25410266,
+  "sha256": "adc975178fff17d2826fe6c41146fe0bf8b98038c24e06d2d6579d719e8f9794"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c02.json": {
+  "bytes": 9754,
+  "sha256": "c8abf3283c16b3a1a03df2009d214d1a848cbbfe65a12414f30004a28b7f6db6"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c02.png": {
+  "bytes": 27030904,
+  "sha256": "20a2aa53b16775a50bed91c9c9c8cc3f33ca31fc5e443144453eda88196977db"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c03.json": {
+  "bytes": 1678,
+  "sha256": "5aab2a340b99d96fb0423070525ad3ba4e75202c1ff221017381df831bb4e8bc"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c03.png": {
+  "bytes": 27002309,
+  "sha256": "0e8642bb45b751f758a2156989a3b433162fdaecc0269ad0fc28ff080eadcb20"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c04.json": {
+  "bytes": 14836,
+  "sha256": "f35259a4f069c6e77d3f8bb5d3222edd9b8988593088a1065fc08d79bc503d94"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c04.png": {
+  "bytes": 28528234,
+  "sha256": "a1157c454bbac70ecb76ce9487650f3ba1dc6100969b409a5561338e9bb5ce0c"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c05.json": {
+  "bytes": 33399,
+  "sha256": "9fadecdd186f15508585214de53846c81784d09e83c54cd30a6369a9e05a0700"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c05.png": {
+  "bytes": 26869585,
+  "sha256": "017255ea9e3dad6d30c1067ebb15a362a133d72ee870daafccfb0524106f23fb"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c06.json": {
+  "bytes": 10212,
+  "sha256": "85bc99e9cb1948d9b8a5427c9619ffc98e5c975f64fc1f0a0c74fd3969df9963"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c06.png": {
+  "bytes": 26389399,
+  "sha256": "232f8882824bb0d4bad9d2a5f82c0acc3c46fcb059195cb37537b81338a91488"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c07.json": {
+  "bytes": 12274,
+  "sha256": "c93c100328d0a357c9f08b7ab2e6aa2acd2df73361092ada7460813d33959355"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r02_c07.png": {
+  "bytes": 25656677,
+  "sha256": "4008e997bb2d8a23d97ab924b883a063efe1020167b5b8dc95d18ab57de74764"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c00.png": {
+  "bytes": 9287202,
+  "sha256": "1527d13dd6ec0f16aa79c36fa1d1ae711731f8c081d79c3b9435f6238f1fadbf"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c01.png": {
+  "bytes": 22311254,
+  "sha256": "56515cd971cd789fc9e355a7233e1b81a19a16cf489e2242d40d9937a04f3d1c"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c02.png": {
+  "bytes": 26925809,
+  "sha256": "d3a167d8c07eb3ebd83d5327aaa13d70c1d997212f4121f67833405451048dd6"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c03.json": {
+  "bytes": 5202,
+  "sha256": "6214fa9cb6ecf6b2aa746db9d8bd05ff5e52a4db4ebb8b9d52a6e6aebb54bf6f"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c03.png": {
+  "bytes": 26529291,
+  "sha256": "ccc51f268351251851ec67910048a7c13c82afc64dfe1d0fb913e944731ac6e2"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c04.json": {
+  "bytes": 1689,
+  "sha256": "dfe12e94a8520b0d0bc7f7dddca8941c4e0b4790a57fa1bd21a22cbb2c8c0263"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c04.png": {
+  "bytes": 28107881,
+  "sha256": "532c8e4aef42c32c79460203b6dadf0d1023960bc81d8ecc9fd90e2f39671f45"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c05.json": {
+  "bytes": 10711,
+  "sha256": "43d8eba7cc79049c17446a16cc1bc5a5fa9fc830e13e46dc835cf3233e34b61d"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c05.png": {
+  "bytes": 27366187,
+  "sha256": "6890c0f0be804caf3a88a5622f658c484346a1cb3eab5a40820eadf962a3e8fa"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c06.json": {
+  "bytes": 9717,
+  "sha256": "c1ee56110e710f905298407b199910fa67308ed2a739d5aebbfcc8e477a5479d"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c06.png": {
+  "bytes": 21563427,
+  "sha256": "b7ebe1d5ab33bbe4453b992e478a4d7db7fc4477870007cd865c3109ad5a05ca"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c07.json": {
+  "bytes": 7723,
+  "sha256": "b5def1d78c9cf04b7c07d73ed084b2be7ab1d5b006f0374155106b7eb9ffa7a2"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r03_c07.png": {
+  "bytes": 16015965,
+  "sha256": "1fe1d07b76cfdb05fff63060f47926f46b8dbd70dbd660257f02f1bcf4d6ab5b"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r04_c01.png": {
+  "bytes": 3642554,
+  "sha256": "f122f4334f4822574558cb3c9e74c05c5c4a1156fba0fd035f83e1bf32858230"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r04_c02.json": {
+  "bytes": 671,
+  "sha256": "803a66a9a07895d30638e2202797182578916e0ff95c4b967d51614dae9aaa8f"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r04_c02.png": {
+  "bytes": 10407517,
+  "sha256": "c84e4e41e17c1c7adbb160a18dcf871e5c22c16610414f9939fc110e411cc6c2"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r04_c03.json": {
+  "bytes": 2171,
+  "sha256": "6144b779992b64334787c7508a864cad693eefe161c2bf902bbc8f2aaf478920"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r04_c03.png": {
+  "bytes": 19647159,
+  "sha256": "ea1bb7fab755f6ed7a25ce53fb43bd7a5d9b004a98b606caa60bc9a033c82d1a"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r04_c04.json": {
+  "bytes": 1674,
+  "sha256": "18966d0d8c2b8f104a3658c672f0dba35331f75adb748a5211006deaf532084a"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r04_c04.png": {
+  "bytes": 25220869,
+  "sha256": "b4b33bfba64db3de007b756f3f3c34f02abd6fc1f45f169bd2377e78c285d82d"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r04_c05.png": {
+  "bytes": 21232892,
+  "sha256": "989a46043081440705184a030db476536bfa54c635499b280f00217dde5d0748"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r04_c06.png": {
+  "bytes": 9935487,
+  "sha256": "17ca21cc235903c7c938c0cb1bcdce15bc9f3d1fce0a0e71c96aa9b34d091fbb"
+ },
+ "dataset/all_verified_data/ortho_tiles_4096_labelled/images/woodfin_ortho_r04_c07.png": {
+  "bytes": 4920022,
+  "sha256": "bde75eb7e863b0dd8a105e10c46676a1e7e8ad0983ed1b1b901faa915726c1bd"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5601.json": {
+  "bytes": 3166,
+  "sha256": "167034a444b1796e2dd071cec53a736eb03cba1989427d3a0d108e5363f64124"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5601.png": {
+  "bytes": 2073431,
+  "sha256": "bacf144012ab718c3431ba54a9039aee9f757ef5f38868fbf6fc944da06ddac2"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5602.json": {
+  "bytes": 6191,
+  "sha256": "e03078439935553cd6a88a6b393bc563f5d91edd95ed1c7f0acbcc9ed633ea9a"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5602.png": {
+  "bytes": 2200066,
+  "sha256": "d73577c8e4a9cdbdb89d8393f14dd8411b8f57200af87c95241ae33bdc54229d"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5606.json": {
+  "bytes": 3192,
+  "sha256": "5c1a316fbdfcb2399edd6954d5301950ab9fb769a48a608a30edc79e73ef7c26"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5606.png": {
+  "bytes": 2081353,
+  "sha256": "d2001621964ef4136b03d4ad9c6a05a39898632b7942ff548444ae6c2d40d53b"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5607.json": {
+  "bytes": 664,
+  "sha256": "86aa1169f5f7b30503e667660b03f6353d312a999a5c4bbb592f51593754eae9"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5607.png": {
+  "bytes": 2058465,
+  "sha256": "60ffd3df1d8e87d6b839f62c16281407bcd3d10e6d54ff0227b506f4b33a1420"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5610.json": {
+  "bytes": 1647,
+  "sha256": "dbb204f4ffede6c0c105239c68a0a681d94da189115c595381f30793019cac1f"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5610.png": {
+  "bytes": 2004165,
+  "sha256": "128d600077ab508a8b03d47e3fde7b29a2fb600f07ee1b5495a911dced42ebca"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5618.json": {
+  "bytes": 1660,
+  "sha256": "af95f1cd640c2be643f58031800ca032defc4446ef674e39c841a7cc922878a3"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5618.png": {
+  "bytes": 2097407,
+  "sha256": "86d913f8ee20b769866ad54d32a9de16dc5174e34a11d17bfd566374661c6e28"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5619.json": {
+  "bytes": 664,
+  "sha256": "e8be47d8cd5570089306a4b91e8359b735d6e88e09a2be93bb442cc0742b81c7"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5619.png": {
+  "bytes": 2120041,
+  "sha256": "2746030b0c4ce50b55d982f02643555fa44df29e34c6180d89a75b3cd4ae3a05"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5620.json": {
+  "bytes": 2144,
+  "sha256": "c73ba01484374e7181dc93801ac006d93f65637c1a5f94e4d7f8e9c5c7a0212e"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5620.png": {
+  "bytes": 2043045,
+  "sha256": "b9ff6b53494f93a005b2ca7b25e737061dbee32854c39c8f21c5a839908e6af1"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5621.json": {
+  "bytes": 663,
+  "sha256": "06bc5b8da64971e766ace04d6e630c5785cce7dfd29a32b946c75c3c2b017c19"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5621.png": {
+  "bytes": 1906678,
+  "sha256": "04c9a79c1a9befe1f32a6f0e6993e937f7b1e9f98cf949794998819fb52ecf56"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5623.json": {
+  "bytes": 5167,
+  "sha256": "50e47877e4a964690e2d413209bebbb8f5165f82a86515895f9ccf8eba8b3360"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5623.png": {
+  "bytes": 1919200,
+  "sha256": "a32580487ceb6c97c0421a22a173d7eaab88e5eb22e40105788ab6e66efcffb8"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5626.json": {
+  "bytes": 662,
+  "sha256": "c2f217b9e65fc6c77d2b1385adba7d8c074a1d10b458cf377b173ae5e53a7377"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5626.png": {
+  "bytes": 1934554,
+  "sha256": "4f0da272b63afd01cdc8920f9c237255819172b7938e2936be8666b54d51cef3"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5627.json": {
+  "bytes": 2666,
+  "sha256": "a90dd74ce7854fc5ca3ab43799c4a625d6bceec78ec28849d4e737eade91642d"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5627.png": {
+  "bytes": 2066870,
+  "sha256": "128f5f20aad3f676062e1651a7e668b159e0abd52b0613c18f34302831b9702b"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5632.json": {
+  "bytes": 665,
+  "sha256": "15935ddb1a7463ea3d9428eed006d93ba49c4bea4e41d83bb8bbfb4a62ead8fe"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5632.png": {
+  "bytes": 1823078,
+  "sha256": "1621f561e4b5d0f5abe0b7f12276fde7574c8d13c78475b39fb7a3a8fd6f9e71"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5633.json": {
+  "bytes": 2163,
+  "sha256": "102414a57a5f4c490e8115ad7f9f6f813e2a974c9413d056b9829109ca56ea4c"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5633.png": {
+  "bytes": 2083140,
+  "sha256": "dd8a23e2ca39b5a7d6917bed071b4bbde7948cf099f89efe871aa908834857dd"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5641.json": {
+  "bytes": 14161,
+  "sha256": "fa0ab9e16c7dffaf303914891ac34471d940d894dbee48ba3cd59efce50e849a"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5641.png": {
+  "bytes": 2051691,
+  "sha256": "84d64cfb6c882383ced1673ef307817d9af1e84886f934d64a5d6413816ba61a"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5645.json": {
+  "bytes": 15684,
+  "sha256": "18c29abed605767086e9e56ca6fdd27c7fe80b654b6d531f091470c7de0953e6"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5645.png": {
+  "bytes": 1970246,
+  "sha256": "f7195d2e78237435880bb52e54c6b71fdeadb4a4f0549a69ac03a307a515dba8"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5646.json": {
+  "bytes": 3676,
+  "sha256": "eca7abbe7216b3897ab22e25ed59594bf4f768a883952d226c4cf7cd7a54ace1"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5646.png": {
+  "bytes": 2004799,
+  "sha256": "913d1f8b6057d7b598b477ce8e5e8d0552ab257a39d796590e9518ee95f4e6db"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5653.json": {
+  "bytes": 1157,
+  "sha256": "6479ac9d3d1af9c91bcfd402e9b23d55645ee8cfe324fcdbee0dc655994d73bd"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5653.png": {
+  "bytes": 2070986,
+  "sha256": "292fa45d1ddb165e2ad9c8e0fb1159ce0ca9aa4cec0f4eb0c7768e925bdcd01b"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5654.json": {
+  "bytes": 3159,
+  "sha256": "cabae5cb6a6bded47b2f14e4790924f0a040aad795294a538b24ce2f2739b8de"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5654.png": {
+  "bytes": 2098510,
+  "sha256": "f45fcd1e32c64ec4b000287b21fc76cfe4b65e8c9557135e4892453b7de68e87"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5655.json": {
+  "bytes": 1168,
+  "sha256": "857a9e4db617fc2803375b0f435628c5a203a15d9a072d327d3f3ef65110a763"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5655.png": {
+  "bytes": 2062403,
+  "sha256": "0b2fd4fd211814e6297572a58a902b224b62a5a19a03db8aaf1c01ac5ba69ff4"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5658.json": {
+  "bytes": 1645,
+  "sha256": "4f0f7759173b55bd76cb6f98cf8775f0a476bf7338b9583fc48761eed20b96cc"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5658.png": {
+  "bytes": 2159783,
+  "sha256": "94efe07ed8636f328e16574427231b9a8a5bd97359acefa6650dc35ca72fd07d"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5659.json": {
+  "bytes": 4176,
+  "sha256": "59b06a7059009bd6d51cfece7e13097d85217250f64495d00904ea1f793f1494"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5659.png": {
+  "bytes": 2034633,
+  "sha256": "4ba137d02ade99ce905f5160da583274d8db327f1f6c169f21c68bf6390827ed"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5664.json": {
+  "bytes": 6685,
+  "sha256": "005ea6a65696e564ff27a571b5bbc271df523b65c0d4375e3d44e033736fccef"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5664.png": {
+  "bytes": 2035123,
+  "sha256": "b0b2a114409af300d546a5e29c3aeb7df7ae1d88f1cd20b9d5f137460f17fad3"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5665.json": {
+  "bytes": 4166,
+  "sha256": "233b4ff47b9885346ea2d3064e1e34751f7925320983238b38092c34b17fb898"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5665.png": {
+  "bytes": 1974394,
+  "sha256": "82ab6a0964065c452095aa85b4fb554fcdc7c4330c234c8b9c9360a3a34855e1"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5666.json": {
+  "bytes": 1657,
+  "sha256": "9767e2d737cae2904b89ef694f0cc24633c38b53f2b0d300628420baa4e376c9"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5666.png": {
+  "bytes": 2084334,
+  "sha256": "e712c032bf4ae3a1b54a81b370cd387075e6acb52384dbef2b5b02ce0111c93d"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5671.json": {
+  "bytes": 1158,
+  "sha256": "50f76c6e760d883c0aec6c9dd3443f4b9590f20889aba93dc7b992b89a195e88"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5671.png": {
+  "bytes": 2058246,
+  "sha256": "d91b583c766be68e3deae18050db7c3a26d27792b4dcdf0b4eea7eabfffe8b44"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5674.json": {
+  "bytes": 158,
+  "sha256": "1b54f6f4312b7201e751cdcdaa6127a71b69a245823a54cfa41a88471d27c1e6"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5674.png": {
+  "bytes": 1921094,
+  "sha256": "4c7ecfad0df76560fa3984ff386cde26e238896053d402d142191f8f70b278e0"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5680.json": {
+  "bytes": 652,
+  "sha256": "50c23b7352ff4304054acc218c4b65517c79749b1faca4c5fa9d78f3352e91f3"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5680.png": {
+  "bytes": 2033495,
+  "sha256": "38d308a51ff8df53c5dc32d6c2d89f631ef9c8416b684b49d14b2ef6581f0103"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5682.json": {
+  "bytes": 3675,
+  "sha256": "dbfe1b1f4de98e62e83b656c58a59cd58058fbd1f3b11bfc8dd391e21d0e6a11"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5682.png": {
+  "bytes": 2054830,
+  "sha256": "467bcc8936200c0983f20bdfb0f659b9535fc7f808975ad4c6d04ff2c5c695bf"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5689.json": {
+  "bytes": 3182,
+  "sha256": "739471eddff1b45cd891e32bffbce96605b97b36aa446e144bef2a5ab19252c6"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5689.png": {
+  "bytes": 1998562,
+  "sha256": "dfaa80715df573c831b1314d714266f37cbb721e54b494a803667bf0229c76b4"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5691.json": {
+  "bytes": 1169,
+  "sha256": "5e583e767b9a5f1aebf7a34983d0edf895e9cee19cf27d2ec9821bb6d17aef96"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5691.png": {
+  "bytes": 2084941,
+  "sha256": "a3b63c6ca460c135997d0457d72e5b477f4d373263a3462f7ba714b7932cec81"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5692.json": {
+  "bytes": 2669,
+  "sha256": "091b77a8e27f4a8f85805cb48b33c596a0fcd9b70cbe1ab0de5b6df764606a52"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5692.png": {
+  "bytes": 1942380,
+  "sha256": "150d01b1fd548fe7d387cce37a97d331ecba0f89f170ca09de12d021a4b8974b"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5696.json": {
+  "bytes": 2785,
+  "sha256": "9f2b9a6043a6b3117cce20d4c0208c549c718dc66eaa6892e6c21a81ffc50857"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5696.png": {
+  "bytes": 1870431,
+  "sha256": "408b875037c5775e0aaba95339b9328c28867e29b4cab09d3f496be62f710631"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5699.json": {
+  "bytes": 1668,
+  "sha256": "ad42c44f71570c5ace738fda297f868ca23a770a133e836c1862449c31e6cddd"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5699.png": {
+  "bytes": 1964122,
+  "sha256": "7e400d0fb3e36ea6efdaabdb9db3de2bcc28d54d210e3000e9ca5978b0c04699"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5700.json": {
+  "bytes": 4163,
+  "sha256": "190184c76c6921ac2bccbf5737d66075c61fdc7d2afb37df02ac52eb887e8aae"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5700.png": {
+  "bytes": 2113908,
+  "sha256": "a9912fa77e93f82e2a901c8412371004b3d60602a795dadc9e00d83d41b61c39"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5702.json": {
+  "bytes": 661,
+  "sha256": "702c865715d3302f1320b0aad4341d8e95326ec06304314decf63cddc34f28a7"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5702.png": {
+  "bytes": 2278721,
+  "sha256": "837d0228ca2a9a5f89fa9bafffebecbd089b6d0f3c5ef334e3f3719363f26e20"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5706.json": {
+  "bytes": 1664,
+  "sha256": "dda5cc91d9063d50e772e29ba6870cb1c5c6e601b1f6cd2b55faa7a9b25a129e"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5706.png": {
+  "bytes": 2138821,
+  "sha256": "1f343862575208c46ce5f18377595caba24e595b12205dd8241f44135e7af404"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5710.json": {
+  "bytes": 1670,
+  "sha256": "fb33d8f4991e06ccbd3fd91c7165deae007960bbb4355a4e98c65f9594d56d52"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5710.png": {
+  "bytes": 2026800,
+  "sha256": "68ed20d89e3bd116d13501e4c7634452434a51ff0512c9a00cec3d74bda760aa"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5729.json": {
+  "bytes": 1164,
+  "sha256": "16f051fef324f3d0113c0a44e6db505c04b561a7f3c7849f6a5e6d57629c662d"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5729.png": {
+  "bytes": 2028641,
+  "sha256": "c6723c90268e046babeb10cb9af47756a278b11a3f36f853c6747fec283e4e0d"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5737.json": {
+  "bytes": 1659,
+  "sha256": "f2fff28642db0899cfd2bb64913f52e2ba54796b57e642c997ef34d112e757c6"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5737.png": {
+  "bytes": 1876880,
+  "sha256": "37405ad4e9190ed229dc91fdc5a76ab8d7dd8c6abaec8ee4c3857c032f71d0bc"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5738.json": {
+  "bytes": 2147,
+  "sha256": "9390ea9d38f430c1ca40dd495bea40ed174c2d50ee6491e4ffae2d055e6ce37f"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5738.png": {
+  "bytes": 2080536,
+  "sha256": "96370240d1702fd49e9e8225ab5c6f98cee63cc00132fcdf290a210ca5a3b375"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5745.json": {
+  "bytes": 3119,
+  "sha256": "65892b57ddeea2165c9dc23b80554800621fe95d6a16ee9e13eb061bf2ac8dce"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5745.png": {
+  "bytes": 2175647,
+  "sha256": "54afb079f25fedcfa2438e73671671afd11a4970fe237ea904bdc8e3c4b90881"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5746.json": {
+  "bytes": 2148,
+  "sha256": "af99341cffb955a93afa03158a15eb4e3d34cc2c07ff47f446fb69721da00070"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5746.png": {
+  "bytes": 2080560,
+  "sha256": "e294b30bd2575d345c1d14a8cd6e1d532d7924ce8f95c93bc87025db330b6464"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5748.json": {
+  "bytes": 664,
+  "sha256": "6238f1b901e9c8507f0c81dfc82d59cd93498229652f9903eee8e4c036eb5daf"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5748.png": {
+  "bytes": 2062872,
+  "sha256": "b049b7bc755e287b9a275d140d413de7855e39ce2c24548a9c541496c0739af9"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5795.json": {
+  "bytes": 1661,
+  "sha256": "6a2d2b2d3964f7cde5d030bb9d8fef7f850349a3b378237acefd1d60e51dfa92"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/deadtrees_5795.png": {
+  "bytes": 931421,
+  "sha256": "6ddda5dbb95877227838996e2d60aa393dc5439870615f813b77da75cafef92a"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_108.json": {
+  "bytes": 2680,
+  "sha256": "196e9b37f011dcfcbe0520b8336d977d5d67604384d1c538bd407d5ad14144be"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_108.png": {
+  "bytes": 1211715,
+  "sha256": "0f34ae1b3c89e0354c27cf706b5a080d04b43d38d1f30904fb6725bf76c44231"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_12.json": {
+  "bytes": 3985,
+  "sha256": "a838a36de6b063619cd415ff8c7ac1e7577b1cea0d719ad2654aff5f2f37ec86"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_12.png": {
+  "bytes": 1077974,
+  "sha256": "b7e7e7ed1ecae4d21c560cb63523ead1c9c9922de0f49e0cc8db7fc71e5df960"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_13.json": {
+  "bytes": 658,
+  "sha256": "9949a4158e48ad3adef766faafdd8d4434affc49acb486d5b665d3292a47d962"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_13.png": {
+  "bytes": 1171866,
+  "sha256": "8ddecefe988dad5b7cbaa7347cfeaa20960dfa3c0381f3b9fcd56eba764695e9"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_14.json": {
+  "bytes": 10059,
+  "sha256": "1f7dc03597f913f63c33241bf9d75df09c2421a7a986c19bfdd8d76f2501eb84"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_14.png": {
+  "bytes": 1410362,
+  "sha256": "585bf6fa63520c7777df28cb5a218dd734e44159df20bc506fb9d4df883e10f3"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1470.json": {
+  "bytes": 2670,
+  "sha256": "f232341c8c2ab99aa06bdd001f3baf937c1c9ea0b55d77a6e984e8d5e79a2b3b"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1470.png": {
+  "bytes": 1137044,
+  "sha256": "a054676d7da5499b78d268e7164af6e34defae85d75e6500b2b1c7208ee9086e"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1471.json": {
+  "bytes": 156,
+  "sha256": "b083b1c86b2ff68827a1fb69284a8e61041af64a8e07466f64c235f26492d968"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1471.png": {
+  "bytes": 1127866,
+  "sha256": "540fd67d7e8139442ffd824e02945cd3dc4dbb4e4eb3c6129d486d6c18849be8"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1472.json": {
+  "bytes": 1589,
+  "sha256": "356a8ba44bbcdd5467f6454872ff1206fd209380449814b1908380c62b1b15be"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1472.png": {
+  "bytes": 1172660,
+  "sha256": "f11b7efabaa01fc9cb25c34fb9b47dc5e7fbbf603a5e33646e9159d0abf31301"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1473.json": {
+  "bytes": 5694,
+  "sha256": "fe1ebb1aeeea184f764dc88b26ad7b37752d786a3821ba711f2cdf44ec20baa9"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1473.png": {
+  "bytes": 1179225,
+  "sha256": "a945061fd01a07a4612a0a0f1152430c4406aba8e47607d21a7dc0917a70f5a8"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1474.json": {
+  "bytes": 4144,
+  "sha256": "b56d1075ffdfc9af365dc53116b1ec66514fe78602cb05c8c92e1bc7348da83d"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1474.png": {
+  "bytes": 1239480,
+  "sha256": "e40c72f4436105783ff682ba0891dced96c6984ff1d2fdf86d7d62b4676c9f4a"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1475.json": {
+  "bytes": 6063,
+  "sha256": "56ba448ca2d9bb6991a8e50d00eb9a6d17d15a86c8d1a80dc27081abd7307cd4"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1475.png": {
+  "bytes": 1253324,
+  "sha256": "849e9d09e1fc82a8f74c29e0f8be6a50d720084f0220774a933fcc44031da762"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1476.json": {
+  "bytes": 7507,
+  "sha256": "56cf86ecb06218ffca5e320e1373992edb668c8b91675f2f70fdd93e7e647ac9"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1476.png": {
+  "bytes": 1379694,
+  "sha256": "94de5c2b414c776ff2090d104f33f01a93a61bc411d9775c24d156fc99c36176"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1477.json": {
+  "bytes": 1166,
+  "sha256": "bf5fda9f735f742a1d53abac4e4eae9aacf20d7a2bd90116c4ee6fac9642c89a"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1477.png": {
+  "bytes": 1382533,
+  "sha256": "7ca0edd54e220b000f671b6ebbe88aff344a6dd02ba88fb044a3b29c800a0e8c"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1478.json": {
+  "bytes": 5175,
+  "sha256": "b63b52124e7c2f4023ebcc1b474a36a5b73481ea0faca0319735b1fcc43924fd"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1478.png": {
+  "bytes": 1419067,
+  "sha256": "560dc3a0818655d89358110db30e6b46938d473f9134f23f5adecbdbc11eeac7"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1479.json": {
+  "bytes": 4161,
+  "sha256": "5702f31c3eb9fad230a42644fc9176a18fe0f4d27b6c048656ea609a282c2549"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1479.png": {
+  "bytes": 1445325,
+  "sha256": "e29402ec2fd51c57c286936a1674546638e1258ce297a14c24c718484dd9e057"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1480.json": {
+  "bytes": 5643,
+  "sha256": "e92f003de54d9b81066cc04b47a10a2043262ed0d4052e750dd1519d95c7f098"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1480.png": {
+  "bytes": 1411977,
+  "sha256": "bebd0d4c81b63c80a1bc5198bf611b58b132ae61ce613ff76eeafceda3e4b123"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1481.json": {
+  "bytes": 2142,
+  "sha256": "6f933674cf8932647dbb53177c1d8fcb4d38a70a507c8741940239bf73a1c8ac"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1481.png": {
+  "bytes": 1424521,
+  "sha256": "d0be3ffb96c302ed0a65ef6f619e06a445f5e7ba8f1c06fa6a27aeb5e33864d5"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1482.json": {
+  "bytes": 1145,
+  "sha256": "909da139679c417144b8001793955ec008db091f4e76daaf3aee61577f4d56cf"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1482.png": {
+  "bytes": 1428118,
+  "sha256": "20630a5b6065ce724f16172941e08b00de352cfac2ca66536ce77a5085e27834"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_15.json": {
+  "bytes": 10231,
+  "sha256": "79209f112766fe5c8e741c8c83bb4acd1e8ea6aaaaf35ad4d4afa98d316609a7"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_15.png": {
+  "bytes": 1379146,
+  "sha256": "fae1c22b2914bfa5120d0ccc3c87931adcb741d06b9d9a51321fde5428ba666b"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1503.json": {
+  "bytes": 8179,
+  "sha256": "cbd2ea66e6fe6bb7f4e73f22bf9fa02384e758392e961a1ccd40cdc69b80cad7"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1503.png": {
+  "bytes": 1313927,
+  "sha256": "78dcfc74b042d0b8c4bb058ab960aa6307cd72c62b64afd90598d04d9a28c158"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1504.json": {
+  "bytes": 6188,
+  "sha256": "814750067d8cdf02a1a2d1e7e344d2e998d86dccf07cf36e9fd1a6c81fcc5004"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_1504.png": {
+  "bytes": 1453009,
+  "sha256": "82d72d7d315fee381997c19eb32cc8dc1fcbb076b0cf564c0f32ae36de15748b"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_16.json": {
+  "bytes": 8435,
+  "sha256": "3ed9cb55b09d077e6c6e5ecc921e8375695e326494b769ddaf9311fee002bf66"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_16.png": {
+  "bytes": 1327840,
+  "sha256": "3410d9887c59a602b0b7c2b7d950ad73760d896c43a6e1d4694feac84780ccfc"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_168.json": {
+  "bytes": 3168,
+  "sha256": "27f055eb37e7198e7e370966025bc09b01c16830b79219b24ce9034d28cc592a"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_168.png": {
+  "bytes": 1218975,
+  "sha256": "20d45ec2f7eb878d663feff73ebae013a90426cae1c06a4984351dab8aa4ccf2"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_169.json": {
+  "bytes": 4180,
+  "sha256": "05bd0c0626102513661ea6e42a382c26c012f6c7a2931ae085935588f49f54ba"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_169.png": {
+  "bytes": 1246534,
+  "sha256": "02f17ddd725939ddc0e7300103224de7036933189af13ed833d128e507d70830"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_17.json": {
+  "bytes": 9007,
+  "sha256": "2fad55cc747a9e8eb516031d952fab8c47b1192f7362f6c64672dbe22518bacf"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_17.png": {
+  "bytes": 1361040,
+  "sha256": "1ab7bd715b0d1b6d841c14b51baacba35ffa719c17caaba0d82481ab1fb9df7c"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_170.json": {
+  "bytes": 5712,
+  "sha256": "1679ea5cdcddbfd5251f2bb845ea2e394f89b55cd0475a1e19256a7d36217e16"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_170.png": {
+  "bytes": 1317170,
+  "sha256": "cf4dc102042891b8af65ba4eba302daccc076153979ceb64d47e94998bd8c8fb"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_18.json": {
+  "bytes": 6992,
+  "sha256": "b40fcc14f4180bca3ca9c4b26d4522485ca7dae3be17cef3ebaaf2cf027994d6"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_18.png": {
+  "bytes": 1169053,
+  "sha256": "cac0d20a5965f880a080a09e16a947aef78c70dcf2e773f8428845b7c7abb28c"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_19.json": {
+  "bytes": 5505,
+  "sha256": "06e362b90652a087816629616368119ab11c6257f5f091e421b29a45a8a7c2e3"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_19.png": {
+  "bytes": 1140297,
+  "sha256": "a9ec59297a2900aa9cc61a08b6a88ef5f353076e25b8f2013adeb906e489134e"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_20.json": {
+  "bytes": 4684,
+  "sha256": "d7ff7f4255a4c73ef5201e6b4e1f90436a73cb1de1ba16aeb3f2c064a9945e2a"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_20.png": {
+  "bytes": 1129102,
+  "sha256": "716002ef5ac770e24f0e0a4c86075ad8fa3daa563ce1a2790b799771ff28a702"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_209.json": {
+  "bytes": 8701,
+  "sha256": "f9eaf9eb9d9f0c556b35ae1657d9f30e8f8bafaaa591263fc1ae7ace37a3c432"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_209.png": {
+  "bytes": 1322727,
+  "sha256": "c46f4bb59ef4b1849bc11d976344fcb5e52dc33447226326c4d72397815ec5b5"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_21.json": {
+  "bytes": 2161,
+  "sha256": "12f25e68deb03d95c1f6ede2a4c652d2741e8b57bb3c4e777e2279628a6ba9a1"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_21.png": {
+  "bytes": 1204361,
+  "sha256": "c48651018eb3531ab37fce462d71254b6246e7be13fb1d622a2500b94f58ab3e"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_210.json": {
+  "bytes": 11918,
+  "sha256": "059654167b59ec1622e1007e4ebd96739c389552c455c13ed24e9e7f0181b492"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_210.png": {
+  "bytes": 1275728,
+  "sha256": "e62210d47b7d339dbe960ea5d9c8c89cfa7fa626813d4de8527436f38eea4adb"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_211.json": {
+  "bytes": 6655,
+  "sha256": "74302e7c273bd2f7e7963f3a3643b10c3bebe282f49b02f5019c0a6fba7b6495"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_211.png": {
+  "bytes": 1348644,
+  "sha256": "29a32aedf60bd2ef1062fb5b42b7166d8cbfb31efe2cb728728aa28a520b680d"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_212.json": {
+  "bytes": 2652,
+  "sha256": "932514d2dc79b95502ccf1a57507ac65f376821297c200406f2b70d4825f8fe6"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_212.png": {
+  "bytes": 1336463,
+  "sha256": "03ac0ac5bee53b6202f2c90278c27d4e828117a1aac6d44b24373fcb55d91e1d"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_213.json": {
+  "bytes": 5150,
+  "sha256": "b542b9b47dc70aad0e2bea3517117c80c358d46fc9257048607e532dcea7bb22"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_213.png": {
+  "bytes": 1368611,
+  "sha256": "9962fee385b7af84c3da0f70104bce44652b73f76e61fd7a2b12e9323f8fb703"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_214.json": {
+  "bytes": 5148,
+  "sha256": "deebd316134e6846f6a5ddfd77e892229f937c07e419f41ae29f823481cced8d"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_214.png": {
+  "bytes": 1342916,
+  "sha256": "b03ce91a9b2f3ed1ae8711bd9bb21364e5c95eef18df6f2155d7ade334e1cbfc"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_22.json": {
+  "bytes": 660,
+  "sha256": "6d3dd6987a01cb6858cf2222e712bf1a1adc94df388673f772636afce441a1af"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_22.png": {
+  "bytes": 1157142,
+  "sha256": "ebb1a06a3de3b0e2a9c7dc70d4a3b7c0cb8908485456239170c87e53f41d2033"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_23.json": {
+  "bytes": 154,
+  "sha256": "2c34bca5d6a035942ac1cefec3c1b918112ecd3fc6073b0216bfa2aa49dbf50d"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_23.png": {
+  "bytes": 1120633,
+  "sha256": "c82221a8c6c271789436b2407efc7a349009228eafc808575bea81edebdafa7b"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_24.json": {
+  "bytes": 632,
+  "sha256": "2c5e4ec4787fd1207702f40a6630a4773ee78be0910d7124b999e641e34f1ab3"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_24.png": {
+  "bytes": 1124467,
+  "sha256": "9d5a47cb54e002475ff05d6cb239942149b31d20d4d142e5438bb95deb385a3b"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_25.json": {
+  "bytes": 154,
+  "sha256": "2b898644293a74fca4c18c99351515a4400db73697dbca7dc90eabc2af07fe02"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_25.png": {
+  "bytes": 1150333,
+  "sha256": "9dfba9179ff1fe8d2013dbb3e6e6e7b6e8a47b20b8918039fd40bc79813898bb"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_26.json": {
+  "bytes": 154,
+  "sha256": "43ea9f9124cf42161cb1b98ed37c9e01c1a41687ec33b42998108cdf0b29e0df"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_26.png": {
+  "bytes": 1132770,
+  "sha256": "1a7bb40b96a685d1e4739fa5cf913664277a6fde053c8967e1fe4c363303b0e7"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_27.json": {
+  "bytes": 154,
+  "sha256": "819ac72f00501576334fb8327cb2223aaa2229c6d192e635c3df025fdaae5a97"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_27.png": {
+  "bytes": 1134763,
+  "sha256": "35cf95fe7e196e09ce93ef67d411c67dac9a8f0e16c2c049e39049410ca13eb1"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_28.json": {
+  "bytes": 1162,
+  "sha256": "5ec07a831a663106bc4f0d04fbe94007b05f8527f118923fe893b061b7732d7c"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_28.png": {
+  "bytes": 1170856,
+  "sha256": "1e8958d84fb2d3b9905c48e531f0c7075a60ac6f58a299f17482edb0267bef6c"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_29.json": {
+  "bytes": 154,
+  "sha256": "cb40de828fb70c185b8d4f347a506c4705e06650445902c7ac24bd6bd55b85fb"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_29.png": {
+  "bytes": 1213261,
+  "sha256": "c72292cda43223ebf43a623a09489ef8dd22e34b6fefe7c9afb2e56402cebe48"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_30.json": {
+  "bytes": 154,
+  "sha256": "d84b78da91057d3cc9bb4d4d73f1a3782682e997a129ce05b243a2d74a45a330"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_30.png": {
+  "bytes": 1185663,
+  "sha256": "eb455568ec1ce6df54b4a354d440c9b9fe652f621b7a1f4e39b43f0fa85eca8b"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_31.json": {
+  "bytes": 1141,
+  "sha256": "65a42b09b18f0d445d687e0684a4786043d134618f9c464d17bb662bce804ab2"
+ },
+ "dataset/all_verified_data/train_verified_deadtree/train/woodfin_31.png": {
+  "bytes": 1219835,
+  "sha256": "9956dfe05cec2359fddc364a66126dc09c832a33e82d79f7fe919219eacd4429"
+ },
+ "dataset/all_verified_data/verified_val_woodfin/woodfin_1307.json": {
+  "bytes": 3040,
+  "sha256": "9e3cf4f67bd4389ac77deec0edbeaf40a4e7e5e167175ec4153866f7e05215a4"
+ },
+ "dataset/all_verified_data/verified_val_woodfin/woodfin_1308.json": {
+  "bytes": 2935,
+  "sha256": "f5ff6ceaa0250f69944277d248b3fd3b794f97e078f701f3051024fd8c4b3812"
+ },
+ "dataset/all_verified_data/verified_val_woodfin/woodfin_1309.json": {
+  "bytes": 4369,
+  "sha256": "fba1ddc4c21c43b192018451eae4030020435a3e3ed17896bef5b9731c819aa6"
+ },
+ "dataset/all_verified_data/verified_val_woodfin/woodfin_131.json": {
+  "bytes": 12953,
+  "sha256": "9c9eeadc74dc34c3ae690cdf8c54322ed2185aedb644ef75e27fc0f3943efc51"
+ },
+ "dataset/all_verified_data/verified_val_woodfin/woodfin_1310.json": {
+  "bytes": 4571,
+  "sha256": "05c5db7aa11292ac3f596307d0cbc3f103a199a8a696072297a07cfeaeb3f86e"
+ },
+ "dataset/all_verified_data/verified_val_woodfin/woodfin_1452.json": {
+  "bytes": 7162,
+  "sha256": "293ffc2cd31f72cf509accdd552ded437ce64d8b2370e304904a25ecfc5a5999"
+ },
+ "dataset/all_verified_data/verified_val_woodfin/woodfin_1453.json": {
+  "bytes": 10510,
+  "sha256": "90f2bf94e452b7c54fc558e807008a48d1b69c0921f321eca36304b83468eb51"
+ },
+ "dataset/all_verified_data/verified_val_woodfin/woodfin_1455.json": {
+  "bytes": 9437,
+  "sha256": "8ab3a94918a701831287b201450f5bb681affbd84d6a94c130934c6a7004ad42"
+ },
+ "dataset/all_verified_data/verified_val_woodfin/woodfin_1501.json": {
+  "bytes": 8262,
+  "sha256": "5bd375a4c03de72a5c81a88f9b8eab47567fb9e47a9dba92a1a93d0110ac33be"
+ },
+ "dataset/all_verified_data/verified_val_woodfin/woodfin_1502.json": {
+  "bytes": 7173,
+  "sha256": "06a01fe2db7b67832d9c25217b935707fd1d1138c2dd4b7f170303e220333eb0"
+ },
+ "dataset/all_verified_data/verified_val_woodfin/woodfin_444.json": {
+  "bytes": 4456,
+  "sha256": "054f96d6155a70f1eb2467dbe9eb5d5405ad6442d04a94e6d96a07a975b4e386"
+ },
+ "pc_labels/A_dsm_ndsm.tif": {
+  "bytes": 62561529,
+  "sha256": "7644f45410a9b940f44c0ff8c467ad799fb5f5c517cbed53c6261776aeb69921"
+ },
+ "pc_labels/C_dsm_ndsm.tif": {
+  "bytes": 45086061,
+  "sha256": "7c0f6ca7dff70926a2cdb1d96043a0a413cec08c980cd721c522adae398b26cb"
+ },
+ "supp_sample_dataset/ACC_test/annotations_labelme/acc_164105_000118_y1488_x2488.json": {
+  "bytes": 13463,
+  "sha256": "92b7b33bb130d0330cd7bd215b2eae841848751cb64c158d0df68a0c98045bb4"
+ },
+ "supp_sample_dataset/ACC_test/annotations_labelme/acc_164105_000170_y1488_x2488.json": {
+  "bytes": 6411,
+  "sha256": "96da01d781bc1740216c1a626729a0811d3e76b053062aa0298005e46701be86"
+ },
+ "supp_sample_dataset/ACC_test/annotations_labelme/acc_164105_000189_y1488_x2488.json": {
+  "bytes": 15343,
+  "sha256": "426b74f3e704663cac492f25d283f41481caf2e745dfe469ade074c8e98e91d7"
+ },
+ "supp_sample_dataset/ACC_test/annotations_labelme/acc_201034_000241_y1488_x2488.json": {
+  "bytes": 14559,
+  "sha256": "fca6ed6a02f2edd3c668f5431221db8476090dc2cb3310a1993319e127be2a53"
+ },
+ "supp_sample_dataset/ACC_test/annotations_labelme/acc_205408_000402_y1488_x2488.json": {
+  "bytes": 12723,
+  "sha256": "d7d7f317dcec5e7ce497bd687aa836b3760ee0c0a94faf344019a99ec43ad795"
+ },
+ "supp_sample_dataset/ACC_test/chm_lidar/acc_164105_000118_y1488_x2488.png": {
+  "bytes": 1773390,
+  "sha256": "71130cf4de5da04c6ce478e2bb7298160154314bed6556574f505497b00b7a4e"
+ },
+ "supp_sample_dataset/ACC_test/chm_lidar/acc_164105_000170_y1488_x2488.png": {
+  "bytes": 1688851,
+  "sha256": "d44faef1f9b8abfed1e27f861ea8e2b189b49ba7defbfe7ed3aaf79c017ecd89"
+ },
+ "supp_sample_dataset/ACC_test/chm_lidar/acc_164105_000189_y1488_x2488.png": {
+  "bytes": 2262940,
+  "sha256": "72dddc1aa9f4776ca0325f04689f468384cbe02584bec32471217bbff600d15a"
+ },
+ "supp_sample_dataset/ACC_test/chm_lidar/acc_201034_000241_y1488_x2488.png": {
+  "bytes": 2096119,
+  "sha256": "c1cbb99572432cca327ff0b67512238f7ac9eb2ed6a12ecc430ab47eca13692d"
+ },
+ "supp_sample_dataset/ACC_test/chm_lidar/acc_205408_000402_y1488_x2488.png": {
+  "bytes": 2051773,
+  "sha256": "456f161aebbbd906cca146054d0a3e9237e9ed17505a29dfa4eccd12c21624f6"
+ },
+ "supp_sample_dataset/ACC_test/images/acc_164105_000118_y1488_x2488.png": {
+  "bytes": 2117310,
+  "sha256": "7d63bd16b6d4cfe5318179d87f3555a025a2ca2a93f0b58b43a670edbb5c137e"
+ },
+ "supp_sample_dataset/ACC_test/images/acc_164105_000170_y1488_x2488.png": {
+  "bytes": 2110590,
+  "sha256": "cde6f3f6c2e1e9882107891c0a3314d26492c9f5c198b02250f2c5ce82e62e32"
+ },
+ "supp_sample_dataset/ACC_test/images/acc_164105_000189_y1488_x2488.png": {
+  "bytes": 2118396,
+  "sha256": "e0fe2056ab6f175e15dcafa80ef9e853041916d5a94454a26a2116dd4a4e7963"
+ },
+ "supp_sample_dataset/ACC_test/images/acc_201034_000241_y1488_x2488.png": {
+  "bytes": 2035625,
+  "sha256": "0a8ec331d7eb5608831c1026fa0cd17933a005e60c7dc8821ad277ba9f0f97fa"
+ },
+ "supp_sample_dataset/ACC_test/images/acc_205408_000402_y1488_x2488.png": {
+  "bytes": 2057495,
+  "sha256": "48f22309ccb98548d83858eb791fd3288b8b89cdda42146857e3678def693277"
+ },
+ "supp_sample_dataset/ACC_test/masks/acc_164105_000118_y1488_x2488.png": {
+  "bytes": 6414,
+  "sha256": "c9a82d21b8df3ed6fa13125d153db5ea7156e43c66c184458b9ad4aad8d570b4"
+ },
+ "supp_sample_dataset/ACC_test/masks/acc_164105_000170_y1488_x2488.png": {
+  "bytes": 7228,
+  "sha256": "480c879f8682b12565b739cb8b4a7d3a281df374b5b408c03256dd5cd4a0dd6c"
+ },
+ "supp_sample_dataset/ACC_test/masks/acc_164105_000189_y1488_x2488.png": {
+  "bytes": 11503,
+  "sha256": "fb5f4310f610f75e6f3dec890caa524fd9b2ffa7ad7e272a55ce9153e5d4328d"
+ },
+ "supp_sample_dataset/ACC_test/masks/acc_201034_000241_y1488_x2488.png": {
+  "bytes": 8478,
+  "sha256": "c9480156458e95c29b3714ee05a8d4c20dbde20caa04b3e81d92ecbbfb37f71a"
+ },
+ "supp_sample_dataset/ACC_test/masks/acc_205408_000402_y1488_x2488.png": {
+  "bytes": 12424,
+  "sha256": "9e6a261ec5882ebf0bd74209a563aec5c004619d49fececef6bd00412927149e"
+ },
+ "supp_sample_dataset/ACC_test/obb/acc_164105_000118_y1488_x2488.txt": {
+  "bytes": 373,
+  "sha256": "7e190385395a96ac879184410c55f2ab5a9a9ee083ba048bb08839b920a0d66c"
+ },
+ "supp_sample_dataset/ACC_test/obb/acc_164105_000170_y1488_x2488.txt": {
+  "bytes": 429,
+  "sha256": "9f03d472fa409ccc1c1abd6d1044b3c78290624eaad6b4afe3b33d39b99dda16"
+ },
+ "supp_sample_dataset/ACC_test/obb/acc_164105_000189_y1488_x2488.txt": {
+  "bytes": 437,
+  "sha256": "e568a8f2ecd3bee12514c8bff35663ed539bedda40b5932e5d3404798f42cf9a"
+ },
+ "supp_sample_dataset/ACC_test/obb/acc_201034_000241_y1488_x2488.txt": {
+  "bytes": 438,
+  "sha256": "68bb00bcc697e8d5ce8cea85fb5d09506b60e6658a399b65ee9846c689371320"
+ },
+ "supp_sample_dataset/ACC_test/obb/acc_205408_000402_y1488_x2488.txt": {
+  "bytes": 424,
+  "sha256": "f7c7b0179917443ee8e0aff9340d17e5f5476db73f6ca8ee6e9f5d292082f5ba"
+ },
+ "supp_sample_dataset/ACC_test/viz/acc_164105_000118_y1488_x2488.png": {
+  "bytes": 2120207,
+  "sha256": "b7bcd0799a2ad140eb94a8a93b953b4c5e6da45918a53797e3ac42edf06be72c"
+ },
+ "supp_sample_dataset/ACC_test/viz/acc_164105_000170_y1488_x2488.png": {
+  "bytes": 2115191,
+  "sha256": "a540764245ae628a643100ec8da9c998ccdcec73b9203864b948562398068d52"
+ },
+ "supp_sample_dataset/ACC_test/viz/acc_164105_000189_y1488_x2488.png": {
+  "bytes": 2126226,
+  "sha256": "e47ded5dc5c6e9f224c5a203f3583adfad79db1f03ff26a331235f38af54a943"
+ },
+ "supp_sample_dataset/ACC_test/viz/acc_201034_000241_y1488_x2488.png": {
+  "bytes": 2031150,
+  "sha256": "8fe59805481555526ed97bbd8d50b1a6da40d6765c799cc92e4ee195d9a9cb6c"
+ },
+ "supp_sample_dataset/ACC_test/viz/acc_205408_000402_y1488_x2488.png": {
+  "bytes": 2062516,
+  "sha256": "82904929a5505a7900c2325be674c03b44e53fddd6aa54a114e41cb5ec1556d0"
+ },
+ "supp_sample_dataset/NC_test/annotations_labelme/woodfinNCA_y0_x1024.json": {
+  "bytes": 25164,
+  "sha256": "f3b675fd04d995420095ae904bf79b6b2b359e6acf03e06b5495b6f59bb2007b"
+ },
+ "supp_sample_dataset/NC_test/annotations_labelme/woodfinNCA_y3072_x5070.json": {
+  "bytes": 10835,
+  "sha256": "645a03990a38b049ca90ff66cd73e659e744657e50d4c6e60ea2c87bd84dec26"
+ },
+ "supp_sample_dataset/NC_test/annotations_labelme/woodfinNCB_y4096_x1024.json": {
+  "bytes": 93359,
+  "sha256": "20ac4eccc88da159b05bd4e4e0d47d2c87429e941c8f44619346245dab36f735"
+ },
+ "supp_sample_dataset/NC_test/annotations_labelme/woodfinNCB_y5120_x1024.json": {
+  "bytes": 8715,
+  "sha256": "7681b47aae97f58b3c5c2928f65758dda10a8e4fffe01df68a5216b433f26799"
+ },
+ "supp_sample_dataset/NC_test/annotations_labelme/woodfinNCB_y5120_x3072.json": {
+  "bytes": 11824,
+  "sha256": "1b07e59423ef76bfc8b6b4443dfa57525fcaa20af60d2f825e8554d4bf0aa00f"
+ },
+ "supp_sample_dataset/NC_test/images/woodfinNCA_y0_x1024.png": {
+  "bytes": 2229291,
+  "sha256": "ba1e18e4fd629b111b637f94b8579041208e0cab5aaf0cadbf91b5ec3619455b"
+ },
+ "supp_sample_dataset/NC_test/images/woodfinNCA_y3072_x5070.png": {
+  "bytes": 2156532,
+  "sha256": "8908198b3f6bc693d0417c49014e4cc4413dbd9100f4f537b396d9d740acce1d"
+ },
+ "supp_sample_dataset/NC_test/images/woodfinNCB_y4096_x1024.png": {
+  "bytes": 2640163,
+  "sha256": "2feb680b5ddb0d9d6a88e755a785e152986e5ea45570e2dbc8612302039bf655"
+ },
+ "supp_sample_dataset/NC_test/images/woodfinNCB_y5120_x1024.png": {
+  "bytes": 2528151,
+  "sha256": "a8eeee84b44a9e1312e41e85fe565502491f102234f43467a630b310f7a5c507"
+ },
+ "supp_sample_dataset/NC_test/images/woodfinNCB_y5120_x3072.png": {
+  "bytes": 2332242,
+  "sha256": "637a20df1bf63d57578b8a299e93a72bf4b7ef1860b465cd76ba984484e95af0"
+ },
+ "supp_sample_dataset/NC_test/obb/woodfinNCA_y0_x1024.txt": {
+  "bytes": 2538,
+  "sha256": "e504e7acfe8458301eef30625adccb25328f760c5018a84c94802f687b925b11"
+ },
+ "supp_sample_dataset/NC_test/obb/woodfinNCA_y3072_x5070.txt": {
+  "bytes": 1073,
+  "sha256": "ec06f412caf41b904b22bd027ccaa207fb124c56d0118053ec4d88c0862b673a"
+ },
+ "supp_sample_dataset/NC_test/obb/woodfinNCB_y4096_x1024.txt": {
+  "bytes": 9272,
+  "sha256": "3a90e5a44b52307be67cd4401504cd99e6a57f7706667f46b9d095ee96d18281"
+ },
+ "supp_sample_dataset/NC_test/obb/woodfinNCB_y5120_x1024.txt": {
+  "bytes": 832,
+  "sha256": "0b40b84d44214a847e3ba690274de01a296efe36db58be3aa6e56c494540daff"
+ },
+ "supp_sample_dataset/NC_test/obb/woodfinNCB_y5120_x3072.txt": {
+  "bytes": 1236,
+  "sha256": "ce59cda87bd51f2007db46563718cba72fbd3b0b35c8abbb083bff92745316a0"
+ },
+ "supp_sample_dataset/NC_test/viz/woodfinNCA_y0_x1024.png": {
+  "bytes": 2224303,
+  "sha256": "7077e3e79263f337a2eb1840f2a2cd46e863706dba5a05102755175dab75c5b8"
+ },
+ "supp_sample_dataset/NC_test/viz/woodfinNCA_y3072_x5070.png": {
+  "bytes": 2155926,
+  "sha256": "7230cf54e655cdf9de7f86c6969611b5c007c1a6f64dedb238be7c7ea4212341"
+ },
+ "supp_sample_dataset/NC_test/viz/woodfinNCB_y4096_x1024.png": {
+  "bytes": 2567406,
+  "sha256": "15eec11a669dbe96373c5c5505166b43190eed3a6a51c4d044f93d69d6981fc7"
+ },
+ "supp_sample_dataset/NC_test/viz/woodfinNCB_y5120_x1024.png": {
+  "bytes": 2524528,
+  "sha256": "227ed91644abc8860f22662793073b0f32e5a0d95e5decc72df59603930f1888"
+ },
+ "supp_sample_dataset/NC_test/viz/woodfinNCB_y5120_x3072.png": {
+  "bytes": 2320997,
+  "sha256": "567148bead1dfd413d3917d51748a19e05c678b3cf45fad73a787da3935e6413"
+ },
+ "supp_sample_dataset/Woodfin-A_train/annotations_labelme/woodfin_ortho_r01_c00__y1024_x3072.json": {
+  "bytes": 26060,
+  "sha256": "45458d58e6bc4a7bc9930a303fba58316cfe50eb84f5f885155e7aafac4d738c"
+ },
+ "supp_sample_dataset/Woodfin-A_train/annotations_labelme/woodfin_ortho_r01_c01__y1024_x0.json": {
+  "bytes": 26681,
+  "sha256": "66c2dda3c866b9d02cd5b345bb29331fb4ebc4638a24e04ba5b09ba4d82bd490"
+ },
+ "supp_sample_dataset/Woodfin-A_train/annotations_labelme/woodfin_ortho_r01_c01__y3072_x0.json": {
+  "bytes": 26745,
+  "sha256": "df32caac33b15cfb7bdf0b73adf6cd750c06d4832d1a2311ec914d05cebb150a"
+ },
+ "supp_sample_dataset/Woodfin-A_train/annotations_labelme/woodfin_ortho_r02_c00__y0_x3072.json": {
+  "bytes": 18095,
+  "sha256": "8385fc6a71b7eeb707844ffd32c937583a633f4c5aa1ec27e21b113540bfcd26"
+ },
+ "supp_sample_dataset/Woodfin-A_train/annotations_labelme/woodfin_ortho_r02_c01__y1024_x2048.json": {
+  "bytes": 18818,
+  "sha256": "9b2a0772111cc8eff1b6fb56b35df73e514b23ad88c6eed9b71f35b69fb45d52"
+ },
+ "supp_sample_dataset/Woodfin-A_train/chm_dsmdtm/woodfin_ortho_r01_c00__y1024_x3072.png": {
+  "bytes": 189772,
+  "sha256": "4f2d9e8cd0295c1aff51798b42f3ba57a8e74070e2eafec99b702ede8a7869e7"
+ },
+ "supp_sample_dataset/Woodfin-A_train/chm_dsmdtm/woodfin_ortho_r01_c01__y1024_x0.png": {
+  "bytes": 149554,
+  "sha256": "d3ddfc8d777d5c236616a1d6a1d9ea6c9dd8b8b9c4e2340e2bea63b29bd125d3"
+ },
+ "supp_sample_dataset/Woodfin-A_train/chm_dsmdtm/woodfin_ortho_r01_c01__y3072_x0.png": {
+  "bytes": 454282,
+  "sha256": "f8726bf1c97c7ee7ebf0e3d8f13b8ca9884c98adce43a6f05d0dd79beedff750"
+ },
+ "supp_sample_dataset/Woodfin-A_train/chm_dsmdtm/woodfin_ortho_r02_c00__y0_x3072.png": {
+  "bytes": 438994,
+  "sha256": "dd3c739f09100c4c85a6367ae09b6deec6f958e0dd6d9960ab346b57ce101b7b"
+ },
+ "supp_sample_dataset/Woodfin-A_train/chm_dsmdtm/woodfin_ortho_r02_c01__y1024_x2048.png": {
+  "bytes": 441356,
+  "sha256": "556c54b060d31d3952bcb3a14e6063de76931f217b2ad9672707963d398e97ad"
+ },
+ "supp_sample_dataset/Woodfin-A_train/chm_lidar/woodfin_ortho_r01_c00__y1024_x3072.png": {
+  "bytes": 257059,
+  "sha256": "e4cfc877cf23b89e881e2d1578811c0a007a2938813a93f507f0fe3614d7d9e6"
+ },
+ "supp_sample_dataset/Woodfin-A_train/chm_lidar/woodfin_ortho_r01_c01__y1024_x0.png": {
+  "bytes": 232023,
+  "sha256": "1d87cc0495477df04c903756422dfeabbce16e7d5c93ff355398d161d5549c47"
+ },
+ "supp_sample_dataset/Woodfin-A_train/chm_lidar/woodfin_ortho_r01_c01__y3072_x0.png": {
+  "bytes": 324674,
+  "sha256": "e7200f12039c9e4cfd60499fc5b018934f7234136167b7e80c7b857e55909cb2"
+ },
+ "supp_sample_dataset/Woodfin-A_train/chm_lidar/woodfin_ortho_r02_c00__y0_x3072.png": {
+  "bytes": 340403,
+  "sha256": "8db5d6f289a97bad7fc7651d8ceaf9d93a7159d531a121a522368e62ebb022b2"
+ },
+ "supp_sample_dataset/Woodfin-A_train/chm_lidar/woodfin_ortho_r02_c01__y1024_x2048.png": {
+  "bytes": 321325,
+  "sha256": "14eaf0cc0ae7a9c234223232b4e3b48a88914ffc9ca7316b8df7c565a1ce5940"
+ },
+ "supp_sample_dataset/Woodfin-A_train/images/woodfin_ortho_r01_c00__y1024_x3072.png": {
+  "bytes": 2131658,
+  "sha256": "adacf0d19af8c6457b91404968e293b9300256df964f489b655d664bd8f667b7"
+ },
+ "supp_sample_dataset/Woodfin-A_train/images/woodfin_ortho_r01_c01__y1024_x0.png": {
+  "bytes": 2067361,
+  "sha256": "0d252f6e889cdbd2a8118e9342a53b0c6b3bc76aa28a769b0b2373398a186117"
+ },
+ "supp_sample_dataset/Woodfin-A_train/images/woodfin_ortho_r01_c01__y3072_x0.png": {
+  "bytes": 2098353,
+  "sha256": "92f6afa8616ff8f7fddc145778ff451fe64b5d3072cfb08967d8895b52bab69d"
+ },
+ "supp_sample_dataset/Woodfin-A_train/images/woodfin_ortho_r02_c00__y0_x3072.png": {
+  "bytes": 2126206,
+  "sha256": "c162b4992249e0e70f24c1e8db8c1c4e5b1bf31f303ae0b453b2bb6c76c7a81f"
+ },
+ "supp_sample_dataset/Woodfin-A_train/images/woodfin_ortho_r02_c01__y1024_x2048.png": {
+  "bytes": 2110142,
+  "sha256": "85419f2b475542775fc67db8583c0bbccaea6a4d8eb4d8b03b4445587476c3dc"
+ },
+ "supp_sample_dataset/Woodfin-A_train/masks/woodfin_ortho_r01_c00__y1024_x3072.png": {
+  "bytes": 13773,
+  "sha256": "f0adfc29ac403df1cc182da2abb9a58f7ad3be5678740945506934d57b28c7d3"
+ },
+ "supp_sample_dataset/Woodfin-A_train/masks/woodfin_ortho_r01_c01__y1024_x0.png": {
+  "bytes": 13330,
+  "sha256": "541838a42916f44e15177d28ca182ca80d31043a7292024e4dbfb26838071456"
+ },
+ "supp_sample_dataset/Woodfin-A_train/masks/woodfin_ortho_r01_c01__y3072_x0.png": {
+  "bytes": 13376,
+  "sha256": "fa3ff73b5594e7805e0e65a501f5fd5bcafc789b6c19846aa826994d0d35d006"
+ },
+ "supp_sample_dataset/Woodfin-A_train/masks/woodfin_ortho_r02_c00__y0_x3072.png": {
+  "bytes": 12894,
+  "sha256": "a3d66e408f4e3e69142bafa9a28c88dfe1ed74f32378c513c3dd77212c97e257"
+ },
+ "supp_sample_dataset/Woodfin-A_train/masks/woodfin_ortho_r02_c01__y1024_x2048.png": {
+  "bytes": 15627,
+  "sha256": "3ec5780dca02125436d8411ce1f5db565f957be4b7234e9d8b80ff6447612919"
+ },
+ "supp_sample_dataset/Woodfin-A_train/obb/woodfin_ortho_r01_c00__y1024_x3072.txt": {
+  "bytes": 808,
+  "sha256": "15daa267f362cdf8e437d2060e9948875b8b1d16c9c5aa651139181723f5ccc3"
+ },
+ "supp_sample_dataset/Woodfin-A_train/obb/woodfin_ortho_r01_c01__y1024_x0.txt": {
+  "bytes": 791,
+  "sha256": "aee873cda8af00f12d5c50006be830c50a112ef6406807d2ed3a7cb4e6d3e3af"
+ },
+ "supp_sample_dataset/Woodfin-A_train/obb/woodfin_ortho_r01_c01__y3072_x0.txt": {
+  "bytes": 798,
+  "sha256": "c2176b8ad945470233ab45d0997973bfedd003c8be8a7d363b7ac8a56d41560d"
+ },
+ "supp_sample_dataset/Woodfin-A_train/obb/woodfin_ortho_r02_c00__y0_x3072.txt": {
+  "bytes": 785,
+  "sha256": "1b8425d16f86ed8d93943b6e590483270ca324b80972033d85268077c462adde"
+ },
+ "supp_sample_dataset/Woodfin-A_train/obb/woodfin_ortho_r02_c01__y1024_x2048.txt": {
+  "bytes": 816,
+  "sha256": "32eed2d639e21b088fd6dcd7e47cf1c04765b14dbf3d21af3c1ea1a83d466ccc"
+ },
+ "supp_sample_dataset/Woodfin-A_train/viz/woodfin_ortho_r01_c00__y1024_x3072.png": {
+  "bytes": 2148607,
+  "sha256": "49221f0dcd3ae31a9507528c5c0a78c1812cfe25375051708cd5311789829f8f"
+ },
+ "supp_sample_dataset/Woodfin-A_train/viz/woodfin_ortho_r01_c01__y1024_x0.png": {
+  "bytes": 2081661,
+  "sha256": "359c94fba81f29ae831fa61c3ba99feb9c221005ed749f19939d3b44610bd94d"
+ },
+ "supp_sample_dataset/Woodfin-A_train/viz/woodfin_ortho_r01_c01__y3072_x0.png": {
+  "bytes": 2114565,
+  "sha256": "c3a80da2636f0f3f4743d4139e20a17753a91077369be1b90d3c5ec860aff92a"
+ },
+ "supp_sample_dataset/Woodfin-A_train/viz/woodfin_ortho_r02_c00__y0_x3072.png": {
+  "bytes": 2140670,
+  "sha256": "685e31ce5d51aea25ac38a1393b282c8389d724fbbde110e37d472dce83f2024"
+ },
+ "supp_sample_dataset/Woodfin-A_train/viz/woodfin_ortho_r02_c01__y1024_x2048.png": {
+  "bytes": 2122697,
+  "sha256": "d3100cc3fe5521e8158119a21cf4a69da9e49b284e339890bd69397951e0db8c"
+ },
+ "supp_sample_dataset/Woodfin-B_test/annotations_labelme/woodfin_ortho_r00_c04__y1536_x1536.json": {
+  "bytes": 18531,
+  "sha256": "a3620eef4a64ee380495eca45f5aebdc884491435dbd59ac6e03d890121c873c"
+ },
+ "supp_sample_dataset/Woodfin-B_test/annotations_labelme/woodfin_ortho_r00_c04__y2304_x1536.json": {
+  "bytes": 24214,
+  "sha256": "454c74c2acacc1036312be5f0d12b59b8f7d0ee098539c0d77fdc4dba92eb643"
+ },
+ "supp_sample_dataset/Woodfin-B_test/annotations_labelme/woodfin_ortho_r00_c05__y3072_x1536.json": {
+  "bytes": 21422,
+  "sha256": "f59501d55bb9c63d033b07901a7b8e9aa802f818a28a188b1efb8c26c72803ba"
+ },
+ "supp_sample_dataset/Woodfin-B_test/annotations_labelme/woodfin_ortho_r00_c05__y3072_x768.json": {
+  "bytes": 20654,
+  "sha256": "7421e27fbeedffd0c8f22fe87686660b906775cf35045b04c58ea5aba4b92cfc"
+ },
+ "supp_sample_dataset/Woodfin-B_test/annotations_labelme/woodfin_ortho_r02_c04__y768_x2304.json": {
+  "bytes": 24253,
+  "sha256": "87eab6220ee027a78ba6e9f843a195fe579278935d1a9c950464e779845e3282"
+ },
+ "supp_sample_dataset/Woodfin-B_test/chm_dsmdtm/woodfin_ortho_r00_c04__y1536_x1536.png": {
+  "bytes": 49196,
+  "sha256": "200da13b5e372777c433e931a852adca225343231bed6c9db4b7546cf47494a4"
+ },
+ "supp_sample_dataset/Woodfin-B_test/chm_dsmdtm/woodfin_ortho_r00_c04__y2304_x1536.png": {
+  "bytes": 110241,
+  "sha256": "eba1f639367a69daf2ede2d9330af2b55b6867540a84614b006baa100415415b"
+ },
+ "supp_sample_dataset/Woodfin-B_test/chm_dsmdtm/woodfin_ortho_r00_c05__y3072_x1536.png": {
+  "bytes": 494901,
+  "sha256": "f77c849f13643b798f57aa3ed77052df2afda2c0551f7d5be669350fa0e28735"
+ },
+ "supp_sample_dataset/Woodfin-B_test/chm_dsmdtm/woodfin_ortho_r00_c05__y3072_x768.png": {
+  "bytes": 440725,
+  "sha256": "a0ba87bc7cc62f198df92fe9e9421d5a4c1892992d68c1ef02fe728aad828ed4"
+ },
+ "supp_sample_dataset/Woodfin-B_test/chm_dsmdtm/woodfin_ortho_r02_c04__y768_x2304.png": {
+  "bytes": 68131,
+  "sha256": "d9d26e832bfea306ddc033e3799bd8b37e2e90b03b1f9c5ac3d95cc4f9f3a2cb"
+ },
+ "supp_sample_dataset/Woodfin-B_test/chm_lidar/woodfin_ortho_r00_c04__y1536_x1536.png": {
+  "bytes": 227667,
+  "sha256": "79524d0b99e002e51e10adfd6e13687bdef356ff931d1eec1b2016ba2748eccb"
+ },
+ "supp_sample_dataset/Woodfin-B_test/chm_lidar/woodfin_ortho_r00_c04__y2304_x1536.png": {
+  "bytes": 602438,
+  "sha256": "c3c755972d37fa91a7ee6a464a031bd64b456b64529d76c2de23cd3e2ff8eac5"
+ },
+ "supp_sample_dataset/Woodfin-B_test/chm_lidar/woodfin_ortho_r00_c05__y3072_x1536.png": {
+  "bytes": 956720,
+  "sha256": "a7dfbce4dd4f8a2008c57697036291445baf4f8bb2228a9bde5e4e70f38a0234"
+ },
+ "supp_sample_dataset/Woodfin-B_test/chm_lidar/woodfin_ortho_r00_c05__y3072_x768.png": {
+  "bytes": 989262,
+  "sha256": "37409228280e5acd4ef6923d7b0bc370e3389f2f234bac2ca4cf113c3081033b"
+ },
+ "supp_sample_dataset/Woodfin-B_test/chm_lidar/woodfin_ortho_r02_c04__y768_x2304.png": {
+  "bytes": 1210906,
+  "sha256": "532938bc4da73d22c13d17496a3f3cf4ed4c7aba5707522b6c4e5505f10de725"
+ },
+ "supp_sample_dataset/Woodfin-B_test/images/woodfin_ortho_r00_c04__y1536_x1536.png": {
+  "bytes": 2012252,
+  "sha256": "4070624bd3f8c456314206e69b792b5b591827274a941a597284157afdddb208"
+ },
+ "supp_sample_dataset/Woodfin-B_test/images/woodfin_ortho_r00_c04__y2304_x1536.png": {
+  "bytes": 2070942,
+  "sha256": "94bb6c468066ee82901bda6c96aed49d268727084622274338f07ae9c66c927d"
+ },
+ "supp_sample_dataset/Woodfin-B_test/images/woodfin_ortho_r00_c05__y3072_x1536.png": {
+  "bytes": 2097348,
+  "sha256": "63c12951a1a75cafe0aaed3af0223a16785d2ea34e265c9f3e8e1346c334ec95"
+ },
+ "supp_sample_dataset/Woodfin-B_test/images/woodfin_ortho_r00_c05__y3072_x768.png": {
+  "bytes": 2155992,
+  "sha256": "5157808c7569ab2b21d19d3d126fa42bb07d1db858485f66d1edd4d6ee33017a"
+ },
+ "supp_sample_dataset/Woodfin-B_test/images/woodfin_ortho_r02_c04__y768_x2304.png": {
+  "bytes": 2107827,
+  "sha256": "48bc59d492f0a47d98e5fd09bf9b4d9b96eff3b9704eac279ccea5cad8c73bf6"
+ },
+ "supp_sample_dataset/Woodfin-B_test/masks/woodfin_ortho_r00_c04__y1536_x1536.png": {
+  "bytes": 7983,
+  "sha256": "e313b6ac729e57123139f250e800ba45893998ec6562e371da0afd34f82cc274"
+ },
+ "supp_sample_dataset/Woodfin-B_test/masks/woodfin_ortho_r00_c04__y2304_x1536.png": {
+  "bytes": 7122,
+  "sha256": "c79c5589ccce95a19c675e3ff95252bbed68c87d4775d25deaa19acea884d075"
+ },
+ "supp_sample_dataset/Woodfin-B_test/masks/woodfin_ortho_r00_c05__y3072_x1536.png": {
+  "bytes": 7466,
+  "sha256": "966b15c5410fe4ff8e613ca1d4f750359701b2a944a6a5ef14b96e4c28f5176a"
+ },
+ "supp_sample_dataset/Woodfin-B_test/masks/woodfin_ortho_r00_c05__y3072_x768.png": {
+  "bytes": 11518,
+  "sha256": "6d9df91f94883a91e5fb972f662d4c7b0bec5632c565f1e2bfe8ca595e527770"
+ },
+ "supp_sample_dataset/Woodfin-B_test/masks/woodfin_ortho_r02_c04__y768_x2304.png": {
+  "bytes": 10506,
+  "sha256": "bc2a41c8d425551f08afd307f39ce8329ca267c6f0472a3c488bafe7abab4503"
+ },
+ "supp_sample_dataset/Woodfin-B_test/obb/woodfin_ortho_r00_c04__y1536_x1536.txt": {
+  "bytes": 589,
+  "sha256": "320c438d334f21173e6d5994358e44f910c21f139844564c07db0b701ac8fdb6"
+ },
+ "supp_sample_dataset/Woodfin-B_test/obb/woodfin_ortho_r00_c04__y2304_x1536.txt": {
+  "bytes": 590,
+  "sha256": "70a400d3af83c98b25863af1790fddd2508bc6efbb83665f955c1f344a752ca1"
+ },
+ "supp_sample_dataset/Woodfin-B_test/obb/woodfin_ortho_r00_c05__y3072_x1536.txt": {
+  "bytes": 589,
+  "sha256": "c552631885c34a07b8f425bb5028535cf9d26400091400b733a99a7f5f1f225e"
+ },
+ "supp_sample_dataset/Woodfin-B_test/obb/woodfin_ortho_r00_c05__y3072_x768.txt": {
+  "bytes": 640,
+  "sha256": "3032303d9ab6714e6c29f72d96df447c6c2f7dd0f644e7406cd4485bb83a41e6"
+ },
+ "supp_sample_dataset/Woodfin-B_test/obb/woodfin_ortho_r02_c04__y768_x2304.txt": {
+  "bytes": 645,
+  "sha256": "37861636ae7abbd027bdc96a27d1a56ade96b79eb633bf3fc7f6e200f72d7bb5"
+ },
+ "supp_sample_dataset/Woodfin-B_test/viz/woodfin_ortho_r00_c04__y1536_x1536.png": {
+  "bytes": 2013510,
+  "sha256": "181b47febfe73ece7d268e89ccf731ba4ac4aeaaaa2b280038867627ad8215b9"
+ },
+ "supp_sample_dataset/Woodfin-B_test/viz/woodfin_ortho_r00_c04__y2304_x1536.png": {
+  "bytes": 2070853,
+  "sha256": "9cfdc3a73f1fdb8b3a8ed667290ed3dbbc90d2c1981253e7da8fca0c03c1cc8a"
+ },
+ "supp_sample_dataset/Woodfin-B_test/viz/woodfin_ortho_r00_c05__y3072_x1536.png": {
+  "bytes": 2096714,
+  "sha256": "6224d8512b22cf56b6155680492a024caa4e7d4f5e87749d8b2584a0465df2ce"
+ },
+ "supp_sample_dataset/Woodfin-B_test/viz/woodfin_ortho_r00_c05__y3072_x768.png": {
+  "bytes": 2156675,
+  "sha256": "58a531011d0ee92c97e1b0523e016c025c735069cf7b029a5d970379ec0eaf5e"
+ },
+ "supp_sample_dataset/Woodfin-B_test/viz/woodfin_ortho_r02_c04__y768_x2304.png": {
+  "bytes": 2116819,
+  "sha256": "edb0eb0eee2036b30cde12dc02338a9ccd49020fdae676a0e3aa44a562f9d792"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/annotations_labelme/deadtrees_171.json": {
+  "bytes": 19329,
+  "sha256": "295eb77b50d83c3705e576fb4f61ace788b713c43435a984dbd724411946ecf4"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/annotations_labelme/deadtrees_178.json": {
+  "bytes": 10550,
+  "sha256": "8033f056b88ad5e60ad481e8865d07257e458428e0472c726f7179969edf1658"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/annotations_labelme/deadtrees_322.json": {
+  "bytes": 7674,
+  "sha256": "f484951232311c00709a6ad66f1744a1205071dc1993c0fb441b7c4e2fb343d6"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/annotations_labelme/deadtrees_5602.json": {
+  "bytes": 31528,
+  "sha256": "b61d1c6792ce1f279e173dbc129ff35432c33fab18b236a960792e6128372277"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/annotations_labelme/deadtrees_5623.json": {
+  "bytes": 20495,
+  "sha256": "825837dd0a24ecd171d52204a77abb9dcfa62460e802f8f29e38a2b5317dc69b"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/images/deadtrees_171.png": {
+  "bytes": 2004831,
+  "sha256": "323b452b02bcbc64e29e3352516d0c9c7632e44ae6c39625f7a8c772a242bbe6"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/images/deadtrees_178.png": {
+  "bytes": 2117215,
+  "sha256": "dcd28c6b19b3b6fe5fefcf74cc4dba660d07eb5f236356af0fa4677a278e9aeb"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/images/deadtrees_322.png": {
+  "bytes": 2139876,
+  "sha256": "cc33b92f892759f399e073ec669e66078f9687ccdc2e08052acd1705bc59ed25"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/images/deadtrees_5602.png": {
+  "bytes": 2376408,
+  "sha256": "c86cc81717821fed689cf80b9edcdaae74259ca38de5cbdd3c655ef494510b4a"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/images/deadtrees_5623.png": {
+  "bytes": 2127749,
+  "sha256": "a459c03702ab31a3b0ab3ff5981ba4d0bfeb8769332ac275b01e96670d3cf8ff"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/masks/deadtrees_171.png": {
+  "bytes": 8617,
+  "sha256": "87380b2568dd2df28098ebd2f6e46d1a76c66c0e48bf829c1c82d2d33d424a7f"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/masks/deadtrees_178.png": {
+  "bytes": 6876,
+  "sha256": "758909b39aa5f1e58952dbd185dede19471e2ce85d70d1c59a4b600dd0d66e42"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/masks/deadtrees_322.png": {
+  "bytes": 6376,
+  "sha256": "898eb7642bc35649222779f5c77e90a7d22c69f2f1a85bf40087844005686fdc"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/masks/deadtrees_5602.png": {
+  "bytes": 9815,
+  "sha256": "f60bdc914014e9eeee4956d39dd247fe9e68175e5c2b97bead1f0fa9b46cee25"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/masks/deadtrees_5623.png": {
+  "bytes": 6558,
+  "sha256": "bf635e14a1a3516015f5a3ee22d9b36a4379ad64e9bb17231bf7e62caa9b4e65"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/obb/deadtrees_171.txt": {
+  "bytes": 646,
+  "sha256": "3e1d5a1114e7041c67036e9d07041445cb84d371ddd1b4d2763fc12affbb8c94"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/obb/deadtrees_178.txt": {
+  "bytes": 694,
+  "sha256": "2bd815f04c0f2179345c24dc98db0761dcd8ce45600bad54a92e4ca1f61833ac"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/obb/deadtrees_322.txt": {
+  "bytes": 482,
+  "sha256": "be3d7f816da9e17c766ccbe5d7ba424758ab0405af5c88d7ff94fe3f7f8eacb0"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/obb/deadtrees_5602.txt": {
+  "bytes": 635,
+  "sha256": "64a8543bc1f0584a37d74e1bda119f2f317667d5ba92f7b63191a53847f0cd29"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/obb/deadtrees_5623.txt": {
+  "bytes": 525,
+  "sha256": "b57d26a813049ab1bb922ff8b4883ce73ff858067b7b364829480699dfe506b6"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/viz/deadtrees_171.png": {
+  "bytes": 2010205,
+  "sha256": "bd996f394f57ea1f756647c2bcae0209f6338e11195b61858f2a7c1d644b7bce"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/viz/deadtrees_178.png": {
+  "bytes": 2116963,
+  "sha256": "c645ddd9dec07466965e6698b3f282b70459322594dac56781a4ef531bc631af"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/viz/deadtrees_322.png": {
+  "bytes": 2141929,
+  "sha256": "4a59a9a10f2ed006bf1a1761cf5577e69a7c5b525120c8fd55c0c561b1da377c"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/viz/deadtrees_5602.png": {
+  "bytes": 2360032,
+  "sha256": "191092f8247a8e6a7baad5c7e31e965daa18d7e0a990044d0de8b171fcff4665"
+ },
+ "supp_sample_dataset/deadtrees.earth_test/viz/deadtrees_5623.png": {
+  "bytes": 2126034,
+  "sha256": "8bb733f29de89e1640fdca0ba83064f247cbbc0b84075c08437e8d47479c7112"
+ }
+}

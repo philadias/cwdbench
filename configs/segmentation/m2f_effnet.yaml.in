@@ -1,0 +1,46 @@
+data:
+  train_img_dir: @DATA@/cwd_CtoA_coco/train/images
+  train_ann_file: @DATA@/cwd_CtoA_coco/train/annotations.json
+  val_img_dir: @DATA@/cwd_CtoA_coco/val/images
+  val_ann_file: @DATA@/cwd_CtoA_coco/val/annotations.json
+  img_size: 1024
+  num_workers: 4
+model:
+  backbone_type: efficientnet
+  backbone: efficientnet_b4
+  backbone_weights: pretrained
+  out_indices:
+  - 1
+  - 2
+  - 3
+  - 4
+  feature_strides:
+  - 4
+  - 8
+  - 16
+  - 32
+  num_queries: 100
+  no_object_weight: 0.1
+  freeze_backbone: false
+  backbone_lr_scale: 0.05
+trainer:
+  epochs: 200
+  batch_size: 2
+  base_lr: 0.0001
+  weight_decay: 0.05
+  warmup_epochs: 5
+  lr_scheduler: cosine
+  min_lr_ratio: 0.01
+  early_stopping_patience: 40
+  gradient_accumulation_steps: 1
+  max_grad_norm: 1.0
+  use_amp: true
+  eval_iou_threshold: 0.5
+  score_threshold: 0.05
+logging:
+  save_dir: @TRAIN@/cwd_m2f_effnet_cA
+  use_tensorboard: true
+  use_wandb: false
+  log_interval: 10
+  keep_last_n_ckpts: 5
+  n_vis_samples: 4

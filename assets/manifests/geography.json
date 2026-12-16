@@ -1,0 +1,22 @@
+{
+ "KC_v2/ACC_chm_3m_drone_p2r_5cm_filled.tif": {
+  "bytes": 850701040,
+  "sha256": "f9afea61176bc321bff7c0b859297c6338d655cd037f4124d8d381ef7f46c869"
+ },
+ "KC_v2/Woodfin_chm_3m_drone_p2r_5cm_filled.tif": {
+  "bytes": 821618755,
+  "sha256": "e95f57a84f2ba23c0e808bb7bbdb25d7d64e33013ddc0460e5036abaebefa264"
+ },
+ "KC_v2/Woodfin_chm_drone_p2r_5cm_filled.tif": {
+  "bytes": 903605319,
+  "sha256": "4713d65642fc3412fbae1bebc84640412d8b9a014e8bd5f246228bb5c564efac"
+ },
+ "nc_woodfin/NCA_labeled_tiles_mosaic.tif": {
+  "bytes": 5953274,
+  "sha256": "5c135a0da4ac47584d2ecca5bc55cd5ccbc7229748b1c64e9cca924261929742"
+ },
+ "nc_woodfin/NCB_labeled_tiles_mosaic.tif": {
+  "bytes": 9702447,
+  "sha256": "0a90a4b36ae97a511416b45ec9726e3344a5933c84535bc007ad70b0fa85172e"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "ai4rs": {
+    "source": "https://github.com/wokaikaixinxin/ai4rs.git",
+    "commit": "e018cb4a20b307d6c4f0eab290696971c70bf869"
+  },
+  "mmrotate1x": {
+    "source": "https://github.com/open-mmlab/mmrotate.git",
+    "commit": "3ff004eb21ea040455b5585db229edba4037f1bf"
+  },
+  "mmyolo": {
+    "source": "https://github.com/open-mmlab/mmyolo.git",
+    "commit": "8c4d9dc503dc8e327bec8147e8dc97124052f693"
+  },
+  "striprcnn": {
+    "source": "https://github.com/HVision-NKU/Strip-R-CNN.git",
+    "commit": "c2d3cf4f9c561f4dea6d6779bcc7aaf3c5ae1b78",
+    "patch": "striprcnn-local.patch",
+    "patch_sha256": "8e4e6300221d549bdd3f8711a40f2a3260e908be79e14d9b89ff9b039382e0c7",
+    "patched_files": {
+      "mmrotate/core/post_processing/bbox_nms_rotated.py": "47ff715003ba7456fb91a4e12dd63cd203d7d6f0c627364a69cd4e0d6fd726c7",
+      "mmrotate/datasets/dota.py": "4227b6541d03ad1bbdd5caebf36b2a3f9be9d7ac24508350b836f89ebb70daf5",
+      "mmrotate/models/backbones/__init__.py": "9ae9bef1550551210bd6ae4bf40abe13f9cda4d926067639ed2fbe5a2161ef98",
+      "mmrotate/models/roi_heads/bbox_heads/strip_head.py": "8ad5848f1088abf0480f9a06bfcc94afa9b7786c1329d2156bcbecb2383d4d06",
+      "mmrotate/models/backbones/lsknet.py": "11e8c4cfde260c2ac47930a91d73c593248da2d27a371fe639db567ea0130901"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Desktop review only. The detector and SAM2 run in separate environments.
+labelme==6.3.1
+numpy
+PyQt5
