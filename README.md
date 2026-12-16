@@ -32,9 +32,15 @@
 
 ---
 
+<p align="center">
+  <a href="docs/overview.png">
+    <img src="docs/overview.png" width="100%" alt="CWDBench survey areas and dataset composition, with one aerial tile shown as oriented boxes, instance masks, and canopy height models from LiDAR and photogrammetry.">
+  </a>
+</p>
+
 CWDBench evaluates how well computer vision models detect and segment individual fallen logs in high-resolution aerial imagery. It pairs RGB imagery with canopy height models (CHMs) derived from LiDAR and photogrammetry to study when height information improves detection.
 
-**714 tiles** &nbsp;·&nbsp; **10,399 oriented bounding boxes** &nbsp;·&nbsp; **9,912 instance masks** &nbsp;·&nbsp; **5 evaluation areas**
+**714 indexed tiles** &nbsp;·&nbsp; **10,399 oriented bounding boxes** &nbsp;·&nbsp; **9,912 instance masks** &nbsp;·&nbsp; **5 evaluation areas**
 
 <a name="benchmark-results"></a>
 

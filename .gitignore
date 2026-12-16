@@ -273,6 +273,7 @@ Thumbs.db
 *.7z
 *.pkl.gz
 *.png
+!/docs/overview.png
 *.jpg
 *.jpeg
 *.geotiff
