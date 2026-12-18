@@ -14,7 +14,7 @@ for label in (paths.ARCHIVE / "datasets/cwd_CtoA_dota/test/annfiles").glob("*.tx
                                for line in label.read_text().splitlines() if line.strip()]}
 if not old or old.keys() != preds.keys():
     raise ValueError("DOTA and cached prediction stems differ")
-for tag, gt in [("DOTA", old), ("current", io.load_gt("A"))]:
+for tag, gt in [("DOTA", old), ("current", io.load_gt("B"))]:
     images = build_images(preds, gt, "obb")
     result = metrics.evaluate(images, conf_thres=expected["c_star"], legacy_best_f1=True)
     det = result["detection"]["iou"]

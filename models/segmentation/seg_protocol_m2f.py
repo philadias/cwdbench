@@ -1,6 +1,5 @@
 """Mask2Former backbones under the unified protocol (seg_protocol.py), single run each.
-Predicts C/A/ACC via the COCO splits, but scores against the same benchmark masks and boxes the
-other models use, c* on C.  Writes proto_m2f_<name>_<flight>.json.
+Selects the threshold on Woodfin A validation and scores the three mask test sites.  Writes proto_m2f_<name>_<flight>.json.
   envs/tcd_env python seg_protocol_m2f.py CFG CKPT NAME [flights]
 """
 from configs import paths
@@ -13,14 +12,13 @@ from evaluation import io as EIO
 from models.segmentation import seg_protocol as SP
 
 CFG, CKPT, NAME = sys.argv[1], sys.argv[2], sys.argv[3]
-FLIGHTS = ["A", "ACC", "deadtree_all"]
-CW = str(paths.TILES)
+FLIGHTS = ["B", "ACC", "deadtree_all"]
 OUT = paths.WORK / "metrics"; OUT.mkdir(exist_ok=True)
 
 
 def stub(fl, stems):
     """Use the selected holdout or test stems in a temporary COCO index."""
-    tiles = f"{CW}/{fl}/tiles"
+    tiles = str(paths.site_dir(fl) / "tiles")
     imgs = [{"id": i, "file_name": f"{stem}.png", "height": 1024, "width": 1024}
             for i, stem in enumerate(sorted(stems))]
     fp = paths.WORK / "tmp" / f"m2f_{NAME}_{fl}.json"
@@ -51,13 +49,13 @@ def predict(img_dir, ann):
 
 
 val = {f.stem for f, _, _ in split()["val"]}
-for fl in ["C", *FLIGHTS]:
-    gt = EIO.load_gt(fl, want_cwd=True, stems=val if fl == "C" else None)
+for fl in ["A", *FLIGHTS]:
+    gt = EIO.load_gt(fl, want_cwd=True, stems=val if fl == "A" else None)
     img, ann = stub(fl, gt)
     predictions = predict(img, ann)
     if gt.keys() != predictions.keys():
         raise ValueError(f"Mask2Former prediction stems differ on {fl}")
-    if fl == "C":
+    if fl == "A":
         cstar, _ = SP.pick_cstar(gt, predictions, SP.obbs_of(gt))
     else:
         metrics = SP.six_metrics(gt, predictions, cstar)

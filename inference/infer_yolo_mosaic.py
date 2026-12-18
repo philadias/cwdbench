@@ -18,7 +18,7 @@ ACC_STEM_RE = re.compile(r"^acc_(?P<flight>\d{6})_(?P<frame>\d{6})_y(?P<y>\d+)_x
 ACC_FRAME_RE = re.compile(
     r"^(?P<date>\d{8})-(?P<flight>\d{6})-cam\d+-\d+-(?P<frame>\d{6})-\d+\.(?:jpg|jpeg)$"
 )
-DEFAULT_TILES = Path(f"{paths.TILES}/A/tiles")
+DEFAULT_TILES = paths.site_dir("B") / "tiles"
 DEFAULT_INDEX = paths.VERIFIED_DATA / "ortho_tiles_4096_labelled/tiles_index.csv"
 DEFAULT_WEIGHTS = paths.SEGMENTATION_WEIGHTS / "yolo11n_seg/seed_1/best.pt"
 DEFAULT_ACC_FRAME_GEOM = paths.input_path("acc_prep/acc_frame_geom.csv")

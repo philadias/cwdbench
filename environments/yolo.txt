@@ -1,0 +1,11 @@
+# Install the PyTorch pair from the setup guide first.
+torch==2.5.1
+torchvision==0.20.1
+ultralytics==8.4.60
+numpy==2.4.4
+scipy==1.18.0
+opencv-python==5.0.0.93
+matplotlib==3.11.0
+pillow==12.2.0
+pycocotools==2.0.11
+PyYAML==6.0.3

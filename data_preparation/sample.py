@@ -7,14 +7,13 @@ import sys, json, shutil
 from pathlib import Path
 import numpy as np, cv2
 from evaluation import io as EIO
-CW = str(paths.TILES)
 OUT = paths.WORK / "sample_dataset"
 OUT.mkdir(parents=True)
 
-# (folder name [paper], internal key, lidar-CHM dir | None, dsmdtm dir | None, has_masks, target log count)
+# (folder name [paper], site, lidar-CHM dir | None, dsmdtm dir | None, has_masks, target log count)
 FLIGHTS = [
-    ("Woodfin-A_train", "C", "chm_overlays_pc", "chm_overlays_dsmdtm", True, 15),
-    ("Woodfin-B_test", "A", "chm_overlays", "chm_overlays_dsmdtm", True, 12),
+    ("Woodfin-A_train", "A", "chm_overlays_pc", "chm_overlays_dsmdtm", True, 15),
+    ("Woodfin-B_test", "B", "chm_overlays", "chm_overlays_dsmdtm", True, 12),
     ("ACC_test", "ACC", "chm_overlays_pc", None, True, 8),
     ("deadtrees.earth_test", "deadtree_all", None, None, True, 12),
     ("NC_test", "NC", None, None, False, None),
@@ -44,7 +43,8 @@ def draw_viz(rgb, obbs, masks):
 
 summary = {}
 for folder, fl, lidar, dsm, has_masks, target in FLIGHTS:
-    gt = EIO.load_gt(fl, f"{CW}/{fl}/tiles", want_cwd=has_masks)
+    site = paths.site_dir(fl)
+    gt = EIO.load_gt(fl, want_cwd=has_masks)
     tiles = pick(gt, target)
     d = OUT / folder
     (d / "images").mkdir(parents=True); (d / "obb").mkdir(); (d / "viz").mkdir(); (d / "annotations_labelme").mkdir()
@@ -53,10 +53,10 @@ for folder, fl, lidar, dsm, has_masks, target in FLIGHTS:
     if dsm: (d / "chm_dsmdtm").mkdir()
     rows = []
     for st in tiles:
-        rgb = cv2.cvtColor(cv2.imread(f"{CW}/{fl}/tiles/{st}.png"), cv2.COLOR_BGR2RGB)
+        rgb = cv2.cvtColor(cv2.imread(f"{site}/tiles/{st}.png"), cv2.COLOR_BGR2RGB)
         cv2.imwrite(str(d / "images" / f"{st}.png"), cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR))
         # LabelMe source json
-        js = Path(f"{CW}/{fl}/tiles/{st}.json")
+        js = Path(f"{site}/tiles/{st}.json")
         if js.exists(): shutil.copy(js, d / "annotations_labelme" / f"{st}.json")
         # OBB -> DOTA txt
         obbs = [o["poly"] for o in gt[st]["obb"]]
@@ -74,7 +74,7 @@ for folder, fl, lidar, dsm, has_masks, target in FLIGHTS:
         # CHM overlays
         for tag, ov in [("chm_lidar", lidar), ("chm_dsmdtm", dsm)]:
             if ov:
-                src = Path(f"{CW}/{fl}/{ov}/{st}.png")
+                src = Path(f"{site}/{ov}/{st}.png")
                 if src.exists(): shutil.copy(src, d / tag / f"{st}.png")
         rows.append((st, len(obbs), len(masks)))
     summary[folder] = (fl, rows, lidar, dsm, has_masks)

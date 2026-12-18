@@ -1,4 +1,5 @@
 """Small CPU checks that require only the Python standard library."""
+from collections import Counter
 import json
 import tempfile
 from pathlib import Path
@@ -40,13 +41,40 @@ class SnapshotTests(unittest.TestCase):
 
 class DatasetTests(unittest.TestCase):
     def test_published_index(self):
-        index = dataset.read_index()
+        index = dataset.read_public_index()
         self.assertEqual(len(index), 714)
         self.assertEqual(sum(int(row["obb_boxes"]) for row in index.values()), 10399)
         self.assertEqual(sum(int(row["grouped_masks"]) for row in index.values()), 9912)
 
+    def test_woodfin_layouts(self):
+        paths.WORK.mkdir(exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=paths.WORK) as directory, patch.object(
+                paths, "TILES", Path(directory)):
+            for train, test in (("A", "B"), ("C", "A")):
+                with self.subTest(train=train, test=test):
+                    (paths.TILES / train).mkdir(exist_ok=True)
+                    (paths.TILES / test).mkdir(exist_ok=True)
+                    self.assertEqual(paths.site_dir("A"), paths.TILES / train)
+                    self.assertEqual(paths.site_dir("B"), paths.TILES / test)
+                    index = dataset.read_index()
+                    counts = Counter()
+                    for name, row in index.items():
+                        if row["site"].startswith("Woodfin"):
+                            folder = row["internal_folder"]
+                            counts[row["site"], folder, row["split"]] += 1
+                            self.assertEqual(name, row["image"])
+                            self.assertEqual(Path(name).parent, Path(folder, "tiles"))
+                            self.assertEqual(Path(row["annotation"]), Path(name).with_suffix(".json"))
+                    self.assertEqual(counts, {("Woodfin A", train, "train"): 238,
+                                              ("Woodfin A", train, "val"): 40,
+                                              ("Woodfin B", test, "test"): 259})
+                    (paths.TILES / test).rmdir()
+            (paths.TILES / "B").mkdir()
+            with self.assertRaisesRegex(ValueError, "Mixed Woodfin"):
+                dataset.read_index()
+
     def test_invalid_index(self):
-        row = next(iter(dataset.read_index().values()))
+        row = next(iter(dataset.read_public_index().values()))
         manifest = json.loads((paths.ASSETS / "manifests/tiles.json").read_text())
         for change, error in [({"split": "test"}, "split"), ({"image_sha256": "0" * 64}, "manifest"),
                               ({"image": "../sample.png"}, "Invalid"), ({"site": "NC"}, "Invalid")]:
@@ -103,7 +131,10 @@ class RecipeTests(unittest.TestCase):
         self.assertEqual(early["BLANK_RGBONLY"], "1")
         self.assertEqual(gated["BLANK_RGBONLY"], "")
         self.assertEqual(gated["OV_TAG"], "_kcp020_posbias")
-        self.assertTrue(early["A_OV"].endswith("chm_overlays_dsmdtm"))
+        for env in (early, gated):
+            self.assertEqual(Path(env["A_OV"]), paths.site_dir("A") / "chm_overlays_pc")
+        self.assertEqual(Path(early["B_OV"]), paths.site_dir("B") / "chm_overlays_dsmdtm")
+        self.assertEqual(Path(gated["B_OV"]), paths.site_dir("B") / "chm_overlays")
 
 
 if __name__ == "__main__":

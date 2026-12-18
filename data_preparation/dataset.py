@@ -7,17 +7,34 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from configs import paths
 
-SITE_COUNTS = {"C": (278, 7370, 7309), "A": (259, 1827, 1839), "ACC": (97, 298, 297),
+SITE_COUNTS = {"A": (278, 7370, 7309), "B": (259, 1827, 1839), "ACC": (97, 298, 297),
                "deadtree_all": (75, 469, 467), "NC": (5, 435, 0)}
-SITE_NAMES = {"C": "Woodfin A", "A": "Woodfin B", "ACC": "ACC", "deadtree_all": "DeadTrees", "NC": "NC"}
+SITE_NAMES = {"A": "Woodfin A", "B": "Woodfin B", "ACC": "ACC", "deadtree_all": "DeadTrees", "NC": "NC"}
 INDEX = paths.ASSETS / "inputs/tiles/main_dataset.csv"
 
 
-def read_index():
-    """Check the published split against the tile manifest, even on a source-only checkout."""
+def read_public_index():
+    """Validate the released A/B split without consulting local data folders."""
     files = json.loads((paths.ASSETS / "manifests/tiles.json").read_text())
     with INDEX.open(newline="") as stream:
         return validate_index(csv.DictReader(stream), files)
+
+
+def read_index():
+    """Return the split with paths relative to the local tile root."""
+    index = read_public_index()
+    # Existing research exports use these physical paths as keys. Never change
+    # the paper site, split, counts or hashes when reading an older tile tree.
+    folders = paths.site_folders(paths.TILES)
+    if folders:
+        for row in index.values():
+            site = row["internal_folder"]
+            if site in folders:
+                row["internal_folder"] = folders[site]
+                for key in ("image", "annotation"):
+                    row[key] = folders[site] + "/" + row[key].split("/", 1)[1]
+        return {row["image"]: row for row in index.values()}
+    return index
 
 
 def validate_index(rows, files):
@@ -31,7 +48,7 @@ def validate_index(rows, files):
                 or row["annotation"] != str(image.with_suffix(".json"))):
             raise ValueError(f"Invalid or duplicate tile in main_dataset.csv: {name}")
         split = "test"
-        if site == "C":
+        if site == "A":
             match = re.search(r"_r(0[0-5])_c\d+__", image.stem)
             if not match:
                 raise ValueError(f"Invalid Woodfin A row: {name}")
@@ -56,8 +73,12 @@ def validate_index(rows, files):
     return index
 
 
-def tiles(flight):
-    for annotation in sorted((paths.TILES / flight / "tiles").glob("*.json")):
+def tiles(site):
+    return _tiles(paths.site_dir(site))
+
+
+def _tiles(folder):
+    for annotation in sorted((folder / "tiles").glob("*.json")):
         doc = json.loads(annotation.read_text())
         shapes = doc.get("shapes", [])
         if any(s.get("label") == "bad_image" for s in shapes):
@@ -78,8 +99,9 @@ def tiles(flight):
 
 
 def indexed_tiles(site, index, check_hashes=False):
+    """Read one physical internal_folder from read_index(), verifying membership."""
     remaining = {k for k, row in index.items() if row["internal_folder"] == site}
-    for image, boxes, groups in tiles(site):
+    for image, boxes, groups in _tiles(paths.TILES / site):
         key = str(image.relative_to(paths.TILES))
         if key not in remaining:
             raise ValueError(f"Unindexed tile: {image}")
@@ -101,8 +123,8 @@ def indexed_tiles(site, index, check_hashes=False):
 def split():
     index = read_index()
     result = {"train": [], "val": [], "test": []}
-    for site in ("C", "A"):
-        for name, item in indexed_tiles(site, index):
+    for site in ("A", "B"):
+        for name, item in indexed_tiles(paths.site_dir(site).name, index):
             result[name].append(item)
     return result
 
@@ -115,7 +137,7 @@ def audit():
     index = read_index()
     for site in SITE_COUNTS:
         groups = defaultdict(list)
-        for name, item in indexed_tiles(site, index, check_hashes=True):
+        for name, item in indexed_tiles(paths.site_dir(site).name, index, check_hashes=True):
             groups[name].append(item)
         for name, items in groups.items():
             print(SITE_NAMES[site], name, counts(items), "tiles, OBBs, grouped masks")
@@ -137,7 +159,7 @@ def coco_annotation(polys, iid, aid):
 
 def prepare(fmt):
     split_items = split()
-    root = paths.DATA / ("cwd_CtoA" + {"obb": "", "seg": "_seg", "dota": "_dota", "coco": "_coco"}[fmt])
+    root = paths.DATA / ("cwd_AtoB" + {"obb": "", "seg": "_seg", "dota": "_dota", "coco": "_coco"}[fmt])
     yolo = fmt in ("obb", "seg")
     for name, items in split_items.items():
         if not items:

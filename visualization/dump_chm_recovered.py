@@ -11,16 +11,16 @@ from pathlib import Path
 import numpy as np, cv2
 from evaluation import io as EIO
 import torch
-from visualization.viz_chm_help_hurt import CW, OV, dev, six, iou, predict
+from visualization.viz_chm_help_hurt import OV, dev, six, iou, predict
 
 OUT = paths.FIGURES / "chm_examples/ACC_recovered"
 FL, OVDIR = "ACC", "chm_overlays_pc"
 CONF, T_HIT, T_MISS, EXCL = 0.25, 0.35, 0.15, 0.30
 
-gt = EIO.load_gt(FL, f"{CW}/{FL}/tiles", want_cwd=False)
+gt = EIO.load_gt(FL, want_cwd=False)
 cases = []
 for st in sorted(gt):
-    t, rgb, ov = six(f"{CW}/{FL}/tiles/{st}.png", f"{CW}/{FL}/{OVDIR}/{st}.png")
+    t, rgb, ov = six(f"{paths.site_dir(FL)}/tiles/{st}.png", f"{paths.site_dir(FL)}/{OVDIR}/{st}.png")
     tt = torch.from_numpy(t.transpose(2,0,1)).unsqueeze(0).to(dev)
     pon = [p for p, _ in predict(tt, True)]
     poff = [p for p, _ in predict(tt, False)]

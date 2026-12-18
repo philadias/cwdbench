@@ -1,0 +1,8 @@
+-r detectors-common.txt
+mmcv-full==1.7.2
+mmdet==2.28.2
+yapf==0.32.0
+e2cnn==0.2.3
+timm==0.9.16
+rasterio==1.4.4
+pyproj==3.7.0

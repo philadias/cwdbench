@@ -1,4 +1,4 @@
-"""F1 over (log length x aspect ratio), one heatmap per detector, flights A and ACC.
+"""F1 over (log length x aspect ratio), one heatmap per detector, flights B and ACC.
 
 Unlike the recall/detectability heatmap, F1 needs an operating point: predictions are thresholded at
 each model's val-selected c* (from metrics.json / acc_metrics.json), matched to GT greedily at rotated
@@ -6,7 +6,7 @@ IoU >= 0.5. Per (length x aspect) bin:
   recall(b)    = matched GT in bin b / all GT in bin b          (GT binned by GT geometry)
   precision(b) = TP preds in bin b / all kept preds in bin b    (preds binned by their own geometry)
   F1(b)        = 2PR/(P+R)
-Cells with GT n < 15 drawn hollow. Renders figs/f1_size_aspect_{A,ACC}.png.  Run: envs/cu121 python.
+Cells with GT n < 15 drawn hollow. Renders figs/f1_size_aspect_{B,ACC}.png.  Run: envs/cu121 python.
 """
 from configs import paths
 import json, pickle
@@ -32,8 +32,8 @@ MODELS = [("YOLO11n", "yolo11n", "yolo11n_cA"), ("RTMDet-R", "rtmdet_r", "rtmdet
 # optional CLI filter: comma-separated pkl basenames (e.g. "yolo11n,o2_rtdetr,rtmdet_r,orientedformer")
 if len(sys.argv) > 1:
     _sel = sys.argv[1].split(","); MODELS = [m for m in MODELS if m[1] in _sel]
-TILES = {"A": f"{paths.TILES}/A/tiles",
-         "ACC": f"{paths.TILES}/ACC/tiles"}
+TILES = {"B": paths.site_dir("B") / "tiles",
+         "ACC": paths.site_dir("ACC") / "tiles"}
 SURFACE, INK, INK2 = "#fcfcfb", "#0b0b0b", "#52514e"
 GREEN = ["#e6f2df", "#cfe8c2", "#b3d99f", "#93c877", "#72b451", "#549f36", "#3d8a28", "#2c751f",
          "#1f6018", "#164c12", "#0e3a0d"]
@@ -53,7 +53,7 @@ def bin_of(poly):
 
 
 def cstar(rundir, flight):
-    j = f"{paths.RUNS}/{rundir}_s0/{'metrics' if flight == 'A' else 'acc_metrics'}.json"
+    j = f"{paths.RUNS}/{rundir}_s0/{'metrics' if flight == 'B' else 'acc_metrics'}.json"
     return json.load(open(j))["c_star"]
 
 
@@ -118,11 +118,11 @@ def render(flight, panels, N):
     print(f"[fig] {out}")
 
 
-for flight in ("A", "ACC"):
+for flight in ("B", "ACC"):
     gt = EIO.load_gt(flight, TILES[flight], want_cwd=False)
     panels = []
     for name, base, rundir in MODELS:
-        pk = PRED / f"{base}_{flight}.pkl"
+        pk = PRED / f"{base}_{paths.ARCHIVE_FLIGHTS.get(flight, flight)}.pkl"
         if not pk.exists(): raise FileNotFoundError(pk)
         preds = pickle.load(open(pk, "rb"))
         cs = cstar(rundir, flight)

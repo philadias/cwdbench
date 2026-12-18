@@ -1,0 +1,18 @@
+# Install the PyTorch pair from the setup guide first.
+torch==2.9.1
+torchvision==0.24.1
+transformers==4.57.3
+timm==1.0.22
+tensorboard==2.20.0
+albumentations==2.0.8
+numpy==2.2.6
+scipy==1.16.3
+opencv-python-headless==4.12.0.88
+pillow==12.0.0
+pycocotools==2.0.10
+PyYAML==6.0.3
+tqdm
+# Tiling, height overlays and the site map
+rasterio==1.4.4
+pyproj==3.7.2
+matplotlib==3.10.8

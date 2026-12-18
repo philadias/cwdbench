@@ -1,7 +1,7 @@
-"""Examples of CHM helping (ACC) and misguiding (A). One gated fusion model, predicted CHM-on vs
+"""Examples of CHM helping (ACC) and misguiding (Woodfin B). One gated fusion model, predicted CHM-on vs
 CHM-off (chm_off toggle) on each tile. Per GT box compare best rotated-IoU with/without CHM:
   HELP  (ACC): recovered only with CHM   (iou_on>=T_hit, iou_off<T_miss)
-  HURT  (A):   lost with CHM              (iou_off>=T_hit, iou_on<T_miss)  OR CHM-only false positive
+  HURT  (Woodfin B):   lost with CHM              (iou_off>=T_hit, iou_on<T_miss)  OR CHM-only false positive
 Renders crops: RGB + GT(cyan) + CHM-off preds(red) + CHM-on preds(green), beside the CHM overlay crop.
 envs/cu121 python viz_chm_help_hurt.py
 """
@@ -18,9 +18,8 @@ import torch
 from ultralytics.utils.nms import non_max_suppression
 from evaluation import io as EIO
 
-CW = str(paths.TILES)
 CKPT = str(paths.FUSION_WEIGHTS / "figure_8/seed_0/best.pt")
-OV = {"A": "chm_overlays", "ACC": "chm_overlays_pc"}
+OV = {"B": "chm_overlays", "ACC": "chm_overlays_pc"}
 OUT = paths.FIGURES; OUT.mkdir(parents=True, exist_ok=True)
 CONF, T_HIT, T_MISS = 0.25, 0.40, 0.15
 dev = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
@@ -68,13 +67,13 @@ def best_iou(g, preds):
 
 
 def scan(fl, want):     # want='help' or 'hurt'
-    gt = EIO.load_gt(fl, f"{CW}/{fl}/tiles", want_cwd=False)
+    gt = EIO.load_gt(fl, want_cwd=False)
     stems = sorted(gt)
-    if fl == "A":
+    if fl == "B":
         stems = stems[:120]
     hits = []
     for st in stems:
-        t, rgb, ov = six(f"{CW}/{fl}/tiles/{st}.png", f"{CW}/{fl}/{OV[fl]}/{st}.png")
+        t, rgb, ov = six(f"{paths.site_dir(fl)}/tiles/{st}.png", f"{paths.site_dir(fl)}/{OV[fl]}/{st}.png")
         tt = torch.from_numpy(t.transpose(2, 0, 1)).unsqueeze(0).to(dev)
         pon = predict(tt, True); poff = predict(tt, False)
         for g in [o["poly"] for o in gt[st]["obb"]]:
@@ -127,5 +126,5 @@ def render(picks, title, fname, oncolor_label):
 
 if __name__ == "__main__":
     render(scan("ACC", "help"), "CHM helps on ACC: log recovered only with CHM", "chm_helps_acc", "CHM-on")
-    render(scan("A", "hurt"), "CHM misguides on A: log lost when CHM is added", "chm_hurts_a", "CHM-on")
+    render(scan("B", "hurt"), "CHM misguides on Woodfin B", "chm_hurts_b", "CHM-on")
     print("=== CHM HELP/HURT DONE ===", flush=True)

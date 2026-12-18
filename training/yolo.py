@@ -8,7 +8,7 @@ from training.recipes import YOLO as RECIPES
 def main(model, seed):
     prefix, weights, batch = RECIPES[model]
     obb = model == "yolo11n"
-    data = paths.DATA / ("cwd_CtoA/cwd.yaml" if obb else "cwd_CtoA_seg/cwd_seg.yaml")
+    data = paths.DATA / ("cwd_AtoB/cwd.yaml" if obb else "cwd_AtoB_seg/cwd_seg.yaml")
     for file in (data, weights):
         if not file.is_file():
             raise FileNotFoundError(file)

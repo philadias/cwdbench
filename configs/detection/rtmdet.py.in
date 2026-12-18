@@ -12,7 +12,7 @@ custom_hooks = [
         type='EMAHook',
         update_buffers=True),
 ]
-data_root = '@DATA@/cwd_CtoA_dota/'
+data_root = '@DATA@/cwd_AtoB_dota/'
 dataset_type = 'YOLOv5DOTADataset'
 deepen_factor = 1.0
 default_hooks = dict(
@@ -190,7 +190,7 @@ test_dataloader = dict(
         batch_shapes_cfg=None,
         data_prefix=dict(img_path='test/images/'),
         data_root=
-        '@DATA@/cwd_CtoA_dota/',
+        '@DATA@/cwd_AtoB_dota/',
         metainfo=dict(classes=('cwd', )),
         pipeline=[
             dict(backend_args=None, type='LoadImageFromFile'),
@@ -273,7 +273,7 @@ train_dataloader = dict(
         ann_file='train/annfiles/',
         data_prefix=dict(img_path='train/images/'),
         data_root=
-        '@DATA@/cwd_CtoA_dota/',
+        '@DATA@/cwd_AtoB_dota/',
         filter_cfg=dict(filter_empty_gt=True),
         metainfo=dict(classes=('cwd', )),
         pipeline=[
@@ -375,7 +375,7 @@ val_dataloader = dict(
         batch_shapes_cfg=None,
         data_prefix=dict(img_path='val/images/'),
         data_root=
-        '@DATA@/cwd_CtoA_dota/',
+        '@DATA@/cwd_AtoB_dota/',
         metainfo=dict(classes=('cwd', )),
         pipeline=[
             dict(backend_args=None, type='LoadImageFromFile'),
@@ -467,4 +467,4 @@ visualizer = dict(
     ])
 weight_decay = 0.05
 widen_factor = 1.0
-work_dir = '@TRAIN@/rtmdet_r_cwd_cA_s@SEED@'
+work_dir = '@TRAIN@/rtmdet_r_cwd_AtoB_s@SEED@'

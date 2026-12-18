@@ -18,24 +18,24 @@ Eight differences in Table 1 and the repeated RGB baseline difference in Table 2
 The first field of each observation identifies its source relative to a configured directory. Remaining fields use the following order.
 
 - Detection records contain AP25, AP50, P, R, F1, Pinst, Rinst, Finst, Fline, ground-truth count and confidence. Missing metadata stays null. The five `old_subset` records are diagnostic only.
-- Fusion records contain AP50 and Finst from individual `RESULT` lines in `eval_5seed_results.txt` and `eval_5seed_results2.txt`. The second log supplies gated HR with positional bias. The historical tag `A100` was retained by the full-flight launcher. CHM-disabled early fusion uses a constant 114 overlay. Gated fusion switches off the residual. The DSM–DTM jobs retain the archived validation overlay choice on C.
+- Fusion records contain AP50 and Finst from individual `RESULT` lines in `eval_5seed_results.txt` and `eval_5seed_results2.txt`. The second log supplies gated HR with positional bias. The historical tag `A100` was retained by the full-flight launcher. CHM-disabled early fusion uses a constant 114 overlay. Gated fusion switches off the residual. The DSM–DTM runs use the LiDAR overlay for Woodfin A validation, as in the original experiments.
 - Mask records contain mask AP25, mask AP50, IoUbox and instance count. The archived YOLO11n row matches seed 1 on all three sites. This seed also has the highest Site B AP50 of the five. Treat this as a single selected run. The files alone cannot establish when the seed was selected. Report all seeds for a new comparison. SAM receives ground-truth boxes and is an oracle comparison.
 
 Means and population standard deviations use Python's `statistics` module on the available precision for each observation. Values are displayed to three decimals. The benchmark table inputs are frozen separately from any new measurements.
 
 ## Labels and protocols
 
-| Paper label | Internal flight | Usable tiles | OBBs | Grouped masks |
+| Paper label | Folder | Usable tiles | OBBs | Grouped masks |
 |---|---|---:|---:|---:|
-| Woodfin A, train | C | 238 | 5,956 | 5,892 |
-| Woodfin A, validation | C | 40 | 1,414 | 1,417 |
-| Woodfin B, test | A | 259 | 1,827 | 1,839 |
+| Woodfin A, train | A | 238 | 5,956 | 5,892 |
+| Woodfin A, validation | A | 40 | 1,414 | 1,417 |
+| Woodfin B, test | B | 259 | 1,827 | 1,839 |
 | ACC | ACC | 97 | 298 | 297 |
 | DeadTrees | deadtree_all | 75 | 469 | 467 |
 | NC | NC | 5 | 435 | 0 |
 | Total | | 714 | 10,399 | 9,912 |
 
-The current split excludes tiles containing `bad_image` and holds out the highest parent row in C. NC uses 342-pixel native windows overlapping by 96 pixels, 80 crops in total. The merger adds the crop offsets, applies a confidence floor of 0.05 and uses rotated NMS at 0.3. NC figure predictions and the sliced benchmark are separate artifacts.
+The current split excludes tiles containing `bad_image` and reserves row `r05` of Woodfin A for validation. NC uses 342-pixel native windows overlapping by 96 pixels, 80 crops in total. The merger adds the crop offsets, applies a confidence floor of 0.05 and uses rotated NMS at 0.3. NC figure predictions and the sliced benchmark are separate artifacts.
 
 **Site B labels have changed.** All 40 archived detector records count 1,840 ground-truth boxes. The current labels have 1,827. Eight archived tiles now carry `bad_image`. The archived YOLO export has 1,854 boxes over 267 tiles. The DOTA export has 1,840 on 267 tiles, including five retained tiles whose counts differ from current labels. The [affected tile list](../results/evidence/site_b_labels.csv) records differences in counts only. Blank cells mean exclusion from the current set. Coordinates can also differ on tiles with the same counts.
 
@@ -43,7 +43,7 @@ The current split excludes tiles containing `bad_image` and holds out the highes
 
 **Operating point.** The archived evaluator selected box P/R/F1 at the best F1 on the evaluated predictions. The passed threshold controlled correspondence. NC used 0.25 for correspondence. New evaluations apply one threshold to both blocks. Supply a validation prediction file to select it on the 40 held-out tiles, or supply an explicit confidence. AP still uses the ranked curve. `--legacy-best-f1` is available for historical comparisons.
 
-**Mask2Former.** The old COCO builder assigned all C tiles to training and A to validation. The archived COCO files contain 278 training and 259 validation images. This creates a risk of selecting checkpoints on test data. The new builder uses the same spatial holdout as the detectors. The old segmentation evaluator also used all of C for mask recovery confidence. New model runs select it on C validation. These changes need a fresh experiment before comparing the new protocol with the original results.
+**Mask2Former.** The archived COCO files used all 278 Woodfin A images for training and all 259 Woodfin B images for validation. This created a risk of selecting checkpoints on test data. The original segmentation evaluator also chose the mask recovery threshold using all of Woodfin A. The current code uses 238 Woodfin A tiles for training and 40 for validation and threshold selection. Woodfin B is reserved for testing. These changes need a fresh experiment before comparing the new protocol with the original results.
 
 ## Executed checks
 

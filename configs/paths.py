@@ -1,6 +1,7 @@
 """Configurable data roots. Archived inputs stay separate from new jobs."""
 import csv
 import os
+import sys
 from functools import lru_cache
 from pathlib import Path
 
@@ -86,6 +87,27 @@ def input_path(relative):
 
 
 TILES = location("TILES", ASSETS / "inputs/tiles")
+
+# Public labels are stable even when reading the original research folders.
+ARCHIVE_FLIGHTS = {"A": "C", "B": "A"}
+
+
+def site_folders(root):
+    """Map public Woodfin names to disk only for a pre-release tile tree."""
+    if not (root / "C").is_dir():
+        return {}
+    if (root / "B").is_dir():
+        raise ValueError(f"Mixed Woodfin layouts in {root}. Keep the released A/B folders together.")
+    return ARCHIVE_FLIGHTS
+
+
+def site_dir(site):
+    """Return the directory containing a site's RGB tiles and height overlays."""
+    if site == "C":
+        raise ValueError("Use A for Woodfin training and validation or B for testing.")
+    return TILES / site_folders(TILES).get(site, site)
+
+
 # Historical runs in research_archive are incomplete. Use the verified inputs
 # even if a legacy shortcut is restored in the workspace.
 ARCHIVE = location("ARCHIVE", ASSETS / "inputs" / "final_codebase")
@@ -100,6 +122,14 @@ CHM = location("CHM", ASSETS / "inputs" / "chm_fusion")
 OVERLAY = location("OVERLAY", CHM / "runs/overlay")
 C2A = location("C2A", ASSETS / "inputs/cwd_experiments/c2a")
 SAM = location("SAM", C2A / "sam_preds")
+
+
+def sam_prediction(site, variant):
+    """Only the frozen research cache uses the original flight identifiers."""
+    if SAM == C2A / "sam_preds" and not (SAM / f"sam_B_{variant}.pkl").is_file():
+        site = ARCHIVE_FLIGHTS.get(site, site)
+    return SAM / f"sam_{site}_{variant}.pkl"
+
 
 # Trained checkpoints are independent of the historical metric and log folders.
 WEIGHT_ROOT = location("WEIGHT_ROOT", ASSETS / "weights")
@@ -121,11 +151,28 @@ TRAIN = WORK / "runs"
 FIGURES = WORK / "figures"
 SLICES = WORK / "NC_sliced"
 
+# User-facing names for the environments selected by the training recipes.
+ENV_NAMES = {
+    "cu121": "yolo", "tcd_env": "mask2former", "samgeo_env": "sam2",
+    "alserver_yolo": "geometry", "labelme": "labelme",
+    **{name: name for name in DETECTOR_LIBS},
+}
+
 
 def python(env):
-    base = SHARED if env in ("samgeo_env", "tcd_env", "alserver_yolo", "m2f") else WS
     # Preserve the interpreter symlink so Python discovers its virtual environment.
-    return Path(os.environ.get("CWD_PY_" + env.upper(), base / "envs" / env / "bin/python")).absolute()
+    override = os.environ.get("CWD_PY_" + env.upper())
+    if override:
+        return Path(override).expanduser().absolute()
+    if env in ENV_NAMES:
+        folder = WORK / "labelme-env" if env == "labelme" else WORK / "envs" / ENV_NAMES[env]
+        local = folder / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
+        if local.is_file():
+            return local
+    if env == "labelme":
+        return Path(sys.executable)
+    base = SHARED if env in ("samgeo_env", "tcd_env", "alserver_yolo", "m2f") else WS
+    return base / "envs" / env / "bin/python"
 
 
 def environment():

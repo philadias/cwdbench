@@ -17,10 +17,8 @@ import matplotlib.pyplot as plt
 from matplotlib import gridspec
 from evaluation import io as EIO
 
-CW = str(paths.TILES)
-SAM = paths.SAM
 FIGS = paths.FIGURES; FIGS.mkdir(parents=True, exist_ok=True)
-FL = "A"
+FL = "B"
 
 
 def tub(m):                                  # tubularity = elongation of the mask's minAreaRect
@@ -38,9 +36,9 @@ def obb_rasters(polys, shape):
     return out
 
 
-gt = EIO.load_gt(FL, f"{CW}/{FL}/tiles", want_cwd=True)
-amax = pickle.load(open(SAM / f"sam_{FL}_argmax.pkl", "rb"))
-logn = pickle.load(open(SAM / f"sam_{FL}_logness.pkl", "rb"))
+gt = EIO.load_gt(FL, want_cwd=True)
+amax = pickle.load(open(paths.sam_prediction(FL, "argmax"), "rb"))
+logn = pickle.load(open(paths.sam_prediction(FL, "logness"), "rb"))
 
 cand = []
 for st, d in gt.items():
@@ -96,7 +94,7 @@ fig.suptitle("SAM mask selection for thin logs:  argmax (max SAM-IoU)  vs  logne
 img_cache = {}
 for row, c in enumerate(picks):
     if c["st"] not in img_cache:
-        img_cache[c["st"]] = cv2.cvtColor(cv2.imread(f"{CW}/{FL}/tiles/{c['st']}.png"), cv2.COLOR_BGR2RGB)
+        img_cache[c["st"]] = cv2.cvtColor(cv2.imread(f"{paths.site_dir(FL)}/tiles/{c['st']}.png"), cv2.COLOR_BGR2RGB)
     img = img_cache[c["st"]]
     ys, xs = np.where(c["B"]); PAD = 40
     x0, x1 = max(xs.min() - PAD, 0), min(xs.max() + PAD, img.shape[1])
@@ -125,7 +123,7 @@ for row, c in enumerate(picks):
              f"argmax keeps a compact blob (tubularity {c['ta']:.1f}) → recovers only {c['Ra']*100:.0f}%;   "
              f"logness keeps the tubular candidate (tubularity {c['tl']:.1f}) → recovers {c['Rl']*100:.0f}%   ·   GT log tubularity {c['tg']:.1f}",
              ha="center", fontsize=8.7, color="#444")
-fig.text(0.5, 0.004, "cyan = GT log outline   ·   red = selected SAM-argmax mask   ·   green = selected SAM-logness mask   ·   flight A",
+fig.text(0.5, 0.004, "cyan = GT log outline   ·   red = selected SAM-argmax mask   ·   green = selected SAM-logness mask   ·   Woodfin B",
          ha="center", fontsize=9, color="#333")
 fig.savefig(FIGS / "sam_logness_vs_argmax.png", dpi=200, bbox_inches="tight")
 fig.savefig(FIGS / "sam_logness_vs_argmax.pdf", bbox_inches="tight")

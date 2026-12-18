@@ -2,7 +2,7 @@
   argmax  = keep SAM's argmax-IoU candidate
   logness = pick the most tubular candidate (tie-break SAM score), the log-ness rule
 Saves {stem: [(mask_bool(1024,1024), score)...]} pkl per (flight, variant) for the recovery metric.
-    python3 bench.py sam-predict A,ACC,deadtree_all
+    python3 bench.py sam-predict B,ACC,deadtree_all
 """
 from configs import paths
 import sys, json, glob, pickle
@@ -11,9 +11,10 @@ import numpy as np, cv2, torch
 from data_preparation.sam_masks.annotations import (logness, PAD, CLOSE_K, MIN_PIX, L_MIN, CLIP_ALONG, CLIP_ACROSS)
 from data_preparation.sam_masks.predictor import load_predictor
 
-CW = str(paths.TILES)
 OUT = paths.WORK / "sam_preds"; OUT.mkdir(exist_ok=True)
-FLIGHTS = sys.argv[1].split(",") if len(sys.argv) > 1 else ["A", "ACC", "deadtree_all"]
+FLIGHTS = sys.argv[1].split(",") if len(sys.argv) > 1 else ["B", "ACC", "deadtree_all"]
+if not set(FLIGHTS) <= {"A", "B", "ACC", "deadtree_all"}:
+    raise SystemExit("Use A for Woodfin training and validation, or B, ACC and deadtree_all for testing.")
 predictor = load_predictor("cuda")
 
 
@@ -65,12 +66,13 @@ def read_obbs(jp):
 
 
 for fl in FLIGHTS:
+    tiles = paths.site_dir(fl) / "tiles"
     for use_logness in (False, True):
         var = "logness" if use_logness else "argmax"
         out = {}
-        for jp in sorted(glob.glob(f"{CW}/{fl}/tiles/*.json")):
+        for jp in sorted(glob.glob(f"{tiles}/*.json")):
             stem = Path(jp).stem
-            img = cv2.cvtColor(cv2.imread(f"{CW}/{fl}/tiles/{stem}.png"), cv2.COLOR_BGR2RGB)
+            img = cv2.cvtColor(cv2.imread(f"{tiles}/{stem}.png"), cv2.COLOR_BGR2RGB)
             insts = []
             for obb in read_obbs(jp):
                 ms, sc = masks_from_obb(img, obb, use_logness)

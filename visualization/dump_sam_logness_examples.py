@@ -11,11 +11,9 @@ from pathlib import Path
 import numpy as np, cv2
 from evaluation import io as EIO
 
-CW = str(paths.TILES)
-SAM = paths.SAM
 OUT = paths.FIGURES / "sam_logness_examples"
 OUT.mkdir(parents=True, exist_ok=True)
-FL = "A"; NMAX = 10
+FL = "B"; NMAX = 10
 
 
 def tub(m):
@@ -42,9 +40,9 @@ def overlay(base, m, color):
     return c
 
 
-gt = EIO.load_gt(FL, f"{CW}/{FL}/tiles", want_cwd=True)
-amax = pickle.load(open(SAM / f"sam_{FL}_argmax.pkl", "rb"))
-logn = pickle.load(open(SAM / f"sam_{FL}_logness.pkl", "rb"))
+gt = EIO.load_gt(FL, want_cwd=True)
+amax = pickle.load(open(paths.sam_prediction(FL, "argmax"), "rb"))
+logn = pickle.load(open(paths.sam_prediction(FL, "logness"), "rb"))
 
 cand = []
 for st, d in gt.items():
@@ -87,7 +85,7 @@ for c in cand:
         break
 
 for idx, c in enumerate(picks):
-    img = cv2.cvtColor(cv2.imread(f"{CW}/{FL}/tiles/{c['st']}.png"), cv2.COLOR_BGR2RGB)
+    img = cv2.cvtColor(cv2.imread(f"{paths.site_dir(FL)}/tiles/{c['st']}.png"), cv2.COLOR_BGR2RGB)
     ys, xs = np.where(c["B"]); PAD = 45
     x0, x1 = max(xs.min() - PAD, 0), min(xs.max() + PAD, img.shape[1])
     y0, y1 = max(ys.min() - PAD, 0), min(ys.max() + PAD, img.shape[0])

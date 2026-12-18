@@ -1,4 +1,4 @@
-"""Dump individual example images (not grids): ~10 ACC 'CHM helps' + ~10 A 'CHM misguides'.
+"""Dump individual example images (not grids): ~10 ACC 'CHM helps' + ~10 Woodfin B 'CHM misguides'.
 Per example folder ex##_<stem>/:  rgb.png (GT cyan + CHM-off red + CHM-on green) , chm.png (overlay + GT box).
 envs/cu121 python dump_chm_examples.py
 """
@@ -8,16 +8,16 @@ from pathlib import Path
 import numpy as np, cv2
 from evaluation import io as EIO
 import torch
-from visualization.viz_chm_help_hurt import CW, OV, dev, six, iou, predict
+from visualization.viz_chm_help_hurt import OV, dev, six, iou, predict
 
 OUT = paths.FIGURES / "chm_examples"
 CONF, T_HIT, T_MISS = 0.25, 0.40, 0.15
 
 def dump(fl, want, ntarget=10):
-    gt = EIO.load_gt(fl, f"{CW}/{fl}/tiles", want_cwd=False); stems = sorted(gt)
+    gt = EIO.load_gt(fl, want_cwd=False); stems = sorted(gt)
     hits = []
     for st in stems:
-        t, rgb, ov = six(f"{CW}/{fl}/tiles/{st}.png", f"{CW}/{fl}/{OV[fl]}/{st}.png")
+        t, rgb, ov = six(f"{paths.site_dir(fl)}/tiles/{st}.png", f"{paths.site_dir(fl)}/{OV[fl]}/{st}.png")
         tt = torch.from_numpy(t.transpose(2,0,1)).unsqueeze(0).to(dev)
         pon = predict(tt, True); poff = predict(tt, False)
         for g in [o["poly"] for o in gt[st]["obb"]]:
@@ -49,7 +49,7 @@ def dump(fl, want, ntarget=10):
         cv2.imwrite(str(dd/"rgb.png"), cv2.cvtColor(rc, cv2.COLOR_RGB2BGR))
         cv2.imwrite(str(dd/"raw.png"), cv2.cvtColor(rgb[y0:y1,x0:x1], cv2.COLOR_RGB2BGR))
         cv2.imwrite(str(dd/"chm.png"), cv2.cvtColor(oc, cv2.COLOR_RGB2BGR))
-        dsp=f"{CW}/{fl}/chm_overlays_dsmdtm/{st}.png"      # add dsmdtm overlay crop (same crop + GT box)
+        dsp=f"{paths.site_dir(fl)}/chm_overlays_dsmdtm/{st}.png"      # add dsmdtm overlay crop (same crop + GT box)
         if Path(dsp).exists():
             dov=cv2.cvtColor(cv2.imread(dsp),cv2.COLOR_BGR2RGB); dc=dov[y0:y1,x0:x1].copy()
             cv2.polylines(dc,[(g-off).astype(int)],True,(0,220,255),2)
@@ -59,5 +59,5 @@ def dump(fl, want, ntarget=10):
 
 
 dump("ACC", "help", 10)
-dump("A", "hurt", 10)
+dump("B", "hurt", 10)
 print("=== DUMP DONE ===", flush=True)

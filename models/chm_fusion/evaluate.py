@@ -12,12 +12,11 @@ from evaluation import io as EIO, metrics as M
 import os
 CKPT, SEED = sys.argv[1], sys.argv[2]
 dev = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
-CW = str(paths.TILES)
 from data_preparation.dataset import split
-gt_a = EIO.load_gt("A", f"{CW}/A/tiles", want_cwd=False)
-CLEAN = sorted(gt_a)
-gt_acc = EIO.load_gt("ACC", f"{CW}/ACC/tiles", want_cwd=False); acc_stems = sorted(gt_acc)
-gt_c = EIO.load_gt("C", f"{CW}/C/tiles", want_cwd=False)
+gt_test = EIO.load_gt("B", want_cwd=False)
+CLEAN = sorted(gt_test)
+gt_acc = EIO.load_gt("ACC", want_cwd=False); acc_stems = sorted(gt_acc)
+gt_val = EIO.load_gt("A", want_cwd=False)
 val_stems = [f.stem for f, _, _ in split()["val"]]
 
 model = torch.load(CKPT, map_location="cpu", weights_only=False)["model"].float().to(dev).eval()
@@ -53,14 +52,14 @@ def predict(stems, tiles, ovdir, use_ov, conf=0.001):
     return out
 
 
-A_OV = os.environ.get("A_OV", f"{CW}/A/chm_overlays")            # overlay dir overrides (dsmdtm eval)
-ACC_OV = os.environ.get("ACC_OV", f"{CW}/ACC/chm_overlays_pc")
-C_OV = os.environ.get("C_OV", f"{CW}/C/chm_overlays_pc")
+B_OV = os.environ.get("B_OV", paths.site_dir("B") / "chm_overlays")            # overlay dir overrides (dsmdtm eval)
+ACC_OV = os.environ.get("ACC_OV", paths.site_dir("ACC") / "chm_overlays_pc")
+A_OV = os.environ.get("A_OV", paths.site_dir("A") / "chm_overlays_pc")
 
 
 def cstar(use_ov):
-    vp = predict(val_stems, f"{CW}/C/tiles", C_OV, use_ov)
-    return M.select_conf({st: {"preds": vp.get(st, []), "gts": gt_c[st]["obb"]} for st in val_stems}, iou_kind="iou", thr=0.5)
+    vp = predict(val_stems, paths.site_dir("A") / "tiles", A_OV, use_ov)
+    return M.select_conf({st: {"preds": vp.get(st, []), "gts": gt_val[st]["obb"]} for st in val_stems}, iou_kind="iou", thr=0.5)
 
 
 def ap(preds, stems, gt, cs):
@@ -72,9 +71,9 @@ def ap(preds, stems, gt, cs):
 
 for use_ov in (True, False):
     cs = cstar(use_ov); tag = "RGB+overlay" if use_ov else "RGB-only   "
-    pa = predict(CLEAN, f"{CW}/A/tiles", A_OV, use_ov)
-    a25, a50, a5095, fi, pi, ri = ap(pa, CLEAN, gt_a, cs)
+    pa = predict(CLEAN, paths.site_dir("B") / "tiles", B_OV, use_ov)
+    a25, a50, a5095, fi, pi, ri = ap(pa, CLEAN, gt_test, cs)
     print(f"RESULT seed={SEED} {tag} B     AP25 {a25:.4f} AP50 {a50:.4f} AP50:95 {a5095:.4f} F_inst {fi:.4f} P_inst {pi:.4f} R_inst {ri:.4f}", flush=True)
-    pc = predict(acc_stems, f"{CW}/ACC/tiles", ACC_OV, use_ov)
+    pc = predict(acc_stems, paths.site_dir("ACC") / "tiles", ACC_OV, use_ov)
     a25, a50, a5095, fi, pi, ri = ap(pc, acc_stems, gt_acc, cs)
     print(f"RESULT seed={SEED} {tag} ACC   AP25 {a25:.4f} AP50 {a50:.4f} AP50:95 {a5095:.4f} F_inst {fi:.4f} P_inst {pi:.4f} R_inst {ri:.4f}", flush=True)

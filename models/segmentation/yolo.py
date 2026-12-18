@@ -38,10 +38,10 @@ def main(variant, checkpoint, seed):
     directory = paths.WORK / "metrics"
     directory.mkdir(exist_ok=True)
     val = {f.stem for f, _, _ in split()["val"]}
-    for site in ("C", "A", "ACC", "deadtree_all"):
-        gt = io.load_gt(site, want_cwd=True, stems=val if site == "C" else None)
-        pred = predict(model, paths.TILES / site / "tiles", sorted(gt), variant)
-        if site == "C":
+    for site in ("A", "B", "ACC", "deadtree_all"):
+        gt = io.load_gt(site, want_cwd=True, stems=val if site == "A" else None)
+        pred = predict(model, paths.site_dir(site) / "tiles", sorted(gt), variant)
+        if site == "A":
             threshold, _ = protocol.pick_cstar(gt, pred, protocol.obbs_of(gt))
         else:
             result = protocol.six_metrics(gt, pred, threshold)

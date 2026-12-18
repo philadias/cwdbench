@@ -1,8 +1,8 @@
 data:
-  train_img_dir: @DATA@/cwd_CtoA_coco/train/images
-  train_ann_file: @DATA@/cwd_CtoA_coco/train/annotations.json
-  val_img_dir: @DATA@/cwd_CtoA_coco/val/images
-  val_ann_file: @DATA@/cwd_CtoA_coco/val/annotations.json
+  train_img_dir: @DATA@/cwd_AtoB_coco/train/images
+  train_ann_file: @DATA@/cwd_AtoB_coco/train/annotations.json
+  val_img_dir: @DATA@/cwd_AtoB_coco/val/images
+  val_ann_file: @DATA@/cwd_AtoB_coco/val/annotations.json
   img_size: 1024
   num_workers: 4
 model:
@@ -38,7 +38,7 @@ trainer:
   eval_iou_threshold: 0.5
   score_threshold: 0.05
 logging:
-  save_dir: @TRAIN@/cwd_m2f_effnet_cA
+  save_dir: @TRAIN@/cwd_m2f_effnet_AtoB
   use_tensorboard: true
   use_wandb: false
   log_interval: 10

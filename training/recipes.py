@@ -5,7 +5,7 @@ from configs import paths as p
 from configs.models import DETECTORS, FUSION
 
 YOLO = {
-    "yolo11n": ("yolo11n_cA", p.WEIGHTS / "yolo11n-obb.pt", 12),
+    "yolo11n": (DETECTORS["yolo11n"][1], p.WEIGHTS / "yolo11n-obb.pt", 12),
     "yolo": ("yolo11n_seg", p.WEIGHTS / "yolo11n-seg.pt", 12),
     "yolov8_normal_ft": ("normal_ft", p.WEIGHTS / "yolov8n-seg.pt", 16),
     "yolov8_deadwood_ft": ("deadwood_ft", p.DEADWOOD, 16),
@@ -38,11 +38,11 @@ def overlay_env(model):
     extra = {"OV_DATA": str(p.DATA / source / "cwd_overlay.yaml"),
              "OV_TAG": FUSION[model][1][len(mode):],
              "BLANK_RGBONLY": "1" if mode == "early" else "",
-             "C_OV": str(p.TILES / "C/chm_overlays_pc")}
+             "A_OV": str(p.site_dir("A") / "chm_overlays_pc")}
     if source == "dsmdtm":
-        extra.update(A_OV=str(p.TILES / "A/chm_overlays_dsmdtm"), ACC_OV=str(p.TILES / "ACC/chm_overlays"))
+        extra.update(B_OV=str(p.site_dir("B") / "chm_overlays_dsmdtm"), ACC_OV=str(p.TILES / "ACC/chm_overlays"))
     else:
-        extra.update(A_OV=str(p.TILES / "A/chm_overlays"), ACC_OV=str(p.TILES / "ACC/chm_overlays_pc"))
+        extra.update(B_OV=str(p.site_dir("B") / "chm_overlays"), ACC_OV=str(p.TILES / "ACC/chm_overlays_pc"))
     return extra
 
 
@@ -52,7 +52,7 @@ def train(model, seed, launch, dry):
         if seed:
             raise SystemExit("Mask2Former uses a single run (seed 0)")
         env = "tcd_env"
-        run = p.TRAIN / f"cwd_{model}_cA"
+        run = p.TRAIN / f"cwd_{model}_AtoB"
         args = ["-m", "models.segmentation.mask2former", "--cfg", config(model, seed, not dry)]
     elif model in YOLO:
         env = "cu121"

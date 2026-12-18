@@ -1,5 +1,5 @@
 """Metric-capability figure (3-panel) for ONE detector, matched detections POOLED across test flights.
-Default: OrientedFormer over A + ACC + deadtree_all (final_codebase preds pkls + centerline evaluator).
+Default: OrientedFormer over B + ACC + deadtree_all (final_codebase preds pkls + centerline evaluator).
   (a) overlaid rotated-IoU vs F_line histogram of the same matched-correct detections (AP25/AP50 rejects %)
   (b) rotated-IoU vs GT aspect ratio, coloured by F_line, + median-IoU/bin
   (c) 4 AP50-rejected crops (IoU<0.5) with GT/pred boxes + centerlines
@@ -16,9 +16,8 @@ from matplotlib.lines import Line2D
 from scipy.optimize import linear_sum_assignment
 from evaluation import io as EIO
 from evaluation.geometry import centerline_from_obb, line_prf
-CW = str(paths.TILES)
 MODEL = sys.argv[1] if len(sys.argv) > 1 else "orientedformer"
-FLIGHTS = sys.argv[2].split(",") if len(sys.argv) > 2 else ["A", "ACC", "deadtree_all"]
+FLIGHTS = sys.argv[2].split(",") if len(sys.argv) > 2 else ["B", "ACC", "deadtree_all"]
 DET = {"orientedformer": "OrientedFormer", "yolo11n": "YOLO11n-OBB", "o2_rtdetr": "O2-RT-DETR"}.get(MODEL, MODEL)
 CONF, ETA, TAU = 0.30, 0.5, 4.0
 OUT = paths.FIGURES; OUT.mkdir(exist_ok=True)
@@ -43,8 +42,8 @@ def riou(a, b):
 
 rows = []
 for fl in FLIGHTS:
-    P = pickle.load(open(paths.PREDS / f"{MODEL}_{fl}.pkl", "rb"))
-    gt = EIO.load_gt(fl, f"{CW}/{fl}/tiles", want_cwd=False)
+    P = pickle.load(open(paths.PREDS / f"{MODEL}_{paths.ARCHIVE_FLIGHTS.get(fl, fl)}.pkl", "rb"))
+    gt = EIO.load_gt(fl, want_cwd=False)
     for st, d in gt.items():
         G = [o["poly"] for o in d["obb"]]
         if not G: continue
@@ -113,7 +112,7 @@ for r in sorted(resc, key=lambda r: r["iou"]):
 picks = sorted(picks, key=lambda r: -r["iou"])
 for k, r in enumerate(picks[:4]):
     ax = fig.add_subplot(gs[1, k]); ax.axis("off")
-    img = cv2.cvtColor(cv2.imread(f"{CW}/{r['fl']}/tiles/{r['s']}.png"), cv2.COLOR_BGR2RGB)
+    img = cv2.cvtColor(cv2.imread(f"{paths.site_dir(r['fl'])}/tiles/{r['s']}.png"), cv2.COLOR_BGR2RGB)
     allp = np.vstack([r["pp"], r["gp"]]).astype(int); PAD = 45
     x0, x1 = allp[:,0].min()-PAD, allp[:,0].max()+PAD; y0, y1 = allp[:,1].min()-PAD, allp[:,1].max()+PAD
     cx, cy = (x0+x1)/2, (y0+y1)/2; half = max(x1-x0, y1-y0)/2

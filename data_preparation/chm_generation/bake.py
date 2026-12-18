@@ -6,13 +6,13 @@ import shutil
 import numpy as np
 import cv2
 
-CW = str(paths.TILES)
+WOODFIN = paths.site_dir("A")
 import sys
-FC = paths.DATA / "cwd_CtoA"
+FC = paths.DATA / "cwd_AtoB"
 source = sys.argv[1]
 subdir = {"kc": "chm_overlays_pc", "dsmdtm": "chm_overlays_dsmdtm"}[source]
 OUT = paths.DATA / source
-SPLITS = {sp: ("C", FC / "images" / sp, FC / "labels" / sp) for sp in ("train", "val")}
+SPLITS = {sp: (FC / "images" / sp, FC / "labels" / sp) for sp in ("train", "val")}
 
 
 def bake(rgb_png, ov_png):
@@ -27,14 +27,14 @@ def bake(rgb_png, ov_png):
 
 def main():
     n = {}
-    for sp, (fl, imgdir, lbldir) in SPLITS.items():
+    for sp, (imgdir, lbldir) in SPLITS.items():
         os.makedirs(f"{OUT}/images/{sp}", exist_ok=True)
         os.makedirs(f"{OUT}/labels/{sp}", exist_ok=True)
         k = 0
         for ip in sorted(glob.glob(f"{imgdir}/*.png")):
             stem = os.path.splitext(os.path.basename(ip))[0]
-            rgb = f"{CW}/{fl}/tiles/{stem}.png"
-            ov = f"{CW}/{fl}/{subdir}/{stem}.png"
+            rgb = f"{WOODFIN}/tiles/{stem}.png"
+            ov = f"{WOODFIN}/{subdir}/{stem}.png"
             if not (os.path.exists(rgb) and os.path.exists(ov)):
                 raise FileNotFoundError(ov)
             np.save(f"{OUT}/images/{sp}/{stem}.npy", bake(rgb, ov))
@@ -50,7 +50,7 @@ def main():
             k += 1
         if not k: raise ValueError("Prepare OBB data first")
         n[sp] = k
-    yaml = f"""# 6-channel [RGB, CHM-overlay] OBB dataset (train=C, val=C-holdout); overlay = jet CHM
+    yaml = f"""# 6-channel [RGB, CHM-overlay] OBB dataset (train and validation on Woodfin A); overlay = jet CHM
 path: {OUT}
 train: images/train
 val: images/val

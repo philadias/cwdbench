@@ -1,4 +1,4 @@
-"""Evaluate predictions at a fixed threshold or one learned on held-out C."""
+"""Evaluate predictions at a fixed threshold or one learned on Woodfin A validation."""
 import argparse
 import os
 import json
@@ -7,8 +7,6 @@ from data_preparation.dataset import split
 
 from . import io as EIO
 from . import metrics as M
-
-PHASE2 = EIO.PHASE2
 
 
 def build_images(pred, gt, key):
@@ -22,13 +20,13 @@ def build_images(pred, gt, key):
 def main():
     ap = argparse.ArgumentParser(formatter_class=argparse.ArgumentDefaultsHelpFormatter)
     ap.add_argument("--pred", required=True, help="YOLO .pt checkpoint, or a .json/.pkl predictions file")
-    ap.add_argument("--gt-flight", default="A", help="flight whose LabelMe tiles are the GT")
+    ap.add_argument("--gt-flight", default="B", help="site to score (default B, the Woodfin test set)")
     ap.add_argument("--tiles-dir", default="", help="override tiles dir (default assets/inputs/tiles/<flight>/tiles)")
     ap.add_argument("--centerline", default="obb", choices=["obb", "mask", "both"])
     ap.add_argument("--task", default="obb", choices=["obb", "seg"], help="YOLO head type (for .pt preds)")
     group = ap.add_mutually_exclusive_group(required=True)
     group.add_argument("--conf", type=float, help="fixed confidence for P/R/F1 and correspondence")
-    group.add_argument("--validation", help="predictions on C (file or .pt) to tune confidence on the held-out row")
+    group.add_argument("--validation", help="predictions on Woodfin A (file or .pt) to tune confidence on row r05")
     ap.add_argument("--legacy-best-f1", action="store_true", help="select detection P/R/F1 on evaluation labels")
     ap.add_argument("--save", help="output JSON filename under work/metrics")
     ap.add_argument("--pred-conf", type=float, default=0.001, help="min conf kept from the model (AP curve)")
@@ -40,17 +38,19 @@ def main():
     args = ap.parse_args()
 
     want_cwd = args.centerline in ("mask", "both")
-    tiles_dir = args.tiles_dir or os.path.join(PHASE2, args.gt_flight, "tiles")
+    if args.gt_flight == "C":
+        ap.error("Use A for Woodfin training and validation or B for testing.")
+    if args.validation and args.gt_flight == "A":
+        ap.error("Use Woodfin A for validation and a separate site such as B for evaluation.")
+    tiles_dir = args.tiles_dir or paths.site_dir(args.gt_flight) / "tiles"
     gt = EIO.load_gt(args.gt_flight, tiles_dir, want_cwd=want_cwd)
     if not gt:
         ap.error(f"No ground truth at {tiles_dir}")
     if args.validation:
-        if args.gt_flight == "C":
-            ap.error("Validation flight C must be separate from evaluation")
-        all_c = EIO.load_gt("C")
-        val = {f.stem: all_c[f.stem] for f, _, _ in split()["val"]}
+        woodfin_a = EIO.load_gt("A")
+        val = {f.stem: woodfin_a[f.stem] for f, _, _ in split()["val"]}
         if args.validation.endswith(".pt"):
-            val_pred = EIO.yolo_predict(args.validation, paths.TILES / "C/tiles", sorted(val),
+            val_pred = EIO.yolo_predict(args.validation, paths.site_dir("A") / "tiles", sorted(val),
                                         args.imgsz, args.pred_conf, args.task, args.device)
         else:
             val_pred = EIO.load_pred_file(args.validation)
@@ -73,6 +73,10 @@ def main():
 
     if not gt.keys() & pred.keys():
         ap.error("No prediction stems match this site")
+    # Woodfin A and B share two filenames, so a nonempty intersection can hide a site swap.
+    if not args.tiles_dir and args.gt_flight in ("A", "B") and gt.keys() - pred.keys():
+        ap.error(f"Missing predictions for {len(gt.keys() - pred.keys())} Woodfin {args.gt_flight} tiles. "
+                 "Check the site and include an empty list for each tile with no detections.")
 
     # detection + OBB-centerline on the obb_ref GT
     images = build_images(pred, gt, "obb")

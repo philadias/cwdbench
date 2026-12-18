@@ -1,4 +1,4 @@
-"""CWD instances per 1024x1024 tile, one separate histogram image per flight (A, C, ACC, deadtree).
+"""CWD instances per 1024x1024 tile, one separate histogram image per flight (A, B, ACC, deadtree).
 envs/cu121 python viz_cwd_density_flights.py  ->  figs/cwd_density_<flight>.png/.pdf
 """
 from configs import paths
@@ -9,14 +9,12 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from evaluation import io as EIO
 FIGS = paths.FIGURES / "cwd_density_per_flight"; FIGS.mkdir(parents=True, exist_ok=True)
-CW = str(paths.TILES)
-# (data_flight, display_label, out_tag, color).  Paper naming: data C -> "A", data A -> "B".
-FLIGHTS = [("C", "A (train/val)", "A", "#2E86C1"), ("A", "B (test)", "B", "#28B463"),
+FLIGHTS = [("A", "A (train/val)", "A", "#2E86C1"), ("B", "B (test)", "B", "#28B463"),
            ("ACC", "ACC (cross-site)", "ACC", "#E67E22"), ("deadtree_all", "deadtree (cross-domain)", "deadtree_all", "#8E44AD"),
            ("NC", "NC (cross-site)", "NC", "#C0392B")]
 
 for fl, label, tag, col in FLIGHTS:
-    gt = EIO.load_gt(fl, f"{CW}/{fl}/tiles", want_cwd=False)
+    gt = EIO.load_gt(fl, want_cwd=False)
     c = np.array([len(d["obb"]) for d in gt.values()])
     plt.rcParams.update({"font.size": 11, "figure.facecolor": "white", "savefig.facecolor": "white"})
     fig, ax = plt.subplots(figsize=(6.2, 4.3))
@@ -33,17 +31,17 @@ for fl, label, tag, col in FLIGHTS:
     fig.savefig(FIGS / f"cwd_density_{tag}.png", dpi=200, bbox_inches="tight")
     fig.savefig(FIGS / f"cwd_density_{tag}.pdf", bbox_inches="tight")
     plt.close(fig)
-    print(f"[data {fl:12s} -> {tag:4s}] n={len(c)} total={c.sum()} mean={c.mean():.1f} median={np.median(c):.0f} max={c.max()}", flush=True)
+    print(f"[{fl:12s}] n={len(c)} total={c.sum()} mean={c.mean():.1f} median={np.median(c):.0f} max={c.max()}", flush=True)
 print(f"-> {FIGS}", flush=True)
 
 # ---- combined one-row figure (all flights side by side, paper style) ----
 #   (data_flight, display_name, subtitle, color)
-COMBINED = [("C", "Woodfin A", "train", "#2E86C1"), ("A", "Woodfin B", "test", "#28B463"),
+COMBINED = [("A", "Woodfin A", "train", "#2E86C1"), ("B", "Woodfin B", "test", "#28B463"),
             ("ACC", "ACC", "cross-site", "#E67E22"), ("deadtree_all", "deadtrees.earth", "cross-domain", "#8E44AD"),
             ("NC", "NC orthos", "cross-site", "#C0392B")]
 plt.rcParams.update({"font.size": 11, "figure.facecolor": "white", "savefig.facecolor": "white"})
 # precompute per-flight counts; share the x-range across all panels EXCEPT NC (which reaches ~175)
-cnts = {fl: np.array([len(d["obb"]) for d in EIO.load_gt(fl, f"{CW}/{fl}/tiles", want_cwd=False).values()])
+cnts = {fl: np.array([len(d["obb"]) for d in EIO.load_gt(fl, want_cwd=False).values()])
         for fl, _, _, _ in COMBINED}
 shared_max = max(cnts[fl].max() for fl, _, _, _ in COMBINED if fl != "NC")
 sbw = max(1, int(np.ceil(shared_max / 22)))

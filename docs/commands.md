@@ -15,7 +15,9 @@ For unlabeled imagery, follow the [new-site annotation workflow](annotation.md).
 
 ## Check installed models
 
-Run these checks after preparing the data and installing the [environments](../environments/README.md). Use the same input mode for preparation and testing. Only load checkpoints and pickle files from a trusted source.
+Check one installation before downloading any data or weights. For example, run `python3 -B bench.py check-env yolo`. The [installation guide](../environments/README.md) gives the command for each task.
+
+The checks below cover multiple models. Run only the ones you need. `selftest` uses the geometry packages. `check-configs` requires all three detector environments and Mask2Former. The last three checks require the relevant data, weights or saved predictions. Use the same input mode for preparation and testing. Only load checkpoints and pickle files from a trusted source.
 
 ```bash
 python3 -B bench.py selftest
@@ -56,16 +58,16 @@ For a quick CPU check, use the explicit threshold saved for the first YOLO11n ru
 python3 bench.py evaluate --pred assets/weights/detection/yolo11n/seed_0/best.pt --device cpu --limit 2 --gt-flight ACC --conf 0.35417476296424866
 ```
 
-For a new evaluation, select the threshold on the held-out row of internal flight C, then score another flight. The evaluator accepts a YOLO checkpoint or prediction file. The commands below use an archived detector to demonstrate the process. Replace the checkpoint with the corresponding file under `work/runs/` for a fresh model.
+Choose the confidence threshold on the 40 validation tiles in Woodfin A (row `r05`). Then evaluate on Woodfin B. The evaluator accepts a YOLO checkpoint or prediction file. The commands below use an archived detector to demonstrate the process. Replace the checkpoint with the corresponding file under `work/runs/` for a fresh model.
 
 ```bash
 weights=assets/weights/detection/o2/seed_0/epoch_72.pth
-python3 bench.py predict o2 C "$weights"
 python3 bench.py predict o2 A "$weights"
-python3 bench.py evaluate --pred work/preds/o2_A_s0.pkl --validation work/preds/o2_C_s0.pkl --gt-flight A --save o2_A_s0.json
+python3 bench.py predict o2 B "$weights"
+python3 bench.py evaluate --pred work/preds/o2_B_s0.pkl --validation work/preds/o2_A_s0.pkl --gt-flight B --save o2_B_s0.json
 ```
 
-Use `A`, `ACC` or `deadtree_all` for full-tile tests. Prediction files map tile stems to lists of polygon and score pairs, or flat `[cx, cy, width, height, angle_radians, confidence]` rows. Include empty lists for tiles with no detections. `--legacy-best-f1` reproduces the archived detection threshold policy. The correspondence threshold remains explicit. The JSON under `work/metrics/` records the settings.
+Use `B`, `ACC` or `deadtree_all` for full-tile tests. Prediction files map tile stems to lists of polygon and score pairs, or flat `[cx, cy, width, height, angle_radians, confidence]` rows. Include empty lists for tiles with no detections. `--legacy-best-f1` reproduces the archived detection threshold policy. The correspondence threshold remains explicit. The JSON under `work/metrics/` records the settings.
 
 For NC, first run `python3 bench.py prepare nc`. Use the same checkpoint and substitute its validated threshold for the value below. Historical correspondence used 0.25.
 
@@ -96,7 +98,7 @@ HF_HUB_OFFLINE=1 python3 bench.py --bundled sam-annotations --device cpu --limit
 To regenerate and score new SAM caches, use the following commands. They require CUDA and several GiB of space.
 
 ```bash
-python3 bench.py sam-predict A,ACC,deadtree_all
+python3 bench.py sam-predict B,ACC,deadtree_all
 CWD_SAM="$PWD/work/sam_preds" python3 bench.py sam-eval
 ```
 

@@ -2,15 +2,15 @@ data:
   aug_profile: basic
   img_size: 1024
   num_workers: 4
-  train_ann_file: @DATA@/cwd_CtoA_coco/train/annotations.json
-  train_img_dir: @DATA@/cwd_CtoA_coco/train/images
-  val_ann_file: @DATA@/cwd_CtoA_coco/val/annotations.json
-  val_img_dir: @DATA@/cwd_CtoA_coco/val/images
+  train_ann_file: @DATA@/cwd_AtoB_coco/train/annotations.json
+  train_img_dir: @DATA@/cwd_AtoB_coco/train/images
+  val_ann_file: @DATA@/cwd_AtoB_coco/val/annotations.json
+  val_img_dir: @DATA@/cwd_AtoB_coco/val/images
 logging:
   keep_last_n_ckpts: 3
   log_interval: 10
   n_vis_samples: 4
-  save_dir: @TRAIN@/cwd_m2f_dinov3_cA
+  save_dir: @TRAIN@/cwd_m2f_dinov3_AtoB
   use_tensorboard: true
   use_wandb: false
 model:

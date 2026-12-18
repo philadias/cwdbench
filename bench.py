@@ -18,7 +18,8 @@ from data_preparation import dataset
 from data_preparation.annotation.prelabel import checkpoint_for, fresh_output
 
 SEEDS = range(5)
-FLIGHTS = ("C", "A", "ACC", "deadtree_all", "NC", "NC_sliced")
+ENVIRONMENTS = {name: runtime for runtime, name in p.ENV_NAMES.items()}
+FLIGHTS = ("A", "B", "ACC", "deadtree_all", "NC", "NC_sliced")
 TOOLS = {
     "selftest": ("alserver_yolo", "evaluation.selftest", "run geometry and scoring tests"),
     "replay": ("cu121", "tests.replay", "compare current and archived Site B labels"),
@@ -48,6 +49,8 @@ def parser():
     subs.add_parser("tables", add_help=False, help="rebuild or check the three paper tables")
     subs.add_parser("bundle", add_help=False, help="list published inputs, plan, stage or verify files")
     subs.add_parser("audit-data", help="check the 714 indexed pairs, splits, labels and hashes")
+    check = subs.add_parser("check-env", help="test one installation without data or weights")
+    check.add_argument("name", choices=ENVIRONMENTS)
     subs.add_parser("check-configs", help="load model configurations in their native environments")
     annotate = subs.add_parser("prelabel", help="predict boxes and SAM2 masks on new unlabeled RGB tiles")
     annotate.add_argument("--tiles-dir", type=Path, required=True, help="folder of PNGs, no labels required")
@@ -98,21 +101,25 @@ def main():
         ap.error("unexpected arguments " + " ".join(other))
 
     def launch(runtime, argv, extra=None):
-        interpreter = (os.environ.get("CWD_PY_LABELME", sys.executable)
-                       if runtime == "labelme" else p.python(runtime))
-        cmd = [str(Path(interpreter).absolute()), "-B", *map(str, argv)]
+        interpreter = p.python(runtime)
+        cmd = [str(interpreter), "-B", *map(str, argv)]
         libs = [p.ROOT, p.ROOT / "models/chm_fusion", *p.DETECTOR_LIBS.get(runtime, ())]
         extra = {**(extra or {}), "PYTHONPATH": os.pathsep.join(map(str, libs))}
         if dry:
             print(shlex.join([f"{k}={v}" for k, v in extra.items()] + cmd))
             return
+        if not interpreter.is_file():
+            ap.error(f"Cannot find Python for {p.ENV_NAMES[runtime]} at {interpreter}. "
+                     f"Follow environments/README.md or set CWD_PY_{runtime.upper()}.")
         env = {**p.environment(), **extra}
         # Keep training side effects (e.g. library defaults) in the ignored work tree.
         result = subprocess.run(cmd, cwd=p.WORK, env=env)
         if result.returncode:
             raise SystemExit(result.returncode)
 
-    if command == "prelabel":
+    if command == "check-env":
+        launch(ENVIRONMENTS[args.name], ["-m", "tests.environment", args.name])
+    elif command == "prelabel":
         if not 0 <= args.conf <= 1 or args.limit < 0:
             ap.error("Use --conf between 0 and 1 and a nonnegative --limit")
         tiles = args.tiles_dir.resolve()

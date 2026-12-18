@@ -10,15 +10,14 @@ import numpy as np, cv2
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from evaluation import io as EIO
 from evaluation.metrics import _centerline, G
-CW = str(paths.TILES)
-FL = sys.argv[1] if len(sys.argv) > 1 else "A"
+FL = sys.argv[1] if len(sys.argv) > 1 else "B"
 MODELS = [("yolo11n", "YOLO11n-OBB"), ("o2_rtdetr", "O2-RT-DETR"),
           ("oriented_rcnn", "Oriented-RCNN"), ("strip_rcnn", "Strip-RCNN")]
         #   ("orientedformer", "OrientedFormer"), ("rtmdet_r", "RTMDet-R")]
 CONF, ETA, TAU_MIN = 0.25, 0.5, 4.0
 GREEN, RED, CYAN = (60, 220, 60), (235, 70, 70), (0, 220, 255)
-P = {n: pickle.load(open(paths.PREDS / f"{n}_{FL}.pkl", "rb")) for n, _ in MODELS}
-gt = EIO.load_gt(FL, f"{CW}/{FL}/tiles", want_cwd=False)
+P = {n: pickle.load(open(paths.PREDS / f"{n}_{paths.ARCHIVE_FLIGHTS.get(FL, FL)}.pkl", "rb")) for n, _ in MODELS}
+gt = EIO.load_gt(FL, want_cwd=False)
 
 
 def poly2xywhr(poly):
@@ -54,7 +53,7 @@ else:
     TILE = best[1]
 print("tile:", TILE, flush=True)
 
-rgb = cv2.cvtColor(cv2.imread(f"{CW}/{FL}/tiles/{TILE}.png"), cv2.COLOR_BGR2RGB)
+rgb = cv2.cvtColor(cv2.imread(f"{paths.site_dir(FL)}/tiles/{TILE}.png"), cv2.COLOR_BGR2RGB)
 Gpolys = [np.asarray(o["poly"], np.float32) for o in gt[TILE]["obb"]]
 COLS = ["GT", "AP25  (IoU≥0.25)", "AP50  (IoU≥0.50)", "centerline  (F_line≥0.5)"]
 fig, ax = plt.subplots(len(MODELS), 4, figsize=(4.4*4, 4.6*len(MODELS)))
@@ -81,7 +80,7 @@ for r, (n, disp) in enumerate(MODELS):
         ax[r, c+1].imshow(draw(items, gt_ref=True)); ax[r, c+1].axis("off")
         head = (COLS[c+1] + "\n") if r == 0 else ""
         ax[r, c+1].set_title(f"{head}accept {sum(acc)} / {len(preds)}", fontsize=11)
-FLAB = {"A": "B (A→B)", "ACC": "ACC (cross-site)", "deadtree_all": "deadtree (cross-domain)", "NC": "NC (cross-site)"}
+FLAB = {"B": "Woodfin B", "ACC": "ACC (cross-site)", "deadtree_all": "deadtree (cross-domain)", "NC": "NC (cross-site)"}
 fig.suptitle(f"Same detections re-judged under each metric — flight {FLAB.get(FL, FL)}, tile {TILE}\n"
              "green = accepted (correct under this criterion), red = rejected; thin cyan = GT.  conf≥0.25",
              fontsize=14, y=1.0)

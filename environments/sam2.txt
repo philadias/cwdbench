@@ -1,0 +1,8 @@
+# Install the PyTorch pair from the setup guide first.
+torch==2.11.0
+torchvision==0.26.0
+sam2==1.1.0
+numpy==2.3.5
+opencv-python-headless==4.13.0.92
+pillow==12.2.0
+huggingface-hub

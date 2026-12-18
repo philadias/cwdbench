@@ -19,7 +19,7 @@ workflow = [('train', 1)]
 opencv_num_threads = 0
 mp_start_method = 'fork'
 angle_version = 'le90'
-data_root = '@DATA@/cwd_CtoA_dota/'
+data_root = '@DATA@/cwd_AtoB_dota/'
 classes = ('cwd', )
 PRETRAINED = '@PRETRAINED@/stripnet_t.pth.tar'
 model = dict(
@@ -198,9 +198,9 @@ data = dict(
         type='DOTADataset',
         classes=('cwd', ),
         ann_file=
-        '@DATA@/cwd_CtoA_dota/train/annfiles/',
+        '@DATA@/cwd_AtoB_dota/train/annfiles/',
         img_prefix=
-        '@DATA@/cwd_CtoA_dota/train/images/',
+        '@DATA@/cwd_AtoB_dota/train/images/',
         pipeline=[
             dict(type='LoadImageFromFile'),
             dict(type='LoadAnnotations', with_bbox=True),
@@ -231,9 +231,9 @@ data = dict(
         type='DOTADataset',
         classes=('cwd', ),
         ann_file=
-        '@DATA@/cwd_CtoA_dota/val/annfiles/',
+        '@DATA@/cwd_AtoB_dota/val/annfiles/',
         img_prefix=
-        '@DATA@/cwd_CtoA_dota/val/images/',
+        '@DATA@/cwd_AtoB_dota/val/images/',
         pipeline=[
             dict(type='LoadImageFromFile'),
             dict(
@@ -257,9 +257,9 @@ data = dict(
         type='DOTADataset',
         classes=('cwd', ),
         ann_file=
-        '@DATA@/cwd_CtoA_dota/test/annfiles/',
+        '@DATA@/cwd_AtoB_dota/test/annfiles/',
         img_prefix=
-        '@DATA@/cwd_CtoA_dota/test/images/',
+        '@DATA@/cwd_AtoB_dota/test/images/',
         pipeline=[
             dict(type='LoadImageFromFile'),
             dict(
@@ -279,6 +279,6 @@ data = dict(
                 ])
         ],
         version='le90'))
-work_dir = '@TRAIN@/strip_rcnn_cwd_cA_s@SEED@'
+work_dir = '@TRAIN@/strip_rcnn_cwd_AtoB_s@SEED@'
 auto_resume = False
 gpu_ids = [0]

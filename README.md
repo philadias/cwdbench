@@ -26,6 +26,7 @@
 <p align="center">
   <a href="#benchmark-results">Results</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
+  <a href="environments/README.md">Installation</a> &nbsp;·&nbsp;
   <a href="#citation">Citation</a> &nbsp;·&nbsp;
   <a href="#contact">Contact</a>
 </p>
@@ -58,7 +59,9 @@ A small offset can sharply reduce the overlap between two long, narrow boxes. CW
 
 ## 🚀 Quick start
 
-**Rebuild the tables with Python 3.10 or newer.** From the directory containing `bench.py`, run the commands below. This step uses the Python standard library and saved measurements. It requires no GPU, dataset download or model weights.
+**Want to train a model, run predictions or label images?** Start with the [installation guide](environments/README.md). Choose your task and copy the commands for that task. Each section ends with a check you can run before downloading any images or weights.
+
+**Just checking the paper tables?** Use Python 3.10 or newer. From the directory containing `bench.py`, run the commands below. They use saved measurements and require no extra packages, GPU, dataset or model weights.
 
 ```bash
 python3 -B bench.py verify
@@ -78,13 +81,13 @@ The repository includes the [split index](assets/inputs/tiles/main_dataset.csv) 
 
 | Area | Directory under `assets/inputs/tiles/` | Tiles | Split |
 |---|---|---:|---|
-| Woodfin A | `C/tiles/` | 278 | 238 training, 40 validation |
-| Woodfin B | `A/tiles/` | 259 | Test |
+| Woodfin A | `A/tiles/` | 278 | 238 training, 40 validation |
+| Woodfin B | `B/tiles/` | 259 | Test |
 | ACC | `ACC/tiles/` | 97 | Test |
 | DeadTrees | `deadtree_all/tiles/` | 75 | Test |
 | NC | `NC/tiles/` | 5 | Test, boxes only |
 
-**Train on `C` (Woodfin A) and test on `A` (Woodfin B).** The directory names predate the paper's site names. Once the tiles are in place, check all image–annotation pairs and build the oriented bounding box training set under `work/datasets/`.
+**Train and validate on Woodfin A. Use Woodfin B only for testing.** Keep the folder names from the data release. Once the tiles are in place, check all image–annotation pairs and build the oriented bounding box training set under `work/datasets/`.
 
 ```bash
 python3 -B bench.py audit-data
@@ -136,7 +139,7 @@ Review the boxes and masks in `work/new_site/labels/review/`. Add `--boxes-only`
 | Task | Starting point |
 |---|---|
 | Inspect the input inventory | `python3 -B bench.py bundle list` |
-| Set up model dependencies | [Environments, framework versions and detector patch](environments/README.md) |
+| Install and check a model | [Step-by-step installation](environments/README.md) · [Other detectors](environments/detectors.md) |
 | Preview a training run | `python3 -B bench.py --dry-run train yolo11n --seed 0` |
 | Train, evaluate or run inference | [Model commands](docs/commands.md) |
 | Check observations against the original logs | `python3 -B bench.py --bundled tables --live --check` with the [evidence files](docs/transfer.md#moving-the-data) installed |

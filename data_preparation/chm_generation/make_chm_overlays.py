@@ -22,12 +22,19 @@ warnings.filterwarnings('ignore')
 
 CHMDIR = paths.input_path("KC_dtm/chm_dsmdtm")
 VERIFIED = paths.VERIFIED_DATA
-IDX = {"A": VERIFIED / "ortho_tiles_4096_labelled/tiles_index.csv",
-       "B": VERIFIED / "ortho_tiles_153607_verified/tiles_index.csv",
-       "C": paths.ROOT / "configs/geo/woodfin_200930.csv"}
+IDX = {"A": paths.ROOT / "configs/geo/woodfin_200930.csv",
+       "B": VERIFIED / "ortho_tiles_4096_labelled/tiles_index.csv",
+       "153607": VERIFIED / "ortho_tiles_153607_verified/tiles_index.csv"}
 CMAPS = {'turbo': cv2.COLORMAP_TURBO, 'magma': cv2.COLORMAP_MAGMA,
          'jet': cv2.COLORMAP_JET, 'viridis': cv2.COLORMAP_VIRIDIS,
          'inferno': cv2.COLORMAP_INFERNO}
+
+
+def height_raster(flight):
+    # The original three surveys used different identifiers from the two benchmark sites.
+    if (CHMDIR / "C_chm.tif").is_file():
+        flight = paths.ARCHIVE_FLIGHTS.get(flight, "B" if flight == "153607" else flight)
+    return CHMDIR / f"{flight}_chm.tif"
 
 
 def load_index(f):
@@ -74,14 +81,14 @@ def sample_tile(ds, row, shape, offset):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--tiles', required=True, help='labelme tile dir (has <stem>.png)')
-    ap.add_argument('--flight', choices=list(IDX), help='use an existing flight index and height raster')
+    ap.add_argument('--flight', choices=list(IDX), help='Woodfin A (train/val), B (test), or the separate 153607 survey')
     ap.add_argument('--out', required=True)
     ap.add_argument('--max-h', type=float, default=0.8)     # log band; KC-style
     ap.add_argument('--cmap', default='jet', choices=list(CMAPS))
-    ap.add_argument('--strip-prefix', default='', help='e.g. b153607__ for B tiles')
+    ap.add_argument('--strip-prefix', default='', help='e.g. b153607__ for the 153607 survey')
     ap.add_argument('--chm-raster', default=None,
                     help='explicit CHM raster (e.g. KC chm_32617.tif); overrides '
-                    'the per-flight {flight}_chm.tif. Pair with --index for new sites.')
+                    'the survey height raster. Pair with --index for new sites.')
     ap.add_argument('--fill-radius', type=int, default=8,
                     help='CHM px: fill nodata gaps within this many px of real data so '
                          'scattered point-to-raster returns read as continuous ridges (0=off). '
@@ -101,7 +108,7 @@ def main():
     if not tiles:
         ap.error(f"No PNGs in {a.tiles}")
     with rasterio.Env(GDAL_PAM_ENABLED="NO"), rasterio.open(
-            a.chm_raster or CHMDIR / f'{a.flight}_chm.tif') as ds:
+            a.chm_raster or height_raster(a.flight)) as ds:
         if ds.crs is None:
             ap.error("The CHM needs a coordinate reference system")
         out.mkdir(parents=True, exist_ok=True)

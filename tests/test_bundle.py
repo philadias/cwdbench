@@ -100,6 +100,29 @@ class TransferTests(unittest.TestCase):
             with self.subTest(env=env), patch.dict(os.environ, env, clear=True):
                 self.assertEqual(runpy.run_path(paths.__file__)["TILES"], expected)
 
+    def test_tile_destinations_use_the_target_layout(self):
+        root = self.base / "tiles"
+        with patch.object(paths, "TILES", self.root / "source_tiles"):
+            (paths.TILES / "C").mkdir(parents=True)
+            for key in ("A/tiles/example.png", "B/chm_overlays/example.png"):
+                self.assertEqual(bundle.destination(self.base, "tiles/" + key), root / key)
+            (root / "C").mkdir(parents=True)
+            self.assertEqual(bundle.destination(self.base, "tiles/A/tiles/example.png"),
+                             root / "C/tiles/example.png")
+            self.assertEqual(bundle.destination(self.base, "tiles/B/chm_overlays/example.png"),
+                             root / "A/chm_overlays/example.png")
+
+    def test_woodfin_sam_cache(self):
+        archive = self.root / "sam_preds"
+        archive.mkdir()
+        with patch.object(paths, "C2A", self.root), patch.object(paths, "SAM", archive):
+            (archive / "sam_A_logness.pkl").touch()
+            self.assertEqual(paths.sam_prediction("B", "logness"), archive / "sam_A_logness.pkl")
+            (archive / "sam_B_logness.pkl").touch()
+            self.assertEqual(paths.sam_prediction("B", "logness"), archive / "sam_B_logness.pkl")
+        with patch.object(paths, "SAM", self.root):
+            self.assertEqual(paths.sam_prediction("B", "logness"), self.root / "sam_B_logness.pkl")
+
     def test_published_inventory(self):
         self.assertEqual({name: count for name, count, size in bundle.inventory() if size > 0},
                          dict(evidence=797, tiles=1538, overlays=1268, weights=116,
@@ -271,7 +294,9 @@ class TransferTests(unittest.TestCase):
             analysis = paths.ANALYSIS / "figs"
             self.assertEqual(len(panels), 19)
             self.assertIn(analysis / "f1_size_aspect_A.png", panels)
-            self.assertEqual(figures.reference("f1_size_aspect_main_A.png"),
+            self.assertEqual(figures.reference("metricviews_seg_B.png"),
+                             analysis / "detector_examples/metricviews_seg_A.png")
+            self.assertEqual(figures.reference("f1_size_aspect_main_B.png"),
                              analysis / "f1_size_aspect_A.png")
             self.assertNotIn(figures.reference("f1_size_aspect_full_A.png"), panels)
             self.assertIn(analysis / "detector_examples/metricviews_seg_ACC.png", panels)

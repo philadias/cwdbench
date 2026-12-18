@@ -2,19 +2,21 @@
 
 For new imagery, start with [predicting boxes, generating SAM2 masks and reviewing with CHM overlays](annotation.md).
 
-Use **`assets/inputs/tiles/`** for model training and evaluation. The [main index](../assets/inputs/tiles/main_dataset.csv) is the split definition. A row's `image` and `annotation` fields give relative paths from this directory. A PNG and its LabelMe JSON share a filename stem.
+Place the downloaded folders in **`assets/inputs/tiles/`**. Keep the folders separate and use their released names. Two filenames occur in both Woodfin folders, but the images are different. **`A` is Woodfin A** for training and validation. **`B` is Woodfin B** for testing.
+
+Keep the [main index](../assets/inputs/tiles/main_dataset.csv) supplied with the code. It assigns each tile to a split. The `image` and `annotation` paths start at `assets/inputs/tiles/`. Each PNG has a matching LabelMe JSON file with the same base name.
 
 ```text
 assets/inputs/tiles/
   main_dataset.csv
-  C/tiles/              Woodfin A, training and validation
-  A/tiles/              Woodfin B, test
+  A/tiles/              Woodfin A, 238 training and 40 validation tiles
+  B/tiles/              Woodfin B, 259 test tiles
   ACC/tiles/            ACC, test
   deadtree_all/tiles/   DeadTrees, test
   NC/tiles/             NC, test
 ```
 
-There are 769 raw pairs. The benchmark excludes 55 marked `bad_image`. The remaining 714 contain 10,399 oriented boxes and 9,912 grouped masks. A tile with no objects is still valid. The split reserves parent row `r05` in `C` for validation. All four other sites are held out. The [site totals](reproduction.md#labels-and-protocols) include separate counts for training and validation.
+There are 769 raw pairs. The benchmark excludes 55 marked `bad_image`. The remaining 714 contain 10,399 oriented boxes and 9,912 grouped masks. A tile with no objects is still valid. The split reserves row `r05` of Woodfin A for validation. Use the other four sites only for testing. The [site totals](reproduction.md#labels-and-protocols) include separate counts for training and validation.
 
 - `obb_ref` is a four-point oriented rectangle.
 - `cwd` polygons with the same group ID form one instance. Each ungrouped polygon forms its own instance. NC has only boxes.
@@ -23,12 +25,12 @@ There are 769 raw pairs. The benchmark excludes 55 marked `bad_image`. The remai
 
 ## Height inputs
 
-The paired overlays are next to each site's `tiles/` folder. Each uses the name of its RGB tile. The two height sources have different historical folder names.
+The paired overlays are next to each site's `tiles/` folder. Each uses the name of its RGB tile. Use the folder names below to select the height source for each site.
 
 | Site | LiDAR | DSM minus DTM |
 |---|---|---|
-| `C` | `chm_overlays_pc/` | `chm_overlays_dsmdtm/` |
-| `A` | `chm_overlays/` | `chm_overlays_dsmdtm/` |
+| `A` | `chm_overlays_pc/` | `chm_overlays_dsmdtm/` |
+| `B` | `chm_overlays/` | `chm_overlays_dsmdtm/` |
 | `ACC` | `chm_overlays_pc/` | `chm_overlays/` |
 
 There are 1,268 overlays for 634 RGB tiles. For training use `prepare obb kc` or `prepare obb dsmdtm`. The builder combines RGB with the three channels of a rendered height overlay. The historical four-channel experiment arrays are unnecessary for this workflow. See the [evaluation protocol](reproduction.md#file-formats-and-selection) for the historical validation overlay choice.

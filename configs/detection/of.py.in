@@ -5,7 +5,7 @@ custom_imports = dict(
     imports=[
         'projects.OrientedFormer.orientedformer',
     ])
-data_root = '@DATA@/cwd_CtoA_dota/'
+data_root = '@DATA@/cwd_AtoB_dota/'
 dataset_type = 'DOTADataset'
 default_hooks = dict(
     checkpoint=dict(
@@ -310,7 +310,7 @@ test_dataloader = dict(
         ann_file='test/annfiles/',
         data_prefix=dict(img_path='test/images/'),
         data_root=
-        '@DATA@/cwd_CtoA_dota/',
+        '@DATA@/cwd_AtoB_dota/',
         metainfo=dict(classes=('cwd', )),
         pipeline=[
             dict(backend_args=None, type='mmdet.LoadImageFromFile'),
@@ -364,7 +364,7 @@ train_dataloader = dict(
         ann_file='train/annfiles/',
         data_prefix=dict(img_path='train/images/'),
         data_root=
-        '@DATA@/cwd_CtoA_dota/',
+        '@DATA@/cwd_AtoB_dota/',
         filter_cfg=dict(filter_empty_gt=True),
         metainfo=dict(classes=('cwd', )),
         pipeline=[
@@ -417,7 +417,7 @@ val_dataloader = dict(
         ann_file='val/annfiles/',
         data_prefix=dict(img_path='val/images/'),
         data_root=
-        '@DATA@/cwd_CtoA_dota/',
+        '@DATA@/cwd_AtoB_dota/',
         metainfo=dict(classes=('cwd', )),
         pipeline=[
             dict(backend_args=None, type='mmdet.LoadImageFromFile'),
@@ -474,4 +474,4 @@ visualizer = dict(
     vis_backends=[
         dict(type='LocalVisBackend'),
     ])
-work_dir = '@TRAIN@/orientedformer_cwd_cA_s@SEED@'
+work_dir = '@TRAIN@/orientedformer_cwd_AtoB_s@SEED@'

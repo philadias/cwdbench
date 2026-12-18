@@ -17,13 +17,13 @@ import pickle
 import cv2
 import numpy as np
 
-from configs.paths import TILES as PHASE2
+from configs import paths
 
 
 # --------------------------------------------------------------------------- GT
 def load_gt(flight, tiles_dir=None, want_cwd=False, stems=None):
     """Return {stem: {"obb": [inst...], "cwd": [inst...]}} for usable tiles of a flight."""
-    tdir = tiles_dir or os.path.join(PHASE2, flight, "tiles")
+    tdir = tiles_dir or paths.site_dir(flight) / "tiles"
     gt = {}
     for jp in sorted(glob.glob(os.path.join(tdir, "*.json"))):
         stem = os.path.splitext(os.path.basename(jp))[0]

@@ -14,24 +14,24 @@ import matplotlib as mpl; mpl.use("Agg")
 import matplotlib.pyplot as plt
 from evaluation import io as EIO
 from models.segmentation.mask_recovery import _best_obb, _oriented_box
-CW = str(paths.TILES)
-FL = sys.argv[1] if len(sys.argv) > 1 else "A"
-D = paths.EXAMPLES / FL
+FL = sys.argv[1] if len(sys.argv) > 1 else "B"
+archive_id = paths.ARCHIVE_FLIGHTS.get(FL, FL)
+D = paths.EXAMPLES / archive_id
 MR = paths.PROTOCOL
 TILE = json.load(open(D / "tiles.json"))[0]
 # (display, cached-mask key, scored key, proto json for c* + table value)
-MODELS = [("YOLO11n-seg", "masks_yolo", "yolo", f"proto_yolo_{FL}_s1"),
-          ("Mask2Former-EffNet", "masks_m2f_effnet", "m2f_effnet", f"proto_m2f_effnet_{FL}"),
-          ("Mask2Former-DINOv3", "masks_m2f_dinov3", "m2f_dinov3", f"proto_m2f_dinov3_{FL}"),
-          ("SAM +logness †", "masks_sam", "sam_logness", f"proto_sam_logness_{FL}"),
-          ("YOLOv8 dw zero-shot", "masks_yolov8_dw_zero", "yolov8_dw_zero", f"proto_yolov8_deadwood_zero_{FL}"),
-          ("YOLOv8 dw fine-tuned", "masks_yolov8_dw_ft", "yolov8_dw_ft", f"proto_yolov8_deadwood_ft_{FL}")]
-gt = EIO.load_gt(FL, f"{CW}/{FL}/tiles", want_cwd=True, stems={TILE})[TILE]
+MODELS = [("YOLO11n-seg", "masks_yolo", "yolo", f"proto_yolo_{archive_id}_s1"),
+          ("Mask2Former-EffNet", "masks_m2f_effnet", "m2f_effnet", f"proto_m2f_effnet_{archive_id}"),
+          ("Mask2Former-DINOv3", "masks_m2f_dinov3", "m2f_dinov3", f"proto_m2f_dinov3_{archive_id}"),
+          ("SAM +logness †", "masks_sam", "sam_logness", f"proto_sam_logness_{archive_id}"),
+          ("YOLOv8 dw zero-shot", "masks_yolov8_dw_zero", "yolov8_dw_zero", f"proto_yolov8_deadwood_zero_{archive_id}"),
+          ("YOLOv8 dw fine-tuned", "masks_yolov8_dw_ft", "yolov8_dw_ft", f"proto_yolov8_deadwood_ft_{archive_id}")]
+gt = EIO.load_gt(FL, want_cwd=True, stems={TILE})[TILE]
 GTM = [np.asarray(e["mask"]).astype(bool) for e in gt["cwd"]]
 OBB = [np.asarray(o["poly"], np.float64) for o in gt["obb"]]
 CACHED = {k: [np.asarray(m).astype(bool) for m in pickle.load(open(D / f"{k}.pkl", "rb")).get(TILE, [])] for _, k, _, _ in MODELS}
 scored = pickle.load(open(D / "scored_all.pkl", "rb"))
-rgb = cv2.cvtColor(cv2.imread(f"{CW}/{FL}/tiles/{TILE}.png"), cv2.COLOR_BGR2RGB)
+rgb = cv2.cvtColor(cv2.imread(f"{paths.site_dir(FL)}/tiles/{TILE}.png"), cv2.COLOR_BGR2RGB)
 H, W = GTM[0].shape
 obb_rasters = []
 for p in OBB:
@@ -107,7 +107,7 @@ for r, (disp, ck, sk, pf) in enumerate(MODELS):
             cv2.drawContours(im, cn, -1, GREEN.tolist(), 2)
     ax[r, 3].imshow(im.clip(0, 255).astype(np.uint8)); ax[r, 3].axis("off")
     ax[r, 3].set_title(("IoU_box\n" if r == 0 else "") + f"accept {rec} / {len(GTM)}", fontsize=11)
-FLAB = {"A": "B (A→B)", "ACC": "ACC (cross-site)", "deadtree_all": "deadtree (cross-domain)"}
+FLAB = {"B": "Woodfin B", "ACC": "ACC (cross-site)", "deadtree_all": "deadtree (cross-domain)"}
 fig.suptitle(f"Seg predictions re-judged under each metric — flight {FLAB.get(FL, FL)}, tile {TILE}\n"
              "AP25/AP50: each predicted mask green=accepted, red=rejected (conf≥0.25).  "
              "IoU_box: for logs recovered (union-in-OBB IoU_box ≥ 0.3), the predicted union mask is shown in green; accept = #recovered logs.",

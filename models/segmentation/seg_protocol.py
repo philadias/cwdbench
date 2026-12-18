@@ -3,7 +3,7 @@ Inputs per flight: preds {stem:[(mask_bool, score)]} (predicted at conf 0.001), 
 
 Group 1 - Mask AP25 / AP50 / AP50:95   (mask-IoU AP, greedy by score; mask_recovery.mask_ap)
 Group 2 - OBB-conditioned recovery      (mask_recovery.score_logs with B_i = GT OBB):
-          c* = argmax_c F_box(c) on flight C, frozen, then P_box/R_box/F_box at c* per flight.
+          c* = argmax_c F_box(c) on Woodfin A validation, frozen, then P_box/R_box/F_box at c* per flight.
 Reports the six numbers: AP25, AP50, AP50:95, P_box, R_box, F_box  (F_box IS Dice).
 """
 import numpy as np
@@ -52,8 +52,8 @@ def _precompute_logs(gt, preds_full, obbs):
     return cache
 
 
-def pick_cstar(gt_C, preds_C, obbs_C, grid=GRID):
-    cache = _precompute_logs(gt_C, preds_C, obbs_C)
+def pick_cstar(gt_val, preds_val, obbs_val, grid=GRID):
+    cache = _precompute_logs(gt_val, preds_val, obbs_val)
     fs = []
     for c in grid:
         Fs = []

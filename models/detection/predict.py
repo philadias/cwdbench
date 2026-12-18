@@ -51,7 +51,7 @@ def predict_tiles(model, checkpoint, directory, stems, cfg=None, device="cuda:0"
 
 
 def main(model, flight, checkpoint, out, cfg=None):
-    directory = (paths.SLICES if flight == "NC_sliced" else paths.TILES / flight) / "tiles"
+    directory = (paths.SLICES if flight == "NC_sliced" else paths.site_dir(flight)) / "tiles"
     stems = sorted(io.load_gt(flight, directory))
     if not stems:
         raise ValueError(f"No tiles under {directory}")

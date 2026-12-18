@@ -9,7 +9,7 @@ import tempfile
 from pathlib import Path
 
 from configs import paths as p
-from configs.models import DETECTORS, FUSION
+from configs.models import ARCHIVE_DETECTORS, FUSION
 from data_preparation.dataset import SITE_COUNTS
 from scripts import figures, tables, verify
 from training import recipes
@@ -35,7 +35,7 @@ def archived_references():
     yield from figures.reference_panels()
     datasets = p.ARCHIVE / "datasets"
     # The Site B detection test exports are already in evidence. The NC and
-    # DeadTrees jobs reused the C training and validation labels.
+    # DeadTrees jobs reused the Woodfin A training and validation labels.
     for split in ("train", "val"):
         yield from (datasets / "cwd_CtoA/labels" / split).glob("*.txt")
         yield from (datasets / "cwd_CtoA_dota" / split / "annfiles").glob("*.txt")
@@ -56,7 +56,7 @@ def archived_references():
     runs.add(p.OVERLAY / "ov_xattn_kcp020_obb_s0")
     for seed in range(5):
         runs.add(p.RUNS / f"yolo11n_seg_s{seed}")
-        runs.update(p.RUNS / f"{prefix}_s{seed}" for _, prefix, _ in DETECTORS.values())
+        runs.update(p.RUNS / f"{prefix}_s{seed}" for _, prefix, _ in ARCHIVE_DETECTORS.values())
         runs.update(p.OVERLAY / f"ov_{prefix}_obb_s{seed}" for _, prefix in FUSION.values())
     for run in sorted(runs):
         for pattern in ("*.py", "args.yaml", "config.yaml", "results.csv"):
@@ -96,6 +96,9 @@ def catalog(selected=GROUPS):
                 break
         else:
             raise ValueError(f"Unexpected input outside workspace and tile roots: {file}")
+        if group in ("tiles", "overlays"):
+            root, folder, rest = name.split("/", 2)
+            name = f"{root}/{public_sites.get(folder, folder)}/{rest}"
         if not file.is_file():
             raise FileNotFoundError(file)
         if name in groups[group] and groups[group][name] != file:
@@ -107,6 +110,8 @@ def catalog(selected=GROUPS):
             add("weights", f)
         if set(selected) == {"weights"}:
             return groups
+
+    public_sites = {folder: site for site, folder in p.site_folders(p.TILES).items()}
 
     # Keep the original per-run measurements and both historical label sets.
     origins = {"RUNS": p.RUNS, "CHM": p.CHM, "PROTOCOL": p.PROTOCOL}
@@ -123,7 +128,7 @@ def catalog(selected=GROUPS):
                  "dataset/all_verified_data/ortho_tiles_153607_verified/tiles_index.csv"):
         add("evidence", p.input_path(name))
     for site in SITE_COUNTS:
-        for f in (p.TILES / site / "tiles").iterdir():
+        for f in (p.site_dir(site) / "tiles").iterdir():
             if f.suffix in (".json", ".png"):
                 add("tiles", f)
     for f in verify.paper_assets():
@@ -167,6 +172,11 @@ def destination(base, name):
     rel = Path(name)
     if rel.is_absolute() or ".." in rel.parts or not rel.parts:
         raise ValueError(f"Unsafe bundle path {name}")
+    # Manifest keys always follow the release layout. Resolve the destination
+    # independently of CWD_TILES, which may point to an older source tree.
+    if len(rel.parts) >= 3 and rel.parts[0] == "tiles" and rel.parts[1] in ("A", "B"):
+        root, site, *rest = rel.parts
+        rel = Path(root, p.site_folders(base / root).get(site, site), *rest)
     out = base / rel
     if out.parent.resolve() != out.parent:
         raise ValueError(f"Refusing redirected destination {out.parent}")

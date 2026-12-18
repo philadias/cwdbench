@@ -4,7 +4,7 @@ import json
 import re
 from statistics import mean, pstdev
 from configs import paths as p
-from configs.models import DETECTORS, FUSION, MASKS, SITES
+from configs.models import ARCHIVE_DETECTORS as DETECTORS, ARCHIVE_SITES as SITES, FUSION, MASKS
 
 EVIDENCE = p.RESULTS / "evidence"
 SNAPSHOT = EVIDENCE / "observations.json"

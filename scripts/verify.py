@@ -42,7 +42,7 @@ def evidence(live):
 
 
 def label_changes():
-    current = {img.stem: len(boxes) for img, boxes, _ in dataset.tiles("A")}
+    current = {img.stem: len(boxes) for img, boxes, _ in dataset.tiles("B")}
     historical = []
     for tag in ("cwd_CtoA/labels/test", "cwd_CtoA_dota/test/annfiles"):
         directory = p.ARCHIVE / "datasets" / tag
@@ -122,6 +122,7 @@ def paper_weights():
 def paper_assets():
     """Additional paper inputs shared by live verification and the transfer command."""
     needed = []
+    # The immutable paper predictions retain their original flight IDs.
     for site in ("A", "ACC", "deadtree_all", "NC"):
         keys = ["yolo11n", "o2_rtdetr", "oriented_rcnn", "strip_rcnn"]
         if site != "NC":
@@ -136,12 +137,13 @@ def paper_assets():
         needed.extend(p.PREDS / f"{key}_{site}.pkl" for key in keys)
     needed += [p.input_path("notes/dataset_coverage_map_satellite_relabeled4.svg"),
                p.input_path("supp_sample_dataset/README.md")]
-    for site, variants in {"C": ("chm_overlays_pc", "chm_overlays_dsmdtm"),
-                           "A": ("chm_overlays", "chm_overlays_dsmdtm"),
+    for site, variants in {"A": ("chm_overlays_pc", "chm_overlays_dsmdtm"),
+                           "B": ("chm_overlays", "chm_overlays_dsmdtm"),
                            "ACC": ("chm_overlays_pc", "chm_overlays")}.items():
         images = [im for im, *_ in dataset.tiles(site)]
+        folder = p.site_dir(site)
         for source in variants:
-            needed.extend(p.TILES / site / source / im.name for im in images)
+            needed.extend(folder / source / im.name for im in images)
     return needed
 
 
@@ -155,7 +157,7 @@ def main():
     stats = list(bundle.inventory())
     print(f"{len(stats)} manifests describe {sum(n for _, n, _ in stats):,} inputs. "
           "Use bundle check --local to verify file contents.")
-    print(f"Checked {len(dataset.read_index())} split entries against the tile manifest")
+    print(f"Checked {len(dataset.read_public_index())} split entries against the tile manifest")
     evidence(args.live)
     if args.live:
         assets()
