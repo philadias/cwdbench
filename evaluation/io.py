@@ -23,8 +23,12 @@ from configs import paths
 # --------------------------------------------------------------------------- GT
 def load_gt(flight, tiles_dir=None, want_cwd=False, stems=None):
     """Return {stem: {"obb": [inst...], "cwd": [inst...]}} for usable tiles of a flight."""
+    return {name: labels for name, labels, _ in iter_gt(flight, tiles_dir, want_cwd, stems)}
+
+
+def iter_gt(flight, tiles_dir=None, want_cwd=False, stems=None):
+    """Yield one tile at a time, including labeled tiles with no objects."""
     tdir = tiles_dir or paths.site_dir(flight) / "tiles"
-    gt = {}
     for jp in sorted(glob.glob(os.path.join(tdir, "*.json"))):
         stem = os.path.splitext(os.path.basename(jp))[0]
         if stems is not None and stem not in stems:
@@ -52,8 +56,7 @@ def load_gt(flight, tiles_dir=None, want_cwd=False, stems=None):
             cv2.fillPoly(mask, [p.round().astype(np.int32) for p in polys], 1)
             single = polys[0] if len(polys) == 1 and len(polys[0]) == 4 else None
             cwd.append({"poly": single, "mask": mask.astype(bool), "xywhr": None})
-        gt[stem] = {"obb": obb, "cwd": cwd}
-    return gt
+        yield stem, {"obb": obb, "cwd": cwd}, (H, W)
 
 
 # --------------------------------------------------------------------------- predictions: file
@@ -79,6 +82,15 @@ def _parse_row(r):
     raise ValueError(f"unrecognized prediction row of length {len(r)}: {r[:12]}")
 
 
+def unique_keys(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"Duplicate JSON key {key!r}")
+        result[key] = value
+    return result
+
+
 def load_pred_file(path):
     """Load a predictions dict from .json/.pkl (any format handled by _parse_row).
 
@@ -86,12 +98,19 @@ def load_pred_file(path):
     `ens_preds/*.pkl` and `o2preds.json` dumps -- so every model plugs into the same evaluator.
     """
     if path.endswith(".pkl"):
-        raw = pickle.load(open(path, "rb"))
+        with open(path, "rb") as stream:
+            raw = pickle.load(stream)
     else:
-        raw = json.load(open(path))
+        with open(path) as stream:
+            raw = json.load(stream, object_pairs_hook=unique_keys)
+    if not isinstance(raw, dict):
+        raise ValueError("Expected a JSON object mapping tile names to predictions")
     out = {}
     for k, rows in raw.items():
-        out[os.path.splitext(k)[0]] = [_parse_row(r) for r in rows]
+        stem = os.path.splitext(k)[0]
+        if stem in out:
+            raise ValueError(f"Duplicate prediction tile {stem}")
+        out[stem] = [_parse_row(r) for r in rows]
     return out
 
 

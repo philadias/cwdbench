@@ -7,7 +7,7 @@ Group 2 - OBB-conditioned recovery      (mask_recovery.score_logs with B_i = GT 
 Reports the six numbers: AP25, AP50, AP50:95, P_box, R_box, F_box  (F_box IS Dice).
 """
 import numpy as np
-from models.segmentation.mask_recovery import score_logs, mask_ap
+from models.segmentation.mask_recovery import MaskAP, score_logs
 
 IOUS = [0.25] + [round(0.5 + 0.05 * i, 2) for i in range(10)]
 GRID = [round(c, 3) for c in np.arange(0.05, 0.701, 0.025)]
@@ -48,12 +48,24 @@ def _precompute_logs(gt, preds_full, obbs):
                 cl = pm[y0:y1, x0:x1] & bm
                 if cl.any():
                     clips.append((cl, sc))
-            cache.append((Gc, int(Gc.sum()), clips))
+            cache.append((Gc.copy(), int(Gc.sum()), clips))
     return cache
 
 
 def pick_cstar(gt_val, preds_val, obbs_val, grid=GRID):
-    cache = _precompute_logs(gt_val, preds_val, obbs_val)
+    return _select_threshold(_precompute_logs(gt_val, preds_val, obbs_val), grid)
+
+
+def validation_threshold(tiles):
+    """Select the same threshold as pick_cstar while decoding one tile at a time."""
+    cache = []
+    for stem, labels, predictions in tiles:
+        gt = {stem: labels}
+        cache.extend(_precompute_logs(gt, {stem: predictions}, obbs_of(gt)))
+    return _select_threshold(cache, GRID)[0]
+
+
+def _select_threshold(cache, grid):
     fs = []
     for c in grid:
         Fs = []
@@ -71,11 +83,22 @@ def pick_cstar(gt_val, preds_val, obbs_val, grid=GRID):
 
 
 def six_metrics(gt, preds_full, cstar):
-    obbs = obbs_of(gt)
-    gt_masks = {st: [i["mask"] for i in d["cwd"]] for st, d in gt.items()}
-    preds_ap = {st: sorted(preds_full.get(st, []), key=lambda x: -x[1])[:150] for st in gt}
-    aps = mask_ap(preds_ap, gt_masks, IOUS)
-    recs = score_logs(gt, {st: [(m, s) for m, s in preds_full.get(st, []) if s >= cstar] for st in gt}, obbs)
+    return score_tiles(((st, labels, preds_full.get(st, [])) for st, labels in gt.items()), cstar)
+
+
+def score_tiles(tiles, cstar):
+    """Use the same protocol for model outputs and saved instance masks."""
+    ap = MaskAP(IOUS)
+    recs = []
+    for stem, labels, predictions in tiles:
+        ranked = sorted(predictions, key=lambda pair: -pair[1])[:150]
+        ap.add(ranked, [item["mask"] for item in labels["cwd"]])
+        keep = [(mask, score) for mask, score in predictions if score >= cstar]
+        gt = {stem: labels}
+        recs.extend(score_logs(gt, {stem: keep}, obbs_of(gt)))
+    if not recs:
+        raise ValueError("No usable labeled masks found. Check the site and annotations.")
+    aps = ap.compute()
     P = np.mean([r["P"] for r in recs]); R = np.mean([r["R"] for r in recs]); F = np.mean([r["F"] for r in recs])
     I = np.mean([r["IoU"] for r in recs])
     return dict(mAP25=float(aps[0.25]), mAP50=float(aps[0.5]), mAP50_95=float(np.mean([aps[t] for t in IOUS[1:]])),

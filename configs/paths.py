@@ -153,7 +153,7 @@ SLICES = WORK / "NC_sliced"
 
 # User-facing names for the environments selected by the training recipes.
 ENV_NAMES = {
-    "cu121": "yolo", "tcd_env": "mask2former", "samgeo_env": "sam2",
+    "scoring": "scoring", "cu121": "yolo", "tcd_env": "mask2former", "samgeo_env": "sam2",
     "alserver_yolo": "geometry", "labelme": "labelme",
     **{name: name for name in DETECTOR_LIBS},
 }
@@ -169,6 +169,8 @@ def python(env):
         local = folder / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
         if local.is_file():
             return local
+    if env == "scoring":
+        return python("cu121")  # The YOLO installation includes the scoring packages.
     if env == "labelme":
         return Path(sys.executable)
     base = SHARED if env in ("samgeo_env", "tcd_env", "alserver_yolo", "m2f") else WS

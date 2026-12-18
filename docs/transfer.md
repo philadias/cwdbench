@@ -7,7 +7,7 @@ Use the directory containing `bench.py` as the root of the CWDBench repository. 
 | `.gitignore`, `README.md`, `bench.py` | Repository rules, introduction and command line |
 | `configs/`, `data_preparation/`, `models/`, `training/` | Configuration templates, spatial index, data preparation and training |
 | `evaluation/`, `inference/`, `visualization/`, `scripts/` | Scoring, geospatial inference, plots and checks |
-| `tests/`, `docs/`, `environments/` | Tests, instructions, package versions, framework revisions and the Strip R-CNN patch |
+| `examples/`, `tests/`, `docs/`, `environments/` | Runnable examples, tests, instructions, package versions, framework revisions and the Strip R-CNN patch |
 | `results/` | Small observation files, paper values, label comparison, tables and figure inventory |
 | `assets/inputs/tiles/main_dataset.csv` | Published split, per-tile counts and hashes |
 | `assets/manifests/*.json` | Eight lists of input paths, sizes and SHA-256 hashes |

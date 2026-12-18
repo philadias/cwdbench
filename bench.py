@@ -23,7 +23,8 @@ FLIGHTS = ("A", "B", "ACC", "deadtree_all", "NC", "NC_sliced")
 TOOLS = {
     "selftest": ("alserver_yolo", "evaluation.selftest", "run geometry and scoring tests"),
     "replay": ("cu121", "tests.replay", "compare current and archived Site B labels"),
-    "evaluate": ("cu121", "evaluation.run_eval", "score detections or masks"),
+    "evaluate": ("cu121", "evaluation.run_eval", "score detections and centerlines"),
+    "evaluate-masks": ("scoring", "evaluation.run_masks", "score saved instance masks against the benchmark"),
     "sam-annotations": ("samgeo_env", "data_preparation.sam_masks.annotations", "propose LabelMe annotations with SAM2"),
     "chm-examples": ("cu121", "visualization.dump_chm_examples", "export height fusion examples"),
     "chm-recovered": ("cu121", "visualization.dump_chm_recovered", "show detections recovered by height fusion"),
@@ -41,7 +42,7 @@ TOOLS = {
 
 
 def parser():
-    ap = argparse.ArgumentParser(description=__doc__, epilog="See README.md for the dataset layout and docs/commands.md for training recipes.")
+    ap = argparse.ArgumentParser(description=__doc__, epilog="See docs/baselines.md for training, docs/inference.md for predictions and docs/evaluation.md for scoring.")
     ap.add_argument("--bundled", action="store_true", help="use local files under assets/inputs and assets/weights")
     ap.add_argument("--dry-run", action="store_true", help="show external commands without executing")
     subs = ap.add_subparsers(dest="command", required=True, metavar="COMMAND")
@@ -166,13 +167,16 @@ def main():
         (tables if command == "tables" else verify).main()
     elif command in TOOLS:
         env, module, _ = TOOLS[command]
-        if command in ("evaluate", "mosaic", "geotiff", "chm-overlays", "sam-annotations", "tile-mosaic"):
+        if command in ("evaluate", "evaluate-masks", "mosaic", "geotiff", "chm-overlays", "sam-annotations", "tile-mosaic"):
             for i, arg in enumerate(other[:-1]):
                 if arg in ("--pred", "--validation", "--tiles-dir", "--tiles", "--image", "--weights",
                            "--config", "--tiles-index", "--acc-frame-geom", "--index", "--chm-raster", "--out", "--src"):
                     other[i+1] = str(Path(other[i+1]).resolve())
-        if command == "evaluate" and ("mask" in other or "both" in other):
-            env = "alserver_yolo"
+        if command == "evaluate":
+            if "mask" in other or "both" in other:
+                env = "alserver_yolo"
+            elif not any(arg.endswith(".pt") for arg in other):
+                env = "scoring"
         if command in ("mosaic", "geotiff") and "oriented_rcnn" in other:
             env = "striprcnn"
         launch(env, ["-m", module, *other])
@@ -207,7 +211,7 @@ def main():
             ap.error("Expected confidence in [0, 1]")
         out = p.WORK / "metrics" / (args.predictions.stem + "_NC.json")
         legacy = ["--legacy-best-f1"] if args.legacy_best_f1 else []
-        launch("cu121", ["-m", "evaluation.nc", args.predictions.resolve(), out, args.conf, *legacy])
+        launch("scoring", ["-m", "evaluation.nc", args.predictions.resolve(), out, args.conf, *legacy])
     elif command == "segment":
         if args.model in recipes.M2F and args.seed:
             ap.error("Mask2Former uses a single run")

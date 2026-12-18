@@ -5,7 +5,8 @@
 | I want to… | Start here |
 |---|---|
 | Check saved results or prepare labels | [First step](#first-step) |
-| Detect logs, train YOLO, use height data or score predictions | [YOLO](#yolo) |
+| Score box or mask predictions saved by any model | [CPU scoring](#score-saved-predictions) |
+| Detect logs, train YOLO or use height data | [YOLO](#yolo) |
 | Train Mask2Former, split a GeoTIFF into tiles or make height overlays | [Mask2Former](#mask2former) |
 | Generate masks from existing boxes | [SAM2](#sam2) |
 | Review or edit labels with optional canopy height overlays | [LabelMe](#labelme) |
@@ -34,14 +35,27 @@ Look for `Checks passed`. The table check reports how many values match the pape
 
 ## Before installing a model
 
-- The examples use **Linux, Bash and a 64-bit Intel or AMD processor**. Use Python 3.12 for YOLO, Mask2Former, SAM2 and LabelMe. Geometry and the other detectors use Python 3.10. You only need the version for your task.
+- The examples use **Linux, Bash and a 64-bit Intel or AMD processor**. Use Python 3.12 for scoring, YOLO, Mask2Former, SAM2 and LabelMe. Geometry and the other detectors use Python 3.10. You only need the version for your task.
 - Stay in the folder containing `bench.py`. Copy the whole block for your task into the terminal. It installs packages under `work/`. CWDBench finds them automatically, even after you close the terminal.
 - **NVIDIA GPU** — Run `nvidia-smi` to check that your GPU is visible. The commands below install PyTorch with CUDA support. The numbers in the download addresses identify the CUDA version, such as `cu121` for 12.1.
-- **CPU only** — Replace the last part of the PyTorch address, such as `/cu121` or `/cu126`, with `/cpu`. You can check the packages and try small examples with `--device cpu` where supported. Use a GPU for the paper training runs. LabelMe needs a desktop and skips PyTorch entirely.
+- **CPU only** — Replace the last part of the PyTorch address, such as `/cu121` or `/cu126`, with `/cpu`. You can check the packages and try small examples with `--device cpu` where supported. Use a GPU for the paper training runs. Scoring saved files needs only three CPU packages. LabelMe needs a desktop. Both skip PyTorch.
 
-Each setup includes `check-env`. Look for **Package check passed** and, for a model, your GPU name or `CPU only`. The check loads the packages and runs a small calculation. It uses no data or weights. Download the [dataset](../README.md#dataset) and [model files](../README.md#model-weights) separately when your task needs them.
+Each setup includes `check-env`. Look for **Package check passed** and, for a model, your GPU name or `CPU only`. The check imports the packages. For models, it also runs a small calculation. It uses no data or weights. Download the [dataset](../README.md#dataset) and [model files](../README.md#model-weights) separately when your task needs them.
 
 We tested the GPU commands on a Tesla V100. For Mask2Former and SAM2, use the CUDA 12.6 commands below on this card. The CUDA 13 packages recorded in the original [version list](versions.json) can detect a V100 but fail when they try to use it.
+
+## Score saved predictions
+
+Use this setup to [evaluate boxes or instance masks](../docs/evaluation.md) from any model. It needs Python 3.12, NumPy, SciPy and OpenCV. You can skip this installation if you already installed the YOLO environment below.
+
+```bash
+python3.12 -m venv work/envs/scoring
+work/envs/scoring/bin/python -m pip install -r environments/scoring.txt
+python3 -B bench.py check-env scoring
+python3 -B examples/quickstart.py
+```
+
+Look for `Example passed`. The [example](../examples/README.md) uses synthetic inputs and needs no dataset, weights or GPU. To run a detector on images, install its model environment too.
 
 ## YOLO
 
@@ -56,7 +70,7 @@ py=work/envs/yolo/bin/python
 python3 -B bench.py check-env yolo
 ```
 
-Preview a training command with `python3 -B bench.py --dry-run train yolo11n --seed 0`. This prints the command without starting a job. To train, [prepare the boxes](../README.md#dataset) and place `yolo11n-obb.pt` in `assets/weights/pretrained/yolo/`. To make predictions, use a [trained checkpoint](../docs/checkpoints.md).
+Preview a training command with `python3 -B bench.py --dry-run train yolo11n --seed 0`. This prints the command without starting a job. The [YOLO11n walkthrough](../docs/baselines.md#yolo11n) links to the starting weights and covers training. To [run predictions](../docs/inference.md), use a trained checkpoint.
 
 ## Mask2Former
 
@@ -99,7 +113,7 @@ SAM2_BUILD_CUDA=0 "$py" -m pip install --no-build-isolation -r environments/sam2
 python3 -B bench.py check-env sam2
 ```
 
-Place the original SAM2 Hiera Large file at `assets/weights/pretrained/sam2/sam2_hiera_large.pt`. Follow the [annotation steps](../docs/annotation.md#2-predict-boxes-and-generate-masks) for existing boxes or new predictions. The separate `sam-eval` command scores saved masks using the [YOLO packages](#yolo).
+Download the [original SAM2 Hiera Large weights](https://huggingface.co/facebook/sam2-hiera-large/blob/main/sam2_hiera_large.pt) and save the file as `assets/weights/pretrained/sam2/sam2_hiera_large.pt`. Follow the [annotation steps](../docs/annotation.md#2-predict-boxes-and-generate-masks) for existing boxes or new predictions. The separate `sam-eval` command scores saved masks using the [YOLO packages](#yolo).
 
 ## LabelMe
 
@@ -148,6 +162,7 @@ python3 -B bench.py selftest
 
 | Task | Optional setting |
 |---|---|
+| Saved box and mask predictions | `CWD_PY_SCORING` |
 | YOLO | `CWD_PY_CU121` |
 | Mask2Former | `CWD_PY_TCD_ENV` |
 | SAM2 | `CWD_PY_SAMGEO_ENV` |

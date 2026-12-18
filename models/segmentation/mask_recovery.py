@@ -18,50 +18,63 @@ def _mbox(m):
     return xs.min(), ys.min(), xs.max(), ys.max(), int(m.sum())
 
 
+class MaskAP:
+    """Keep matches and scores across tiles so mask arrays can be released after each one."""
+
+    def __init__(self, thresholds):
+        self.rows = {t: [] for t in thresholds}
+        self.n_gt = 0
+
+    def add(self, predictions, targets):
+        self.n_gt += len(targets)
+        truth = [(m, box) for m in targets if (box := _mbox(m)) is not None]
+        # Each threshold has its own one-to-one matching, in descending score order.
+        used = {t: set() for t in self.rows}
+        for mask, score in sorted(predictions, key=lambda pair: -pair[1]):
+            box = _mbox(mask)
+            if box is None:
+                continue
+            x0, y0, x1, y1, area = box
+            overlaps = []
+            for i, (target, (gx0, gy0, gx1, gy1, ga)) in enumerate(truth):
+                left, right = max(x0, gx0), min(x1, gx1)
+                top, bottom = max(y0, gy0), min(y1, gy1)
+                if left > right or top > bottom:
+                    continue
+                region = np.s_[top:bottom + 1, left:right + 1]
+                inter = int((mask[region] & target[region]).sum())
+                overlaps.append((i, inter / (area + ga - inter)))
+            overlaps.sort(key=lambda pair: -pair[1])
+            for t, rows in self.rows.items():
+                match = next((i for i, iou in overlaps if iou >= t and i not in used[t]), None)
+                if match is not None:
+                    used[t].add(match)
+                rows.append((score, int(match is not None)))
+
+    def compute(self):
+        return {t: _average_precision(rows, self.n_gt) for t, rows in self.rows.items()}
+
+
+def _average_precision(rec_rows, n_gt):
+    rec_rows.sort(key=lambda x: -x[0])
+    tp = np.array([r[1] for r in rec_rows]); fp = 1 - tp
+    tpc, fpc = np.cumsum(tp), np.cumsum(fp)
+    recall = tpc / max(n_gt, 1); prec = tpc / np.maximum(tpc + fpc, 1e-9)
+    mrec = np.concatenate([[0], recall, [1]]); mpre = np.concatenate([[0], prec, [0]])
+    for i in range(len(mpre) - 1, 0, -1):
+        mpre[i - 1] = max(mpre[i - 1], mpre[i])
+    idx = np.where(mrec[1:] != mrec[:-1])[0]
+    return float(np.sum((mrec[idx + 1] - mrec[idx]) * mpre[idx + 1]))
+
+
 def mask_ap(preds_by_stem, gt_by_stem, iou_thrs):
-    """COCO-style all-point mask AP (mask-IoU, greedy by score) at each IoU in iou_thrs.
-    preds: {stem:[(mask_bool,score)]}; gt: {stem:[mask_bool]}. Bbox pre-filter for speed."""
-    n_gt = sum(len(v) for v in gt_by_stem.values())
-    # per tile: pred (mask,score,bbox), gt (mask,bbox)
-    prep = {}
-    for st in preds_by_stem:
-        gts = [(g, _mbox(g)) for g in gt_by_stem.get(st, [])]
-        gts = [(g, b) for g, b in gts if b is not None]
-        prs = sorted([(m, s, _mbox(m)) for m, s in preds_by_stem[st]], key=lambda x: -x[1])
-        prs = [(m, s, b) for m, s, b in prs if b is not None]
-        prep[st] = (prs, gts)
-    aps = {}
-    for t in iou_thrs:
-        rec_rows = []
-        for st, (prs, gts) in prep.items():
-            used = set()
-            gm = [g for g, _ in gts]; gb = [b for _, b in gts]
-            for m, s, (px0, py0, px1, py1, pa) in prs:
-                best, bi = 0.0, -1
-                for gi in range(len(gm)):
-                    if gi in used:
-                        continue
-                    gx0, gy0, gx1, gy1, ga = gb[gi]
-                    if px1 < gx0 or gx1 < px0 or py1 < gy0 or gy1 < py0:
-                        continue                                  # bbox disjoint -> IoU 0
-                    inter = (m & gm[gi]).sum()
-                    iou = inter / (pa + ga - inter) if (pa + ga - inter) else 0.0
-                    if iou > best:
-                        best, bi = iou, gi
-                tp = best >= t
-                if tp:
-                    used.add(bi)
-                rec_rows.append((s, 1 if tp else 0))
-        rec_rows.sort(key=lambda x: -x[0])
-        tp = np.array([r[1] for r in rec_rows]); fp = 1 - tp
-        tpc, fpc = np.cumsum(tp), np.cumsum(fp)
-        recall = tpc / max(n_gt, 1); prec = tpc / np.maximum(tpc + fpc, 1e-9)
-        mrec = np.concatenate([[0], recall, [1]]); mpre = np.concatenate([[0], prec, [0]])
-        for i in range(len(mpre) - 1, 0, -1):
-            mpre[i - 1] = max(mpre[i - 1], mpre[i])
-        idx = np.where(mrec[1:] != mrec[:-1])[0]
-        aps[t] = float(np.sum((mrec[idx + 1] - mrec[idx]) * mpre[idx + 1]))
-    return aps
+    """Mask AP at each overlap threshold, with one confidence ranking across tiles."""
+    ap = MaskAP(iou_thrs)
+    for stem, predictions in preds_by_stem.items():
+        ap.add(predictions, gt_by_stem.get(stem, []))
+    for stem in gt_by_stem.keys() - preds_by_stem.keys():
+        ap.add([], gt_by_stem[stem])
+    return ap.compute()
 
 
 def _best_obb(G, obb_rasters, obb_polys):

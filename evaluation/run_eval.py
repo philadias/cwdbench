@@ -2,8 +2,9 @@
 import argparse
 import os
 import json
+from pathlib import Path
 from configs import paths
-from data_preparation.dataset import split
+from data_preparation.dataset import read_public_index
 
 from . import io as EIO
 from . import metrics as M
@@ -18,7 +19,7 @@ def build_images(pred, gt, key):
 
 
 def main():
-    ap = argparse.ArgumentParser(formatter_class=argparse.ArgumentDefaultsHelpFormatter)
+    ap = argparse.ArgumentParser(prog="bench.py evaluate", formatter_class=argparse.ArgumentDefaultsHelpFormatter)
     ap.add_argument("--pred", required=True, help="YOLO .pt checkpoint, or a .json/.pkl predictions file")
     ap.add_argument("--gt-flight", default="B", help="site to score (default B, the Woodfin test set)")
     ap.add_argument("--tiles-dir", default="", help="override tiles dir (default assets/inputs/tiles/<flight>/tiles)")
@@ -47,8 +48,10 @@ def main():
     if not gt:
         ap.error(f"No ground truth at {tiles_dir}")
     if args.validation:
-        woodfin_a = EIO.load_gt("A")
-        val = {f.stem: woodfin_a[f.stem] for f, _, _ in split()["val"]}
+        held_out = {Path(row["image"]).stem for row in read_public_index().values() if row["split"] == "val"}
+        val = EIO.load_gt("A", stems=held_out)
+        if val.keys() != held_out:
+            ap.error("Missing Woodfin A validation labels. Check the dataset with audit-data.")
         if args.validation.endswith(".pt"):
             val_pred = EIO.yolo_predict(args.validation, paths.site_dir("A") / "tiles", sorted(val),
                                         args.imgsz, args.pred_conf, args.task, args.device)
@@ -74,8 +77,8 @@ def main():
     if not gt.keys() & pred.keys():
         ap.error("No prediction stems match this site")
     # Woodfin A and B share two filenames, so a nonempty intersection can hide a site swap.
-    if not args.tiles_dir and args.gt_flight in ("A", "B") and gt.keys() - pred.keys():
-        ap.error(f"Missing predictions for {len(gt.keys() - pred.keys())} Woodfin {args.gt_flight} tiles. "
+    if not args.tiles_dir and gt.keys() - pred.keys():
+        ap.error(f"Missing predictions for {len(gt.keys() - pred.keys())} tiles at {args.gt_flight}. "
                  "Check the site and include an empty list for each tile with no detections.")
 
     # detection + OBB-centerline on the obb_ref GT
@@ -91,7 +94,8 @@ def main():
         if args.centerline == "mask":
             res["correspondence"].pop("obb", None)
 
-    print(f"\npred: {args.pred}\nGT: flight {args.gt_flight} ({len(stems)} tiles)   "
+    target = args.tiles_dir or f"flight {args.gt_flight}"
+    print(f"\npred: {args.pred}\nGT: {target} ({len(stems)} tiles)   "
           f"centerline: {args.centerline}\n")
     print(M.format_report(res))
     if args.save:

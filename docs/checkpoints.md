@@ -1,6 +1,6 @@
 # Choose a checkpoint
 
-You can [rebuild the tables](../README.md#quick-start) without downloading weights. We will post separate public download links for the full collection in the [Model weights section](../README.md#model-weights).
+You can [rebuild the tables](../README.md#quick-start) without downloading weights. For training, see the [starting weights](baselines.md). We will post separate public download links for the full collection in the [Model weights section](../README.md#model-weights).
 
 ## Seven recommended checkpoints
 

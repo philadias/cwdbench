@@ -36,6 +36,25 @@ class EnvironmentTests(unittest.TestCase):
         self.assertEqual(paths.python("tcd_env"), paths.SHARED / "envs/tcd_env/bin/python")
         self.assertEqual(paths.python("labelme"), Path(sys.executable))
 
+    def test_scoring_falls_back_to_existing_yolo_setup(self):
+        with patch.dict(os.environ, {"CWD_PY_CU121": sys.executable}):
+            self.assertEqual(paths.python("scoring"), Path(sys.executable))
+
+    def test_scoring_commands_choose_a_compatible_environment(self):
+        for args, expected in [
+                (["evaluate-masks", "--pred", "masks.json"], "scoring"),
+                (["evaluate", "--pred", "boxes.json"], "scoring"),
+                (["evaluate", "--pred", "model.pt"], "cu121"),
+                (["evaluate", "--pred", "boxes.json", "--validation", "model.pt"], "cu121"),
+                (["evaluate", "--pred", "model.pt", "--centerline", "mask"], "alserver_yolo")]:
+            with self.subTest(args=args), patch.object(sys, "argv", ["bench.py", *args]), \
+                 patch.object(paths, "python", return_value=Path(sys.executable)) as resolve, \
+                 patch.object(bench.subprocess, "run") as run:
+                run.return_value.returncode = 0
+                bench.main()
+                resolve.assert_called_once_with(expected)
+                self.assertIn(str(Path(args[2]).resolve()), run.call_args.args[0])
+
     def test_check_uses_the_same_python_as_training(self):
         with patch.object(sys, "argv", ["bench.py", "check-env", "yolo"]), \
              patch.object(paths, "python", return_value=Path(sys.executable)) as resolve, \

@@ -1,5 +1,7 @@
 # Running the benchmark
 
+For a walkthrough, choose [training a baseline](baselines.md), [running predictions](inference.md), [using your own model](custom_models.md) or [evaluating results](evaluation.md). The [examples](../examples/README.md) include a small CPU test.
+
 Run all commands from `CWDBench/`. [Environment setup](../environments/README.md) explains how to change interpreter and input locations. GPU examples assume a device exposed as CUDA device 0. The examples using existing weights are independent of the fresh training jobs.
 
 ## Prepare the data
@@ -77,6 +79,8 @@ python3 bench.py merge-nc work/preds/yolo11n_NC_sliced_s0.pkl --conf 0.354174762
 ```
 
 ## Score CHM and segmentation
+
+To score predicted masks saved as JSON, follow the [mask format](custom_models.md#instance-masks) and [evaluation steps](evaluation.md#score-masks). The commands below use checkpoints or cached SAM2 predictions.
 
 ```bash
 python3 bench.py prepare obb kc

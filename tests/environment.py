@@ -4,6 +4,9 @@ import sys
 
 def check(name):
     print(f"Checking {name} with {sys.executable}", flush=True)
+    if name == "scoring":
+        from evaluation import run_eval, run_masks
+        return
     if name == "labelme":
         from data_preparation.annotation.labelme_chm import apply_patches
         apply_patches()
@@ -25,7 +28,7 @@ def check(name):
     if name == "yolo":
         from training import yolo
         from models.chm_fusion import native_overlay
-        from evaluation import run_eval
+        from evaluation import run_eval, run_masks
     elif name == "mask2former":
         import rasterio
         import pyproj

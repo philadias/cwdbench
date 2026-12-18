@@ -75,4 +75,4 @@ python3 -B bench.py check-env striprcnn
 
 Look for `Package check passed` and your GPU name. The check reads the model settings. For Strip R-CNN, it also verifies the five changed files. If you see a missing `mmcv` package, check that you used Python 3.10 and the CUDA 11.8 command for your model.
 
-To train, [install the dataset](../docs/datasets.md), run `python3 -B bench.py prepare dota` and place the required [pretrained files](../assets/manifests/weights.json) in `assets/weights/pretrained/detectors/`. Use the model name from the table in the [training instructions](../docs/commands.md#train). To score saved predictions, also install the [YOLO packages](README.md#yolo).
+To train, [install the dataset](../docs/datasets.md), run `python3 -B bench.py prepare dota` and place the required [pretrained files](../assets/manifests/weights.json) in `assets/weights/pretrained/detectors/`. The [baseline guide](../docs/baselines.md#other-detectors) lists the files and command for each model. To score saved predictions, install the [CPU scoring packages](README.md#score-saved-predictions) or use an existing YOLO installation.

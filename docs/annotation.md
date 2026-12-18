@@ -32,7 +32,7 @@ The generator accepts the tiler's filenames directly. No renaming or benchmark f
 For automatic labeling, install [YOLO](../environments/README.md#yolo) for boxes and [SAM2](../environments/README.md#sam2) for masks. Place these two files from the [weights collection](../README.md#model-weights) in the paths shown.
 
 - `assets/weights/detection/yolo11n/seed_0/best.pt`
-- `assets/weights/pretrained/sam2/sam2_hiera_large.pt`
+- [SAM2 Hiera Large](https://huggingface.co/facebook/sam2-hiera-large/blob/main/sam2_hiera_large.pt) at `assets/weights/pretrained/sam2/sam2_hiera_large.pt`
 
 Choose **one** of the following approaches. Use a fresh output directory to avoid overwriting reviewed labels.
 

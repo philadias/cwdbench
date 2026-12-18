@@ -27,6 +27,7 @@
   <a href="#benchmark-results">Results</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
   <a href="environments/README.md">Installation</a> &nbsp;·&nbsp;
+  <a href="examples/README.md">Examples</a> &nbsp;·&nbsp;
   <a href="#citation">Citation</a> &nbsp;·&nbsp;
   <a href="#contact">Contact</a>
 </p>
@@ -59,7 +60,17 @@ A small offset can sharply reduce the overlap between two long, narrow boxes. CW
 
 ## 🚀 Quick start
 
-**Want to train a model, run predictions or label images?** Start with the [installation guide](environments/README.md). Choose your task and copy the commands for that task. Each section ends with a check you can run before downloading any images or weights.
+**New to CWDBench?** Try the [two-tile example](examples/README.md#try-the-scorers) on a CPU. It runs both scorers without downloading the dataset or model weights.
+
+| I want to… | Start here |
+|---|---|
+| Train a paper baseline | [Choose a model and prepare its data](docs/baselines.md) |
+| Detect logs in new images or run a trained model | [Run predictions](docs/inference.md) |
+| Compare my own detector or instance segmentation model | [Export custom predictions](docs/custom_models.md) |
+| Score prediction files and interpret the results | [Evaluation guide](docs/evaluation.md) |
+| Label images with SAM2 and canopy height overlays | [Annotation guide](docs/annotation.md) |
+
+The [installation guide](environments/README.md) lists the packages needed for each task.
 
 **Just checking the paper tables?** Use Python 3.10 or newer. From the directory containing `bench.py`, run the commands below. They use saved measurements and require no extra packages, GPU, dataset or model weights.
 
@@ -98,7 +109,9 @@ python3 -B bench.py prepare obb
 
 ## 📦 Model weights
 
-**Public download links are forthcoming.** We will publish separate links here for all trained checkpoints and pretrained weights. The files will remain outside Git.
+**Training a baseline?** The [baseline guide](docs/baselines.md) links to the public YOLO starting weights and lists the files required for the other models.
+
+**Looking for models already trained on CWDBench?** Public download links for the research checkpoints are pending. Model files stay outside Git.
 
 The [checkpoint guide](docs/checkpoints.md) recommends seven models for common tasks. The [full inventory](assets/manifests/weights.json) lists all 116 original files. Verify exported weights using the checksums supplied with each download.
 
@@ -112,7 +125,7 @@ The [checkpoint guide](docs/checkpoints.md) recommends seven models for common t
 | `chm_fusion/` | 21 | `xattn_kc/seed_0/best.pt` |
 | `pretrained/` | 16 | `yolo/yolo11n-obb.pt` |
 
-Detector and fusion runs use the [model keys](docs/commands.md#train) and `seed_0` through `seed_4`. Six detectors have both final and best-validation checkpoints. The original Figure 8 model is `chm_fusion/figure_8/seed_0/best.pt`. Single-run Mask2Former and YOLOv8 checkpoints sit directly under their model directories.
+Detector and fusion runs use the [model keys](docs/baselines.md) and `seed_0` through `seed_4`. Six detectors have both final and best-validation checkpoints. The original Figure 8 model is `chm_fusion/figure_8/seed_0/best.pt`. Single-run Mask2Former and YOLOv8 checkpoints sit directly under their model directories.
 
 To verify the complete original archive, place its files under `assets/weights/` using the manifest paths and run `python3 -B bench.py bundle check weights --local`. Inference exports have their own checksums.
 
