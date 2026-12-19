@@ -62,15 +62,18 @@ A small offset can sharply reduce the overlap between two long, narrow boxes. CW
 
 **New to CWDBench?** Try the [two-tile example](examples/README.md#try-the-scorers) on a CPU. It runs both scorers without downloading the dataset or model weights.
 
+The [installation guide](environments/README.md) lists the packages needed for each task in the paper.
+
+- **Object detection** — Follow the [YOLO setup instructions](environments/README.md#yolo) or the [setup guide for the other seven detectors](environments/detectors.md).
+- **Instance segmentation** — Follow the instructions for [YOLO](environments/README.md#yolo), [Mask2Former](environments/README.md#mask2former), or [SAM2](environments/README.md#sam2).
+
 | I want to… | Start here |
 |---|---|
-| Train a paper baseline | [Choose a model and prepare its data](docs/baselines.md) |
+| Train a paper baseline | [Browse all baseline models and training commands](docs/baselines.md) |
 | Detect logs in new images or run a trained model | [Run predictions](docs/inference.md) |
 | Compare my own detector or instance segmentation model | [Export custom predictions](docs/custom_models.md) |
 | Score prediction files and interpret the results | [Evaluation guide](docs/evaluation.md) |
 | Label images with SAM2 and canopy height overlays | [Annotation guide](docs/annotation.md) |
-
-The [installation guide](environments/README.md) lists the packages needed for each task.
 
 **Just checking the paper tables?** Use Python 3.10 or newer. From the directory containing `bench.py`, run the commands below. They use saved measurements and require no extra packages, GPU, dataset or model weights.
 
